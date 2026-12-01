@@ -1,0 +1,22 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "betterend:crystal_shards",
+    "north": "betterend:crystal_shards",
+    "south": "betterend:crystal_shards",
+    "west": "betterend:crystal_shards"
+  },
+  "input": "betterend:flavolite_polished",
+  "result": {
+    "item": "betterend:flavolite_runed"
+  },
+  "time": 100,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

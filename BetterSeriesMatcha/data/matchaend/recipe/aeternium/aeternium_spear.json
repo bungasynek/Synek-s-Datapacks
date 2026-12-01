@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "betterend:leather_wrapped_stick",
+  "base": "betterend:aeternium_spear_tip",
+  "result": {
+    "id": "betterend:aeternium_spear",
+    "components": {
+      "minecraft:max_damage": 2196,
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "5.5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "0.87"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.betterend.aeternium_forged_plate",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ],
+  "template": "betterend:leather_handle_attachment_smithing_template"
+}

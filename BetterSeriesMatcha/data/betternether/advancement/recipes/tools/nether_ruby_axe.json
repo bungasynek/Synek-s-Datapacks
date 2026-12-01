@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nether_reed_stem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:nether_reed_stem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_tag_betternether_nether_ruby/repair": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#betternether:nether_ruby/repair"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "matchanether:netherruby/nether_ruby_axe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tag_betternether_nether_ruby/repair",
+      "has_nether_reed_stem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "matchanether:netherruby/nether_ruby_axe"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

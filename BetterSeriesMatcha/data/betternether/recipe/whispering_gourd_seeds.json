@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "seeds",
+  "key": {
+    "#": "betternether:whispering_gourd"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "betternether:whispering_gourd_vine"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

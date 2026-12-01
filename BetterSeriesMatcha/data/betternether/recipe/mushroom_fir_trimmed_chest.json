@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "chest",
+  "ingredients": [
+    "betternether:mushroom_fir_chest",
+    "betternether:mushroom_fir_stripped_log"
+  ],
+  "result": {
+    "id": "betternether:mushroom_fir_trimmed_chest"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

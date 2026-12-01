@@ -77,22 +77,6 @@
             {
               "count": {
                 "min": 2.0,
-                "max": 5.0,
-                "type": "minecraft:uniform"
-              },
-              "add": false,
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "minecraft:magma_cream",
-          "weight": 15,
-          "type": "minecraft:item"
-        },
-        {
-          "functions": [
-            {
-              "count": {
-                "min": 2.0,
                 "max": 4.0,
                 "type": "minecraft:uniform"
               },

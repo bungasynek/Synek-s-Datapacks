@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_gray_dye",
+  "ingredients": [
+    "betternether:gray_mold"
+  ],
+  "result": {
+    "id": "minecraft:gray_dye"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

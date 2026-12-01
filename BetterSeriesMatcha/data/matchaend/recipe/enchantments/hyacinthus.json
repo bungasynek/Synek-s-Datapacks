@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:feather",
+    "north": "minecraft:allium",
+    "north_east": "minecraft:wind_charge",
+    "north_west": "minecraft:wind_charge",
+    "south": "minecraft:feather",
+    "south_east": "minecraft:wind_charge",
+    "south_west": "minecraft:wind_charge",
+    "west": "minecraft:feather"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "matcha:zephyr": 1,
+        "minecraft:wind_burst": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.hyacinthus",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_hyacinthus"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

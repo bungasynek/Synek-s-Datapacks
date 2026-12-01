@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "#c:ingots/iron",
+    "S": "minecraft:stone"
+  },
+  "pattern": [
+    " I ",
+    "SSS"
+  ],
+  "result": {
+    "id": "minecraft:stonecutter"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

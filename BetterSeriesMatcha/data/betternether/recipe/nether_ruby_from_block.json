@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_nether_ruby_from_block",
+  "ingredients": [
+    "betternether:nether_ruby_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "betternether:nether_ruby"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

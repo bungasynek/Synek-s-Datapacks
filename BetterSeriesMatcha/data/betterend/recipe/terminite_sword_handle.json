@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "betterend:terminite_ingot",
+  "base": "minecraft:stick",
+  "result": {
+    "id": "betterend:terminite_sword_handle"
+  },
+  "template": "betterend:terminite_upgrade_smithing_template",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

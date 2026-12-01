@@ -116,11 +116,6 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "minecraft:magma_cream"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 3,
           "name": "minecraft:glistering_melon_slice"
         },
         {

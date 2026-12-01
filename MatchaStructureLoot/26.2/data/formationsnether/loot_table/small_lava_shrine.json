@@ -70,21 +70,6 @@
           "name": "minecraft:magma_block",
           "weight": 5,
           "type": "minecraft:item"
-        },
-        {
-          "functions": [
-            {
-              "count": {
-                "min": 3.0,
-                "max": 5.0
-              },
-              "add": false,
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "minecraft:magma_cream",
-          "weight": 5,
-          "type": "minecraft:item"
         }
       ]
     }

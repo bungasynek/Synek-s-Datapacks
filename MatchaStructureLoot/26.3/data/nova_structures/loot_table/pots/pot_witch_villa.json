@@ -159,20 +159,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "weight": 3,
-          "modifier": {
-            "add": false,
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 3,
-              "min": 1
-            },
-            "type": "minecraft:set_count"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:spider_eye",
           "weight": 5,
           "modifier": {

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "O": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "OO",
+    "OO"
+  ],
+  "result": {
+    "id": "betterend:ender_block"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

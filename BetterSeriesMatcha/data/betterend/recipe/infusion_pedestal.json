@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:obsidian",
+    "O": "minecraft:ender_pearl",
+    "Y": "minecraft:ender_eye"
+  },
+  "pattern": [
+    " Y ",
+    "O#O",
+    " # "
+  ],
+  "result": {
+    "id": "betterend:infusion_pedestal"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

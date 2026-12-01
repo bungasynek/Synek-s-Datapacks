@@ -1,0 +1,66 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "north": "betterend:amber_gem",
+    "north_east": "betterend:crystal_shards",
+    "north_west": "betterend:crystal_shards",
+    "south_east": "betterend:crystal_shards",
+    "south_west": "betterend:crystal_shards"
+  },
+  "input": "betterend:terminite_chestplate",
+  "result": {
+    "item": "betterend:crystalite_chestplate",
+    "components": {
+      "minecraft:max_damage": 528,
+      "minecraft:lore": [
+        {
+					"translate": "effect.kleispack.haste",
+          "with":["pernament"],
+					"color": "yellow",
+					"italic": false
+				},
+        {
+          "translate": "desc.kleispack.armour",
+          "with": [
+            "8"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.armour_toughness",
+          "with": [
+            "3.2"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.knockback_resistance",
+          "with": [
+            "1"
+          ],
+          "color": "dark_green",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ],
+  "time": 300
+}

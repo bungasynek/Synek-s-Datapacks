@@ -1,0 +1,18 @@
+{
+  "type": "bclib:smithing",
+  "allowedTools": "betterend:anvil_tool/netherite",
+  "anvilLevel": 4,
+  "damage": 6,
+  "input": "betterend:aeternium_ingot",
+  "result": {
+    "item": "betterend:aeternium_hoe_head"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

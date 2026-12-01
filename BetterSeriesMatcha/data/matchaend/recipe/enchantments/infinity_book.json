@@ -1,0 +1,44 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:spectral_arrow",
+    "north": "minecraft:ender_pearl",
+    "north_east": "minecraft:spectral_arrow",
+    "north_west": "minecraft:spectral_arrow",
+    "south": "minecraft:spectral_arrow",
+    "south_east": "minecraft:spectral_arrow",
+    "south_west": "minecraft:spectral_arrow",
+    "west": "minecraft:spectral_arrow"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:stored_enchantments": {
+        "minecraft:infinity": 1
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.paris",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_paris"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

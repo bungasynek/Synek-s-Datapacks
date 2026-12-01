@@ -101,10 +101,6 @@
           "type": "minecraft:item"
         },
         {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item"
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/pufferfish"
         },

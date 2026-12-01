@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "metal_chain",
+  "key": {
+    "#": "betterend:terminite_ingot",
+    "N": "betterend:terminite_nugget"
+  },
+  "pattern": [
+    "N",
+    "#",
+    "N"
+  ],
+  "result": {
+    "id": "betterend:terminite_chain"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SbS",
+    "FBF",
+    "SFS"
+  ],
+  "key": {
+    "S": "betternether:weeping_obsidian",
+    "B": "minecraft:enchanted_book",
+    "F": "betternether:cincinnasite_ingot",
+    "b": "minecraft:diamond_pickaxe"
+  },
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "matcha:obsidian": 2
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "text": "Prayer of Hades",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_obsidian"
+    },
+    "count": 1,
+    "id": "minecraft:enchanted_book"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

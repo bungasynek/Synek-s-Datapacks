@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_black_apple": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:black_apple"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_stalagnate_bowl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:stalagnate_bowl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "matchanether:stalagnate_bowl_apple"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_black_apple",
+      "has_stalagnate_bowl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "matchanether:stalagnate_bowl_apple"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

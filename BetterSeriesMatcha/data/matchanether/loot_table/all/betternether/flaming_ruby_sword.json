@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:flaming_ruby_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "Fireruby Sword",
+                  "color": "red",
+                  "italic": false
+                },
+                "minecraft:max_damage": 2861,
+                "minecraft:lore": [
+                  {
+                    "translate": "desc.kleispack.attack_damage",
+                    "with": [
+                      "10"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.cooldown",
+                    "with": [
+                      "2"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.repaired_with",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "block.betternether.gloomsculk_crystal",
+                    "color": "dark_gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "block.betternether.gloomsculk_geode_crystal",
+                    "color": "dark_gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers"
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "version": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

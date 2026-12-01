@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "betternether:wart_composter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wart_slab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:wart_slab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wart_slab"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "betternether:wart_composter"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

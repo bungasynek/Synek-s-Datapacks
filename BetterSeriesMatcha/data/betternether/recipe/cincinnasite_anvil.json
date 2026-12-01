@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_cincinnasite_anvil",
+  "key": {
+    "#": "betternether:cincinnasite_forged",
+    "B": "minecraft:nether_bricks"
+  },
+  "pattern": [
+    "###",
+    " # ",
+    "BBB"
+  ],
+  "result": {
+    "id": "betternether:cincinnasite_anvil"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

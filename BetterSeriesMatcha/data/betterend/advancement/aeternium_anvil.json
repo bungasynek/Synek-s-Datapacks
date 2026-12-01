@@ -1,0 +1,52 @@
+{
+  "parent": "betterend:terminite_anvil",
+  "criteria": {
+    "got_aeternium_anvil": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betterend:aeternium_anvil"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": [
+      {
+        "text": " ",
+        "color": "#ac7b5c"
+      },
+      {
+        "translate": "advancements.betterend.aeternium_anvil.description",
+        "color": "gray"
+      }
+    ],
+    "frame": "challenge",
+    "icon": {
+      "id": "betterend:aeternium_anvil"
+    },
+    "title": {
+      "translate": "advancements.betterend.aeternium_anvil.title"
+    }
+  },
+  "requirements": [
+    [
+      "got_aeternium_anvil"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "matcha:advancement/obol_1"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

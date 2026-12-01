@@ -1,0 +1,22 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "betterend:crystal_shards",
+    "north": "betterend:crystal_shards",
+    "south": "betterend:crystal_shards",
+    "west": "betterend:crystal_shards"
+  },
+  "input": "minecraft:phantom_membrane",
+  "result": {
+    "item": "betterend:enchanted_membrane"
+  },
+  "time": 75,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

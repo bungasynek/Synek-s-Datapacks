@@ -42,21 +42,6 @@
             {
               "count": {
                 "min": 2.0,
-                "max": 3.0
-              },
-              "add": false,
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "minecraft:magma_cream",
-          "weight": 2,
-          "type": "minecraft:item"
-        },
-        {
-          "functions": [
-            {
-              "count": {
-                "min": 2.0,
                 "max": 5.0
               },
               "add": false,

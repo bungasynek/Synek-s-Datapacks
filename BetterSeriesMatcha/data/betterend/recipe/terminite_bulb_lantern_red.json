@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "betterend:terminite_bulb_lantern",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "betterend:terminite_bulb_lantern_red"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

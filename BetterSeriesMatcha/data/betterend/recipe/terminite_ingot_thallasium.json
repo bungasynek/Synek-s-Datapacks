@@ -1,0 +1,20 @@
+{
+  "type": "bclib:alloying",
+  "experience": 2.5,
+  "ingredients": [
+    "betterend:thallasium_ingot",
+    "betterend:ender_dust"
+  ],
+  "result": {
+    "item": "betterend:terminite_ingot"
+  },
+  "smelttime": 450,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

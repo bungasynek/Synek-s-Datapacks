@@ -1,0 +1,108 @@
+{
+  "criteria": {
+    "black_apple": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:any_of",
+          "terms": [
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                {
+                  "type": "minecraft:any_of",
+                  "terms": [
+                    {
+                      "type": "minecraft:entity_properties",
+                      "entity": "this",
+                      "predicate": {
+                        "minecraft:slots": {
+                          "weapon.mainhand": {
+                            "items": "betternether:black_apple"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "minecraft:slots": {
+                        "weapon.mainhand": {
+                          "predicates": {
+                            "minecraft:custom_data": {
+                              "version": 1
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                {
+                  "type": "minecraft:any_of",
+                  "terms": [
+                    {
+                      "type": "minecraft:entity_properties",
+                      "entity": "this",
+                      "predicate": {
+                        "minecraft:slots": {
+                          "weapon.offhand": {
+                            "items": "betternether:black_apple"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "minecraft:slots": {
+                        "weapon.offhand": {
+                          "predicates": {
+                            "minecraft:custom_data": {
+                              "version": 1
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "black_apple"
+    ]
+  ],
+  "rewards": {
+    "function": "matcha_item:update/black_apple"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

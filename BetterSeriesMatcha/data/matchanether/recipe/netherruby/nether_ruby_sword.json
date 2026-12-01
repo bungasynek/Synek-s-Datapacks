@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "sword",
+  "key": {
+    "#": "#betternether:nether_ruby/repair",
+    "I": "betternether:nether_reed_stem"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "I"
+  ],
+  "result": {
+    "id": "betternether:nether_ruby_sword",
+    "components": {
+      "minecraft:max_damage": 2561,
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "7.1"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "1.8"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.betternether.nether_ruby",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

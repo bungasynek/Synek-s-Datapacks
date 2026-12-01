@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 50,
+  "ingredient": "betternether:cincinnasite_block",
+  "result": {
+    "id": "betternether:cincinnasite_forged"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

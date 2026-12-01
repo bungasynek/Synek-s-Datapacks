@@ -1,0 +1,102 @@
+{
+  "parent": "betternether:cincinnasite_diamond",
+  "criteria": {
+    "cincinnasite_axe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:cincinnasite_axe_diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cincinnasite_hoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:cincinnasite_hoe_diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cincinnasite_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:cincinnasite_pickaxe_diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cincinnasite_shovel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:cincinnasite_shovel_diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cincinnasite_sword": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:cincinnasite_sword_diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": [
+    {
+    "text": "\uE00F ",
+    "color": "#ac7b5c"
+    },
+    {
+    "translate": "advancements.betternether.cincinnasite_diamond_tools.description",
+    "color": "gray"
+    }
+    ],
+    "frame": "goal",
+    "icon": {
+      "id": "betternether:cincinnasite_pickaxe_diamond"
+    },
+    "title": {
+      "translate": "advancements.betternether.cincinnasite_diamond_tools.title"
+    }
+  },
+  "requirements": [
+    [
+      "cincinnasite_pickaxe"
+    ],
+    [
+      "cincinnasite_axe"
+    ],
+    [
+      "cincinnasite_shovel"
+    ],
+    [
+      "cincinnasite_sword"
+    ],
+    [
+      "cincinnasite_hoe"
+    ]
+  ],
+  "rewards": {
+  "loot": ["matcha:advancement/obol_1"]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

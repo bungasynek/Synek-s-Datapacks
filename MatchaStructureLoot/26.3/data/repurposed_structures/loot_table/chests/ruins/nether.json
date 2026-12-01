@@ -116,21 +116,6 @@
           "value": "matcha:equipment/gold/chestplate"
         },
         {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 1,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "min": 1.0,
-                "max": 3.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
-        {
           "name": "minecraft:buried_ancient_city_map",
           "type": "minecraft:item",
           "weight": 2,
@@ -206,21 +191,6 @@
           "type": "minecraft:loot_table",
           "weight": 5,
           "value": "matcha:food/minecraft/golden_apple"
-        },
-        {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 5,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "min": 1.0,
-                "max": 3.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
         },
         {
           "name": "minecraft:buried_ancient_city_map",

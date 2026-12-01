@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_agave_medicine",
+  "ingredients": [
+    "betternether:nether_sakura_leaves"
+  ],
+  "result": {
+    "id": "betternether:nether_sakura_sapling"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

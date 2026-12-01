@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "end_metal_chandelier",
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "I": "betterend:lumecorn_rod"
+  },
+  "pattern": [
+    "I#I",
+    " # "
+  ],
+  "result": {
+    "id": "betterend:iron_chandelier"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

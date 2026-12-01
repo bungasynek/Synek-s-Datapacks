@@ -18,18 +18,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "modifier": {
-            "count": {
-              "min": 1,
-              "max": 5,
-              "type": "minecraft:uniform"
-            },
-            "type": "minecraft:set_count"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:nether_wart",
           "modifier": {
             "count": {

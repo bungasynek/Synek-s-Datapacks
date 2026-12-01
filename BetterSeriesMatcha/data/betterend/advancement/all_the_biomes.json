@@ -1,0 +1,498 @@
+{
+  "parent": "betterend:enter_end",
+  "criteria": {
+    "betterend:amber_land": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:amber_land"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:blossoming_spires": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:blossoming_spires"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:chorus_forest": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:chorus_forest"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:crystal_mountains": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:crystal_mountains"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:dragon_graveyards": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:dragon_graveyards"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:dry_shrubland": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:dry_shrubland"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:dust_wastelands": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:dust_wastelands"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:empty_aurora_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:empty_aurora_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:empty_end_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:empty_end_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:empty_smaragdant_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:empty_smaragdant_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:flower_islets": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:flower_islets"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:foggy_mushroomland": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:foggy_mushroomland"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:glowing_grasslands": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:glowing_grasslands"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:ice_starfield": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:ice_starfield"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:jade_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:jade_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:lantern_woods": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:lantern_woods"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:lush_aurora_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:lush_aurora_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:lush_smaragdant_cave": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:lush_smaragdant_cave"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:megalake": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:megalake"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:megalake_grove": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:megalake_grove"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:neon_oasis": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:neon_oasis"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:painted_mountains": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:painted_mountains"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:shadow_forest": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:shadow_forest"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:sulphur_springs": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:sulphur_springs"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:umbra_valley": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:umbra_valley"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:umbrella_jungle": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:umbrella_jungle"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "betterend:waterfall_ponds": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "betterend:waterfall_ponds"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": [
+      {
+        "text": "❤❤ ",
+        "color": "aqua"
+      },
+      {
+        "translate": "advancements.betterend.all_the_biomes.description",
+        "color": "gray"
+      }
+    ],
+    "frame": "challenge",
+    "icon": {
+      "id": "betterend:aeternium_boots"
+    },
+    "title": {
+      "translate": "advancements.betterend.all_the_biomes.title"
+    }
+  },
+  "requirements": [
+    [
+      "betterend:amber_land"
+    ],
+    [
+      "betterend:blossoming_spires"
+    ],
+    [
+      "betterend:chorus_forest"
+    ],
+    [
+      "betterend:crystal_mountains"
+    ],
+    [
+      "betterend:dragon_graveyards"
+    ],
+    [
+      "betterend:dry_shrubland"
+    ],
+    [
+      "betterend:dust_wastelands"
+    ],
+    [
+      "betterend:empty_aurora_cave"
+    ],
+    [
+      "betterend:empty_end_cave"
+    ],
+    [
+      "betterend:empty_smaragdant_cave"
+    ],
+    [
+      "betterend:flower_islets"
+    ],
+    [
+      "betterend:foggy_mushroomland"
+    ],
+    [
+      "betterend:glowing_grasslands"
+    ],
+    [
+      "betterend:ice_starfield"
+    ],
+    [
+      "betterend:jade_cave"
+    ],
+    [
+      "betterend:lantern_woods"
+    ],
+    [
+      "betterend:lush_aurora_cave"
+    ],
+    [
+      "betterend:lush_smaragdant_cave"
+    ],
+    [
+      "betterend:megalake"
+    ],
+    [
+      "betterend:megalake_grove"
+    ],
+    [
+      "betterend:neon_oasis"
+    ],
+    [
+      "betterend:painted_mountains"
+    ],
+    [
+      "betterend:shadow_forest"
+    ],
+    [
+      "betterend:sulphur_springs"
+    ],
+    [
+      "betterend:umbra_valley"
+    ],
+    [
+      "betterend:umbrella_jungle"
+    ],
+    [
+      "betterend:waterfall_ponds"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "matcha:advancement/crystal_heart_2"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

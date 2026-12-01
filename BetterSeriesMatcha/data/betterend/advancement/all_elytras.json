@@ -1,0 +1,78 @@
+{
+  "parent": "betterend:enter_end",
+  "criteria": {
+    "armored": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betterend:elytra_armored"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "crystalite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betterend:elytra_crystalite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "vanilla": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:elytra"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": [
+      {
+        "text": " ",
+        "color": "#ac7b5c"
+      },
+      {
+        "translate": "advancements.betterend.all_elytras.description",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "icon": {
+      "id": "betterend:elytra_crystalite"
+    },
+    "title": {
+      "translate": "advancements.betterend.all_elytras.title"
+    }
+  },
+  "requirements": [
+    [
+      "vanilla"
+    ],
+    [
+      "crystalite"
+    ],
+    [
+      "armored"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "matcha:advancement/obol_1"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

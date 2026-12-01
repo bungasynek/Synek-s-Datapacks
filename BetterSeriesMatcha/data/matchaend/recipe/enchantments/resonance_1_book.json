@@ -1,0 +1,44 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:echo_shard",
+    "north": "betterend:enchanted_petal",
+    "north_east": "minecraft:lapis_lazuli",
+    "north_west": "minecraft:lapis_lazuli",
+    "south": "minecraft:echo_shard",
+    "south_east": "minecraft:lapis_lazuli",
+    "south_west": "minecraft:lapis_lazuli",
+    "west": "minecraft:echo_shard"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "betterend:resonance": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "text": "Prayer of Pallas",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_resonance"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

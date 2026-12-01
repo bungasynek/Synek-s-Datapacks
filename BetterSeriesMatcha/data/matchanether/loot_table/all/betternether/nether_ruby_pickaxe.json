@@ -1,0 +1,88 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:nether_ruby_pickaxe",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:max_damage": 2561,
+                "minecraft:tool": {
+                  "rules": [
+                    {
+                      "blocks": "#minecraft:mineable/pickaxe",
+                      "speed": 7.1,
+                      "correct_for_drops": true
+                    }
+                  ],
+                  "default_mining_speed": 1,
+                  "damage_per_block": 1
+                },
+                "minecraft:enchantment_glint_override": false,
+                "minecraft:lore": [
+                  {
+                    "translate": "desc.kleispack.mining_speed",
+                    "with": [
+                      "7.1"
+                    ],
+                    "color": "blue",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.attack_damage",
+                    "with": [
+                      "5.1"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.cooldown",
+                    "with": [
+                      "1.4"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.repaired_with",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "item.betternether.nether_ruby",
+                    "color": "dark_gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:stored_enchantments"
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "has_intrinsic_enchants": 1,
+                  "version": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

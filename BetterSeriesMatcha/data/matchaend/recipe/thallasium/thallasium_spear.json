@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:stick",
+  "base": "betterend:thallasium_spear_tip",
+  "result": {
+    "id": "betterend:thallasium_spear",
+    "components": {
+      "minecraft:max_damage": 320,
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "2.5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "1.05"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.betterend.terminite_forged_plate",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ],
+  "template": "betterend:handle_attachment_smithing_template"
+}

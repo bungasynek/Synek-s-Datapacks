@@ -1,0 +1,154 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:any_of",
+        "terms": [
+          {
+            "type": "minecraft:match_tool",
+            "predicate": {
+              "predicates": {
+                "minecraft:enchantments": [
+                  {
+                    "enchantments": "minecraft:silk_touch",
+                    "levels": {
+                      "min": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "betterend:sulphur_crystal",
+            "state": {
+              "age": "0"
+            }
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "betterend:sulphur_crystal",
+            "state": {
+              "age": "1"
+            }
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "betterend:sulphur_crystal",
+                "state": {
+                  "age": "2"
+                }
+              },
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3,
+                "min": 1
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:inverted",
+                "term": {
+                  "type": "minecraft:match_block",
+                  "blocks": "betterend:sulphur_crystal",
+                  "state": {
+                    "age": "2"
+                  }
+                }
+              },
+              "count": 1
+            },
+            {
+              "type": "minecraft:apply_bonus",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "betterend:sulphur_crystal",
+                "state": {
+                  "age": "2"
+                }
+              },
+              "enchantment": "minecraft:fortune",
+              "formula": "minecraft:ore_drops"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "betterend:sulphur_crystal"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "predicates": {
+                  "minecraft:enchantments": [
+                    {
+                      "enchantments": "minecraft:silk_touch",
+                      "levels": {
+                        "min": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "betterend:sulphur_crystal",
+            "state": {
+              "age": "2"
+            }
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3,
+                "min": 1
+              }
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "betterend:crystalline_sulphur"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

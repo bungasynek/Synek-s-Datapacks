@@ -146,20 +146,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 3
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:gunpowder",
           "weight": 20,
           "functions": [

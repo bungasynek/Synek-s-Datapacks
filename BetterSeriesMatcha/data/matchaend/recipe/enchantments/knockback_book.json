@@ -1,0 +1,47 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:iron_block",
+    "north": "minecraft:resin_brick",
+    "north_east": "minecraft:iron_block",
+    "north_west": "minecraft:iron_block",
+    "south": "minecraft:iron_block",
+    "south_east": "minecraft:iron_block",
+    "south_west": "minecraft:iron_block",
+    "west": "minecraft:iron_block"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:density": 2,
+        "minecraft:knockback": 2,
+        "minecraft:punch": 2
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.talos",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_talos"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

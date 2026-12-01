@@ -1,0 +1,232 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betterend:end_lily_leaf"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:food/minecraft/chorus_fruit"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "betterend:gelatine"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "betterend:crystal_shards"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "biomes": "betterend:sulphur_springs"
+            }
+          },
+          "name": "betterend:hydralux_petal"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:glowing_grasslands"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:megalake"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:megalake_grove"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:neon_oasis"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_cyan"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:foggy_mushroomland"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:glowing_grasslands"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:megalake"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:megalake_grove"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:umbrella_jungle"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_light_blue"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:glowing_grasslands"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:neon_oasis"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:sulphur_springs"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:umbrella_jungle"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_green"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:amber_land"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:lantern_woods"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:neon_oasis"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_red"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:amber_land"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:lantern_woods"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:sulphur_springs"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_orange"
+        },
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:chorus_forest"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "betterend:shadow_forest"
+                }
+              }
+            ]
+          },
+          "name": "betterend:charnia_purple"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 2,
+        "min": 1
+      }
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

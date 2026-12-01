@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ladder",
+  "key": {
+    "#": "betterend:mossy_glowshroom_planks",
+    "I": "minecraft:stick"
+  },
+  "pattern": [
+    "I I",
+    "I#I",
+    "I I"
+  ],
+  "result": {
+    "count": 3,
+    "id": "betterend:mossy_glowshroom_ladder"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

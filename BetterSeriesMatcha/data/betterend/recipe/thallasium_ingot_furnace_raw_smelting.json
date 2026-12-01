@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "ingredient": "betterend:thallasium_raw",
+  "result": {
+    "id": "betterend:thallasium_ingot"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

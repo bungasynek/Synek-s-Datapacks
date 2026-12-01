@@ -79,7 +79,7 @@
                     "name": "minecraft:wheat"
                   },
                   {
-                    "type": "minecraft:item",
+                    "type": "minecraft:loot_table",
                     "modifier": [
                       {
                         "type": "minecraft:set_count",
@@ -91,10 +91,10 @@
                         "add": false
                       }
                     ],
-                    "name": "minecraft:bread"
+                    "value": "matcha:food/minecraft/bread"
                   },
 				  {
-                    "type": "minecraft:item",
+                    "type": "minecraft:loot_table",
                     "modifier": [
                       {
                         "type": "minecraft:set_count",
@@ -106,25 +106,10 @@
                         "add": false
                       }
                     ],
-                    "name": "minecraft:apple"
+                    "value": "matcha:food/minecraft/apple"
                   },
-				  {
-                    "type": "minecraft:item",
-                    "modifier": [
-                      {
-                        "type": "minecraft:set_count",
-                        "count": {
-                          "type": "minecraft:uniform",
-                          "min": 1,
-                          "max": 2
-                        },
-                        "add": false
-                      }
-                    ],
-                    "name": "minecraft:rotten_flesh"
-                  },
-				  {
-                    "type": "minecraft:item",
+          {
+                    "type": "minecraft:loot_table",
                     "modifier": [
                       {
                         "type": "minecraft:set_count",
@@ -136,7 +121,7 @@
                         "add": false
                       }
                     ],
-                    "name": "minecraft:cookie"
+                    "value": "matcha:food/matcha/cheese"
                   },
 				  {
                     "type": "minecraft:item",

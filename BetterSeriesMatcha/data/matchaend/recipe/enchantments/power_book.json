@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:porkchop",
+    "north": "minecraft:prismarine_crystals",
+    "north_east": "minecraft:spectral_arrow",
+    "north_west": "minecraft:spectral_arrow",
+    "south": "minecraft:porkchop",
+    "south_east": "minecraft:spectral_arrow",
+    "south_west": "minecraft:spectral_arrow",
+    "west": "minecraft:porkchop"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:power": 2,
+        "minecraft:multishot": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.artemis",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_artemis"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

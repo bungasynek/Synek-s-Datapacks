@@ -1,0 +1,32 @@
+
+{
+  "pack": {
+    "min_format": 121,
+    "max_format": 121,
+    "description": [
+      {
+        "text": "Better End/Nether integration into Matcha Flavoured",
+        "color": "#e86100"
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "text": "Version 1.1",
+        "color": "#cf3476"
+      }
+    ]
+  },
+  "filter": {
+  "block": [
+    {
+      "namespace": "^betterend$",
+      "path": "^(recipe/.*|advancement/recipes/.*)$"
+    },
+    {
+      "namespace": "^betternether$",
+      "path": "^(recipe/.*|advancement/recipes/.*)$"
+    }
+  ]
+}
+}

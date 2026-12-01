@@ -43,14 +43,14 @@
           "name": "minecraft:iron_chain"
         },
         {
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "weight": 9,
-          "name": "minecraft:golden_apple"
+          "value": "matcha:food/minecraft/golden_apple"
         },
         {
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "weight": 1,
-          "name": "minecraft:enchanted_golden_apple"
+          "value": "matcha:food/minecraft/enchanted_golden_apple"
         }
       ]
     }

@@ -1,0 +1,50 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.betternether.obsidian_breaker",
+    "color": "#9932cc"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:lookup",
+          "fallback": {
+            "type": "minecraft:levels_squared",
+            "added": 9.0
+          },
+          "values": [
+            6.0,
+            12.0,
+            18.0
+          ]
+        },
+        "attribute": "betternether:player.obsidian_block_break_speed",
+        "id": "betternether:player.obsidian_block_break_speed",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 51,
+    "per_level_above_first": 10
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#matchanether:no_enchanting_items",
+  "weight": 10,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

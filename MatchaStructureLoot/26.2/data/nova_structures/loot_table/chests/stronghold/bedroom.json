@@ -68,7 +68,7 @@
                     "name": "minecraft:wheat"
                   },
                   {
-                    "type": "minecraft:item",
+                    "type": "minecraft:loot_table",
                     "modifier": [
                       {
                         "type": "minecraft:set_count",
@@ -80,10 +80,10 @@
                         "add": false
                       }
                     ],
-                    "name": "minecraft:bread"
+                    "value": "matcha:food/minecraft/bread"
                   },
 				  {
-                    "type": "minecraft:item",
+                    "type": "minecraft:loot_table",
                     "modifier": [
                       {
                         "type": "minecraft:set_count",
@@ -95,7 +95,7 @@
                         "add": false
                       }
                     ],
-                    "name": "minecraft:apple"
+                    "value": "matcha:food/minecraft/apple"
                   },
 				  {
                     "type": "minecraft:item",

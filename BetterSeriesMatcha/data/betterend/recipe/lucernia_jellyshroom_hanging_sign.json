@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "sign",
+  "key": {
+    "#": "betterend:lucernia_stripped_log",
+    "I": "minecraft:iron_chain",
+    "o": "betterend:jellyshroom_log"
+  },
+  "pattern": [
+    "I I",
+    "o#o",
+    "o#o"
+  ],
+  "result": {
+    "count": 3,
+    "id": "betterend:lucernia_jellyshroom_hanging_sign"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

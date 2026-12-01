@@ -1,0 +1,97 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:stick",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "I I",
+    "I#I",
+    " # "
+  ],
+  "result": {
+    "id": "betterend:iron_hammer",
+    "components": {
+      "minecraft:max_damage": 256,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 7,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:attack_damage",
+					"id": "attack_damage",
+					"amount": 4,
+					"operation": "add_value",
+					"slot": "mainhand"
+				},
+				{
+					"type": "minecraft:attack_speed",
+					"id": "attack_speed",
+					"amount": -3.2,
+					"operation": "add_value",
+					"slot": "mainhand"
+				}
+			],
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.mining_speed",
+          "with": [
+            "7"
+          ],
+          "color": "blue",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "0.8"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.minecraft.iron_ingot",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "betterend:enchanted_membrane",
+    "north": "betterend:amber_gem",
+    "north_east": "betterend:crystal_shards",
+    "north_west": "betterend:crystal_shards",
+    "south": "betterend:enchanted_membrane",
+    "south_east": "betterend:crystal_shards",
+    "south_west": "betterend:crystal_shards",
+    "west": "betterend:enchanted_membrane"
+  },
+  "input": "minecraft:elytra",
+  "result": {
+    "item": "betterend:elytra_crystalite"
+  },
+  "time": 500,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

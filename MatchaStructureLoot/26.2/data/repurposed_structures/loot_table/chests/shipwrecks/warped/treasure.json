@@ -221,21 +221,6 @@
           ]
         },
         {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 4.0,
-                "max": 7.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/crystal_heart",
           "weight": 10
@@ -480,17 +465,6 @@
                   "color": "black"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 2
             }
           ]
         }

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_red_dye",
+  "ingredients": [
+    "betternether:red_mold"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:red_dye"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

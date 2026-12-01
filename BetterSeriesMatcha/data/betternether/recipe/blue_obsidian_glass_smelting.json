@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "ingredient": "betternether:blue_obsidian",
+  "result": {
+    "id": "betternether:blue_obsidian_glass"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

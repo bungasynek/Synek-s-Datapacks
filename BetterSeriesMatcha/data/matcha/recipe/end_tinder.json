@@ -1,0 +1,40 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		"minecraft:stick",
+		[
+			"betterend:chorus_grass",
+			"betterend:cave_grass",
+			"betterend:crystal_grass",
+			"betterend:shadow_plant",
+			"betterend:bushy_grass",
+			"betterend:amber_grass",
+			"betterend:jungle_grass",
+			"betterend:murkweed",
+			"betterend:needlegrass"
+		],
+		"minecraft:stick"
+	],
+	"result": {
+		"id": "minecraft:flint_and_steel",
+		"components": {
+			"minecraft:max_damage": 1,
+			"minecraft:item_model": "matcha:tinder",
+			"minecraft:item_name": {
+				"translate": "item.kleispack.tinder"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

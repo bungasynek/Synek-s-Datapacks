@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_chest_of_drawers",
+  "key": {
+    "#": "betternether:nether_reed_planks",
+    "C": "betternether:cincinnasite_forged"
+  },
+  "pattern": [
+    "C#C",
+    "# #",
+    "C#C"
+  ],
+  "result": {
+    "id": "betternether:chest_of_drawers"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:diamond_pickaxe",
+    "north": "minecraft:nether_star",
+    "north_east": "minecraft:glowstone_dust",
+    "north_west": "minecraft:glowstone_dust",
+    "south": "betterend:amber_gem",
+    "south_east": "minecraft:glowstone_dust",
+    "south_west": "minecraft:glowstone_dust",
+    "west": "minecraft:diamond_axe"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:efficiency": 4,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.daedalus",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_daedalus"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

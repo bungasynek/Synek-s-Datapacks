@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "end_metal_anvil",
+  "key": {
+    "#": [
+      "betterend:terminite_block",
+      "betterend:terminite_tile"
+    ],
+    "I": "betterend:terminite_ingot"
+  },
+  "pattern": [
+    "###",
+    " I ",
+    "III"
+  ],
+  "result": {
+    "id": "betterend:terminite_anvil"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

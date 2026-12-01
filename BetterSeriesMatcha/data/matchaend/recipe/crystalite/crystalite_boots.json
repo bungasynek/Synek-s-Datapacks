@@ -1,0 +1,64 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "betterend:crystal_shards",
+    "north": "betterend:amber_gem",
+    "west": "betterend:crystal_shards"
+  },
+  "input": "betterend:terminite_boots",
+  "result": {
+    "item": "betterend:crystalite_boots",
+    "components": {
+      "minecraft:max_damage": 429,
+      "minecraft:lore": [
+        {
+					"translate": "effect.kleispack.speed",
+          "with":["pernament"],
+					"color": "#37cafb",
+					"italic": false
+				},
+        {
+          "translate": "desc.kleispack.armour",
+          "with": [
+            "3"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.armour_toughness",
+          "with": [
+            "3.2"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.knockback_resistance",
+          "with": [
+            "1"
+          ],
+          "color": "dark_green",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ],
+  "time": 150
+}

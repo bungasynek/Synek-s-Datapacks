@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "end_stone_pedestal",
+  "key": {
+    "#": "betterend:azure_jadestone_pillar",
+    "S": "betterend:azure_jadestone_slab"
+  },
+  "pattern": [
+    "S",
+    "#",
+    "S"
+  ],
+  "result": {
+    "count": 2,
+    "id": "betterend:azure_jadestone_pedestal"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

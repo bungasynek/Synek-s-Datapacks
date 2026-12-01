@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_block.betternether.nether_ruby_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "betternether:nether_ruby_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "betternether:stonecutter_nether_ruby_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_block.betternether.nether_ruby_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "betternether:stonecutter_nether_ruby_slab"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "nether_quartz_glass_framed",
+  "key": {
+    "#": "betternether:cincinnasite_ingot",
+    "G": "betternether:quartz_glass"
+  },
+  "pattern": [
+    "G#G",
+    "# #",
+    "G#G"
+  ],
+  "result": {
+    "count": 8,
+    "id": "betternether:quartz_glass_framed"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

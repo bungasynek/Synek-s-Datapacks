@@ -1,0 +1,45 @@
+{
+  "parent": "betterend:infusion",
+  "criteria": {
+    "finished": {
+      "trigger": "betterend:infusion_finished"
+    }
+  },
+  "display": {
+    "description": [
+      {
+        "text": "❤ ",
+        "color": "aqua"
+      },
+      {
+        "translate": "advancements.betterend.infusion_finished.description",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancements.betterend.infusion_finished.title"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "matcha:advancement/crystal_heart_1"
+    ]
+  },
+  "requirements": [
+    [
+      "finished"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

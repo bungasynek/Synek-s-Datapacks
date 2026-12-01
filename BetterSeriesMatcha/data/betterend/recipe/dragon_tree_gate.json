@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "gate",
+  "key": {
+    "#": "betterend:dragon_tree_planks",
+    "I": "minecraft:stick"
+  },
+  "pattern": [
+    "I#I",
+    "I#I"
+  ],
+  "result": {
+    "id": "betterend:dragon_tree_gate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

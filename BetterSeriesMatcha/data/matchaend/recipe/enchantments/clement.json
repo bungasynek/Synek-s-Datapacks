@@ -1,0 +1,41 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "#minecraft:wool",
+    "north": "minecraft:leather_boots",
+    "north_east": "minecraft:emerald",
+    "north_west": "minecraft:emerald",
+    "west": "#minecraft:wool"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "matcha:traversal": 3
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.clement",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_clement"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

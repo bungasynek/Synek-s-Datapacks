@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "quartz_glass_framed_pane",
+  "key": {
+    "#": "betternether:quartz_glass_framed_pane",
+    "I": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    "###",
+    "#I#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "betternether:quartz_glass_framed_pane_yellow"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

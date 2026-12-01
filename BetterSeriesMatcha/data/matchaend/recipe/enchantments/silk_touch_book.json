@@ -1,0 +1,44 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:glowstone_dust",
+    "north": "minecraft:shulker_shell",
+    "north_east": "minecraft:arrow",
+    "north_west": "minecraft:arrow",
+    "south": "minecraft:glowstone_dust",
+    "south_east": "minecraft:arrow",
+    "south_west": "minecraft:arrow",
+    "west": "minecraft:glowstone_dust"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:silk_touch": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.eros",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_eros"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

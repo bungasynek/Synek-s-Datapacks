@@ -1,0 +1,42 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:nautilus_shell",
+    "north": "minecraft:azure_bluet",
+    "south": "minecraft:nautilus_shell",
+    "west": "minecraft:nautilus_shell"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:luck_of_the_sea": 3,
+        "minecraft:lure": 3,
+        "minecraft:loyalty": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.glaucus",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_glaucus"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_nether_brewing_stand",
+  "key": {
+    "#": "minecraft:nether_bricks",
+    "I": "betternether:cincinnasite_ingot",
+    "S": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    " I ",
+    " S ",
+    "###"
+  ],
+  "result": {
+    "id": "betternether:nether_brewing_stand"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

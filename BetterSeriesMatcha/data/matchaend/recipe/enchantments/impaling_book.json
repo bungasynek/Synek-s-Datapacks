@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:gold_ingot",
+    "north": "minecraft:disc_fragment_5",
+    "north_east": "minecraft:spectral_arrow",
+    "north_west": "minecraft:spectral_arrow",
+    "south": "minecraft:gold_ingot",
+    "south_east": "minecraft:spectral_arrow",
+    "south_west": "minecraft:spectral_arrow",
+    "west": "minecraft:gold_ingot"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:impaling": 3,
+        "minecraft:piercing": 2
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.apollo",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_apollo"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

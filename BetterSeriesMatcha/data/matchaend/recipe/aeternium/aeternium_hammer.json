@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "betterend:leather_wrapped_stick",
+  "base": "betterend:aeternium_hammer_head",
+  "result": {
+    "id": "betterend:aeternium_hammer",
+    "components": {
+      "minecraft:max_damage": 2196,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 10,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.mining_speed",
+          "with": [
+            "10"
+          ],
+          "color": "blue",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "13.5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "0.8"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.betterend.aeternium_forged_plate",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ],
+  "template": "betterend:leather_handle_attachment_smithing_template"
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hanging_sign",
+  "key": {
+    "#": "betterend:tenanea_stripped_log",
+    "I": "minecraft:iron_chain"
+  },
+  "pattern": [
+    "I I",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "betterend:tenanea_hanging_sign"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

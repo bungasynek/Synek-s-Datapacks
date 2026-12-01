@@ -1,0 +1,19 @@
+{
+  "type": "bclib:smithing",
+  "allowedTools": "betterend:anvil_tool/diamond",
+  "anvilLevel": 3,
+  "damage": 3,
+  "input": "betterend:terminite_ingot",
+  "inputCount": 3,
+  "result": {
+    "item": "betterend:terminite_axe_head"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

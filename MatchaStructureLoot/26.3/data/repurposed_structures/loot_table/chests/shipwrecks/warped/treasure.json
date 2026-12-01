@@ -236,21 +236,6 @@
               }
             }
           ]
-        },
-        {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 1,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "min": 4.0,
-                "max": 7.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
         }
       ]
     },
@@ -507,20 +492,6 @@
                   "color": "black"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 10,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 2
-              }
             }
           ]
         }

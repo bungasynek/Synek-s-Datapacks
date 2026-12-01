@@ -1,0 +1,28 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"cookingtime": 200,
+	"experience": 0.35,
+	"ingredient": [
+			"betterend:chorus_grass",
+			"betterend:cave_grass",
+			"betterend:crystal_grass",
+			"betterend:shadow_plant",
+			"betterend:bushy_grass",
+			"betterend:amber_grass",
+			"betterend:jungle_grass",
+			"betterend:murkweed",
+			"betterend:needlegrass"
+		],
+	"result": {
+		"id": "minecraft:short_dry_grass"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

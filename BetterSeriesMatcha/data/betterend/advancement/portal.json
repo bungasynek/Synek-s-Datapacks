@@ -1,0 +1,44 @@
+{
+  "parent": "betterend:enter_end",
+  "criteria": {
+    "eternal_portal": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "betterend:eternal_portal"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.betterend.portal.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "betterend:eternal_pedestal"
+    },
+    "title": {
+      "translate": "advancements.betterend.portal.title"
+    }
+  },
+  "requirements": [
+    [
+      "eternal_portal"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

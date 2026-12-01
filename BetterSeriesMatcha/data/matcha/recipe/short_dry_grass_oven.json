@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"cookingtime": 100,
+	"experience": 0.35,
+	"ingredient": [
+			"betternether:swamp_grass",
+			"betternether:nether_grass",
+			"betternether:soul_grass",
+			"betternether:bone_grass",
+			"betternether:pale_gloomgrass",
+			"betternether:gloomgrass",
+			"betternether:sepia_bone_grass"
+		],
+	"result": {
+		"id": "minecraft:short_dry_grass"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

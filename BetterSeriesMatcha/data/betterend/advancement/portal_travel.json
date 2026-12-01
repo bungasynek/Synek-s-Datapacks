@@ -1,0 +1,33 @@
+{
+  "parent": "betterend:portal_on",
+  "criteria": {
+    "travel": {
+      "trigger": "betterend:portal_travel"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.betterend.portal_travel.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "minecraft:grass_block"
+    },
+    "title": {
+      "translate": "advancements.betterend.portal_travel.title"
+    }
+  },
+  "requirements": [
+    [
+      "travel"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

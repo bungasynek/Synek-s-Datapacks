@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:diamond",
+    "north": "minecraft:nether_star",
+    "north_east": "minecraft:diamond",
+    "north_west": "minecraft:diamond",
+    "south": "minecraft:diamond_block",
+    "south_east": "minecraft:diamond",
+    "south_west": "minecraft:diamond",
+    "west": "minecraft:diamond"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:mending": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.lu_ban",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_lu_ban"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

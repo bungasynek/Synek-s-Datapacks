@@ -1,0 +1,13 @@
+{
+  "amount": 2,
+  "random_sequence": "betterend:trade_set/end_trader/level_4",
+  "trades": "#betterend:end_trader/level_4",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

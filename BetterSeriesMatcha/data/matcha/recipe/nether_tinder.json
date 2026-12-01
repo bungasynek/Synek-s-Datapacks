@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		"minecraft:stick",
+		[
+			"betternether:swamp_grass",
+			"betternether:nether_grass",
+			"betternether:soul_grass",
+			"betternether:bone_grass",
+			"betternether:pale_gloomgrass",
+			"betternether:gloomgrass",
+			"betternether:sepia_bone_grass"
+		],
+		"minecraft:stick"
+	],
+	"result": {
+		"id": "minecraft:flint_and_steel",
+		"components": {
+			"minecraft:max_damage": 1,
+			"minecraft:item_model": "matcha:tinder",
+			"minecraft:item_name": {
+				"translate": "item.kleispack.tinder"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

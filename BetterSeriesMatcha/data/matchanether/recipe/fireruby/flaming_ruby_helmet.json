@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#betternether:flaming_ruby/repair",
+  "base": "betternether:nether_ruby_helmet",
+  "result": {
+    "id": "betternether:flaming_ruby_helmet",
+    "components": {
+      "minecraft:item_name": {
+        "text": "Fireruby Helmet",
+        "color": "red",
+        "italic": false
+      },
+      "minecraft:max_damage": 462,
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.armour",
+          "with": [
+            "3"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.armour_toughness",
+          "with": [
+            "2.6"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.knockback_resistance",
+          "with": [
+            "3"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "block.betternether.gloomsculk_crystal",
+          "color": "dark_gray",
+          "italic": false
+        },
+        {
+          "translate": "block.betternether.gloomsculk_geode_crystal",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "template": "betternether:flaming_ruby_upgrade_smithing_template",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

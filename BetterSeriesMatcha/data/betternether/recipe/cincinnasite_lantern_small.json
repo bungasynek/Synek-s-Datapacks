@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_cincinnasite_lantern_small",
+  "key": {
+    "I": "betternether:cincinnasite_ingot",
+    "L": "betternether:cincinnasite_lantern"
+  },
+  "pattern": [
+    "I",
+    "L"
+  ],
+  "result": {
+    "count": 4,
+    "id": "betternether:cincinnasite_lantern_small"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

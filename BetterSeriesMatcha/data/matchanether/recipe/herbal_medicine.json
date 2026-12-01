@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_herbal_medicine",
+  "ingredients": [
+    "betternether:agave_leaf",
+    "betternether:black_apple",
+    "betternether:stalagnate_bowl",
+    "betternether:hook_mushroom_cooked",
+    "minecraft:nether_wart"
+  ],
+  "result": {
+    "id": "betternether:herbal_medicine",
+    "components": {
+      "minecraft:lore": [
+        {
+          "text": "\ue030\ue030\ue030\ue030\ue030\ue030",
+          "color": "red",
+          "italic": false
+        },
+        {
+          "text": "\ue030\ue030\ue030\ue030 (4:00)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "effect.kleispack.fire_resistance",
+          "with": [
+            "4:00"
+          ],
+          "color": "gold",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 2,
+                "duration": 144,
+                "show_particles": false,
+                "show_icon": false
+              },
+              {
+                "id": "minecraft:fire_resistance",
+                "amplifier": 0,
+                "duration": 4800,
+                "show_particles": false,
+                "show_icon": true
+              },
+              {
+                "id": "minecraft:health_boost",
+                "amplifier": 1,
+                "duration": 4800,
+                "show_particles": false,
+                "show_icon": true
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_agave_medicine",
+  "ingredients": [
+    "betternether:agave_leaf",
+    "betternether:agave_leaf",
+    "betternether:stalagnate_bowl",
+    "betternether:agave_leaf"
+  ],
+  "result": {
+    "id": "betternether:agave_medicine",
+    "components": {
+      "minecraft:lore": [
+        {
+          "text": "\ue030\ue030\ue030",
+          "color": "red",
+          "italic": false
+        },
+        {
+          "translate": "effect.kleispack.fire_resistance",
+          "with": [
+            "5:00"
+          ],
+          "color": "gold",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 2,
+                "duration": 72,
+                "show_particles": false,
+                "show_icon": false
+              },
+              {
+                "id": "minecraft:fire_resistance",
+                "amplifier": 0,
+                "duration": 6000,
+                "show_particles": false,
+                "show_icon": true
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.betternether.ruby_fire",
+    "color": "#ff5349"
+  },
+  "effects": {
+    "minecraft:knockback": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 2.0
+          }
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "affected": "attacker",
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "minecraft:damage_entity",
+              "damage_type": "minecraft:indirect_magic",
+              "max_damage": 7.0,
+              "min_damage": 2.0
+            },
+            {
+              "type": "minecraft:change_item_damage",
+              "amount": 1.0
+            },
+            {
+              "type": "minecraft:ignite",
+              "duration": 5.0
+            },
+            {
+              "type": "minecraft:apply_impulse",
+              "coordinate_scale": [
+                1.0,
+                0.0,
+                1.0
+              ],
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "magnitude": {
+                "type": "minecraft:linear",
+                "base": 0.6,
+                "per_level_above_first": 0.3
+              }
+            }
+          ]
+        },
+        "enchanted": "victim",
+        "requirements": {
+          "type": "minecraft:random_chance",
+          "chance": {
+            "type": "minecraft:enchantment_level",
+            "amount": {
+              "type": "minecraft:linear",
+              "base": 0.5,
+              "per_level_above_first": 0.5
+            }
+          }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 120,
+    "per_level_above_first": 20
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 20,
+    "per_level_above_first": 20
+  },
+  "primary_items": "#betternether:flaming_ruby_primary",
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#betternether:flaming_ruby_enchantable",
+  "weight": 10,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

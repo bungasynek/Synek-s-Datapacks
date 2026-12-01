@@ -5,15 +5,15 @@
     "description": [
       {
         "text": "Additional Resource Pack for Synek's datapacks",
-        "color": "#cee405",
+        "color": "#32cd32",
         "bold": true
       },
       {
         "text": "\n"
       },
       {
-        "text": "--Version 5.1--",
-        "color": "#908b8b",
+        "text": "Version 6",
+        "color": "#a9a9a9",
         "bold": false
       }
     ]

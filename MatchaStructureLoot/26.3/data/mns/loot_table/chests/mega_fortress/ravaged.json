@@ -82,11 +82,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:glowstone_dust",
           "weight": 15
         },

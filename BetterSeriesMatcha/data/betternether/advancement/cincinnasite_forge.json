@@ -1,0 +1,33 @@
+{
+  "parent": "betternether:cincinnasite_ore",
+  "criteria": {
+    "use_forge": {
+      "trigger": "betternether:used_forge"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.betternether.cincinnasite_forge.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "betternether:cincinnasite_forge"
+    },
+    "title": {
+      "translate": "advancements.betternether.cincinnasite_forge.title"
+    }
+  },
+  "requirements": [
+    [
+      "use_forge"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

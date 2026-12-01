@@ -1,0 +1,397 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "agave"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:agave"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "barrel_cactus"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:barrel_cactus"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "black_apple"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "matchanether:all/betternether/black_apple"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "black_bush"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:black_bush"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "egg_plant"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:egg_plant"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "ink_bush"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:ink_bush_seed"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "reeds"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:nether_reed_stem"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "nether_cactus"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:nether_cactus"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "nether_grass"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:nether_grass"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "orange_mushroom"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:orange_mushroom"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "red_mold"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:red_mold"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "gray_mold"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:gray_mold"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "magma_flower"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:magma_flower"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "nether_wart"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:wart_seed"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "willow"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:willow_sapling"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "smoker"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:smoker"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "wart"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_wart"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "jungle_plant"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:jungle_plant"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "jellyfish_mushroom"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:jellyfish_mushroom_sapling"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "swamp_grass"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:swamp_grass"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "soul_grass"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:soul_grass"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "bone_grass"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:bone_grass"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "bone_mushroom"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:bone_mushroom"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "betternether:potted_plant",
+        "state": {
+          "plant": "gloomwood"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:gloomwood_sapling"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_tag_betternether_nether_ruby/repair": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#betternether:nether_ruby/repair"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "matchanether:netherruby/nether_ruby_boots"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tag_betternether_nether_ruby/repair"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "matchanether:netherruby/nether_ruby_boots"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

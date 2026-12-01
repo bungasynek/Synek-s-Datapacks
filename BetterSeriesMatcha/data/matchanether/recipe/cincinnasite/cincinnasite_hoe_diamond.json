@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#betternether:cincinnasite_diamond/repair",
+  "base": "betternether:cincinnasite_hoe",
+  "result": {
+    "id": "betternether:cincinnasite_hoe_diamond",
+    "components": {
+      "minecraft:max_damage": 2061,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/hoe",
+            "speed": 8.2,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.mining_speed",
+          "with": [
+            "8.2"
+          ],
+          "color": "blue",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "1.7"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "4.3"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.minecraft.diamond",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "template": "betternether:cincinnasite_diamond_upgrade_smithing_template",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#betternether:cincinnasite_diamond/repair",
+  "base": "betternether:cincinnasite_pickaxe",
+  "result": {
+    "id": "betternether:cincinnasite_pickaxe_diamond",
+    "components": {
+      "minecraft:max_damage": 2061,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 8.2,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:stored_enchantments": {
+        "betternether:obsidian_breaker": 2
+      },
+      "minecraft:lore": [
+        {
+          "text": " II"
+        },
+        {
+          "translate": "desc.kleispack.mining_speed",
+          "with": [
+            "8.2"
+          ],
+          "color": "blue",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "5.7"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "1.5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.minecraft.diamond",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "template": "betternether:cincinnasite_diamond_upgrade_smithing_template",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

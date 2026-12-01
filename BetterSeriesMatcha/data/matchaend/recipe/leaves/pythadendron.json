@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_agave_medicine",
+  "ingredients": [
+    "betterend:pythadendron_leaves"
+  ],
+  "result": {
+    "id": "betterend:pythadendron_sapling"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

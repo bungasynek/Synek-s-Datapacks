@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "betternether:flaming_ruby_leggings",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "Fireruby Leggings",
+                  "color": "red",
+                  "italic": false
+                },
+                "minecraft:max_damage": 630,
+                "minecraft:lore": [
+                  {
+                    "translate": "desc.kleispack.armour",
+                    "with": [
+                      "6"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.armour_toughness",
+                    "with": [
+                      "2.6"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.knockback_resistance",
+                    "with": [
+                      "3"
+                    ],
+                    "color": "dark_green",
+                    "italic": false
+                  },
+                  {
+                    "translate": "desc.kleispack.repaired_with",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "block.betternether.gloomsculk_crystal",
+                    "color": "dark_gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "block.betternether.gloomsculk_geode_crystal",
+                    "color": "dark_gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers"
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "version": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

@@ -40,21 +40,6 @@
           ]
         },
         {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 18,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 8.0,
-                "max": 18.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
-        {
           "name": "minecraft:blaze_rod",
           "type": "minecraft:item",
           "weight": 18,
@@ -398,21 +383,6 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 3.0,
-                "max": 9.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
         {
           "name": "minecraft:blaze_rod",
           "type": "minecraft:item",

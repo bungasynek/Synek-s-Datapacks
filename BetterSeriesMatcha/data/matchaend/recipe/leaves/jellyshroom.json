@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_agave_medicine",
+  "ingredients": [
+    "betterend:jellyshroom_cap_purple"
+  ],
+  "result": {
+    "id": "betterend:small_jellyshroom"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

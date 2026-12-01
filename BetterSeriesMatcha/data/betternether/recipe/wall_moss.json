@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_wall_moss",
+  "ingredients": [
+    "betternether:nether_grass"
+  ],
+  "result": {
+    "id": "betternether:wall_moss"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

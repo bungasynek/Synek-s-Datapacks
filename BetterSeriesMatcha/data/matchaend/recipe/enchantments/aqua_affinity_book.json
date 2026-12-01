@@ -1,0 +1,44 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:nautilus_shell",
+    "north": "minecraft:nautilus_shell",
+    "south": "minecraft:nautilus_shell",
+    "west": "minecraft:nautilus_shell",
+    "south-west": "betterend:enchanted_petal"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:depth_strider": 3,
+        "minecraft:riptide": 2,
+        "minecraft:aqua_affinity": 1,
+        "minecraft:respiration": 3
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.yamm",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_yamm"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

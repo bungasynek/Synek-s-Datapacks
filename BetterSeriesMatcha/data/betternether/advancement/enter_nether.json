@@ -1,0 +1,35 @@
+{
+  "parent": "betternether:root",
+  "criteria": {
+    "entered_nether": {
+      "conditions": {
+        "to": "minecraft:the_nether"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.betternether.enter_nether.description"
+    },
+    "icon": {
+      "id": "betternether:jungle_moss"
+    },
+    "title": {
+      "translate": "advancements.betternether.enter_nether.title"
+    }
+  },
+  "requirements": [
+    [
+      "entered_nether"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

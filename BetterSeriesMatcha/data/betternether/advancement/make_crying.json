@@ -1,0 +1,81 @@
+{
+  "parent": "betternether:blue_obsidian",
+  "criteria": {
+    "made_blue_crying": {
+      "conditions": {
+        "item": {
+          "items": "betternether:blue_crying_obsidian"
+        }
+      },
+      "trigger": "betternether:convert_by_lightning"
+    },
+    "made_blue_weeping": {
+      "conditions": {
+        "item": {
+          "items": "minecraft:crying_obsidian"
+        }
+      },
+      "trigger": "betternether:convert_by_lightning"
+    },
+    "made_crying": {
+      "conditions": {
+        "item": {
+          "items": "betternether:blue_weeping_obsidian"
+        }
+      },
+      "trigger": "betternether:convert_by_lightning"
+    },
+    "made_weeping": {
+      "conditions": {
+        "item": {
+          "items": "betternether:weeping_obsidian"
+        }
+      },
+      "trigger": "betternether:convert_by_lightning"
+    }
+  },
+  "display": {
+    "description": [
+    {
+    "text": "❤ ",
+    "color": "aqua"
+    },
+    {
+    "translate": "advancements.betternether.make_crying.description",
+    "color": "gray"
+    }
+    ],
+    "frame": "challenge",
+    "icon": {
+      "id": "betternether:blue_weeping_obsidian"
+    },
+    "title": {
+      "translate": "advancements.betternether.make_crying.title"
+    }
+  },
+  "requirements": [
+    [
+      "made_blue_crying"
+    ],
+    [
+      "made_crying"
+    ],
+    [
+      "made_blue_weeping"
+    ],
+    [
+      "made_weeping"
+    ]
+  ],
+  "rewards": {
+  "loot": ["matcha:advancement/crystal_heart_1"]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

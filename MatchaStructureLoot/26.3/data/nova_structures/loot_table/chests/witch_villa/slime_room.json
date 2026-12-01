@@ -61,11 +61,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:ochre_froglight"
         },
         {

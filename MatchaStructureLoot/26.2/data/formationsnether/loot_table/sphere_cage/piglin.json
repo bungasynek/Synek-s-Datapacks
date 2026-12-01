@@ -93,21 +93,6 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:magma_cream",
-          "weight": 3,
-          "type": "minecraft:item"
-        },
-        {
-          "functions": [
-            {
-              "count": {
-                "min": 1.0,
-                "max": 4.0
-              },
-              "add": false,
-              "function": "minecraft:set_count"
-            }
-          ],
           "name": "minecraft:nether_wart",
           "weight": 3,
           "type": "minecraft:item"

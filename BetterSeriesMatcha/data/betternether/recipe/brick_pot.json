@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_brick_pot",
+  "key": {
+    "#": "minecraft:nether_brick",
+    "N": "minecraft:soul_sand"
+  },
+  "pattern": [
+    "#N#",
+    " # "
+  ],
+  "result": {
+    "id": "betternether:brick_pot"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

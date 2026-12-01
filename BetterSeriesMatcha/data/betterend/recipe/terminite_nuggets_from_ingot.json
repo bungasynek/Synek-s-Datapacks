@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "end_metal_ingot",
+  "ingredients": [
+    "betterend:terminite_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "betterend:terminite_nugget"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:fire_charge",
+    "north": "minecraft:fire_charge",
+    "north_east": "minecraft:gold_ingot",
+    "north_west": "minecraft:gold_ingot",
+    "south": "minecraft:fire_charge",
+    "south_east": "minecraft:gold_ingot",
+    "south_west": "minecraft:gold_ingot",
+    "west": "minecraft:fire_charge"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:flame": 1,
+        "minecraft:fire_aspect": 1,
+        "minecraft:fire_protection": 3
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.yama",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_yama"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

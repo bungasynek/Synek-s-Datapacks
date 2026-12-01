@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "north": "minecraft:golden_hoe",
+    "north_east": "minecraft:golden_apple",
+    "north_west": "minecraft:golden_apple",
+    "south": "minecraft:blue_ice",
+    "west": "minecraft:blue_ice",
+    "east": "minecraft:blue_ice",
+    "south_east": "minecraft:golden_apple",
+    "south_west": "minecraft:golden_apple"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:frost_walker": 2,
+        "matcha:freezing_protection": 2
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.demeter",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_demeter"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

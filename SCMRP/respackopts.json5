@@ -2,12 +2,14 @@
   'id': 'SCMRP',
   'version': 5,
   'capabilities': [
-    'FileFilter'
+    'FileFilter',
+	'DirFilter'
   ],
   'conf': {
     'UseNewMatchasdelightStoveTexture': true,
 	'UseMatchaDirtTextureinTRMT': true,
-  'UseMatchaBrickTextureForCDCounter': true
+  'UseMatchaBrickTextureForCDCounter': true,
+  'UseCustomBetterSeriesTextures': true
   }
 }
 	

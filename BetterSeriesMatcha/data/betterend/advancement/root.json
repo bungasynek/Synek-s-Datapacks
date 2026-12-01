@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "welcome": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {}
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/end",
+    "description": {
+      "translate": "advancements.betterend.root.description"
+    },
+    "icon": {
+      "id": "betterend:end_mycelium"
+    },
+    "title": {
+      "translate": "advancements.betterend.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "welcome"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

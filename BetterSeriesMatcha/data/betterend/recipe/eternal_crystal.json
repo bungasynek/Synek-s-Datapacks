@@ -1,0 +1,26 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "betterend:crystal_shards",
+    "north": "betterend:crystal_shards",
+    "north_east": "betterend:ender_shard",
+    "north_west": "betterend:ender_shard",
+    "south": "betterend:crystal_shards",
+    "south_east": "betterend:ender_shard",
+    "south_west": "betterend:ender_shard",
+    "west": "betterend:crystal_shards"
+  },
+  "input": "minecraft:end_crystal",
+  "result": {
+    "item": "betterend:eternal_crystal"
+  },
+  "time": 250,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -136,21 +136,6 @@
           "value": "matcha:equipment/copper/sword"
         },
         {
-          "name": "minecraft:magma_cream",
-          "type": "minecraft:item",
-          "weight": 30,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 7.0,
-                "max": 15.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
-        {
           "name": "minecraft:ancient_debris",
           "type": "minecraft:item",
           "weight": 30,

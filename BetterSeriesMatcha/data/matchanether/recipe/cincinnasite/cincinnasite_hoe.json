@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "hoe",
+  "key": {
+    "#": "betternether:cincinnasite_ingot",
+    "I": "betternether:nether_reed_stem"
+  },
+  "pattern": [
+    "##",
+    " I",
+    " I"
+  ],
+  "result": {
+    "id": "betternether:cincinnasite_hoe",
+    "components": {
+      "minecraft:max_damage": 512,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/hoe",
+            "speed": 6.2,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:lore": [
+        {
+          "translate": "desc.kleispack.mining_speed",
+          "with": [
+            "6.2"
+          ],
+          "color": "blue",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.attack_damage",
+          "with": [
+            "1.5"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.cooldown",
+          "with": [
+            "3.2"
+          ],
+          "color": "dark_green",
+          "italic": false
+        },
+        {
+          "translate": "desc.kleispack.repaired_with",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.betternether.cincinnasite_ingot",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:custom_data": {
+        "version": 1
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

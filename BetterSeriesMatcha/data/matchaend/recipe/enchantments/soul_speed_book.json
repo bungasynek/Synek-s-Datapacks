@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:echo_shard",
+    "north": "minecraft:iron_hoe",
+    "north_east": "minecraft:sculk",
+    "north_west": "minecraft:sculk",
+    "south": "minecraft:echo_shard",
+    "south_east": "minecraft:sculk",
+    "south_west": "minecraft:sculk",
+    "west": "minecraft:echo_shard"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:swift_sneak": 2,
+        "minecraft:soul_speed": 2
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.cronus",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_cronus"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "betterend:thallasium_bulb_lantern",
+    "minecraft:green_dye"
+  ],
+  "result": {
+    "id": "betterend:thallasium_bulb_lantern_green"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

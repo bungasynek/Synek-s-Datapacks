@@ -1,0 +1,21 @@
+{
+  "type": "bclib:alloying",
+  "experience": 6.0,
+  "ingredients": [
+    "minecraft:ancient_debris",
+    "minecraft:ancient_debris"
+  ],
+  "result": {
+    "count": 3,
+    "item": "minecraft:netherite_scrap"
+  },
+  "smelttime": 1000,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

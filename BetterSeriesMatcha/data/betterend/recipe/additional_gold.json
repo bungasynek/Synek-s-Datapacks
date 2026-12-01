@@ -1,0 +1,20 @@
+{
+  "type": "bclib:alloying",
+  "experience": 3.0,
+  "ingredients": [
+    "#betterend:alloying_gold",
+    "#betterend:alloying_gold"
+  ],
+  "result": {
+    "count": 3,
+    "item": "minecraft:gold_ingot"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

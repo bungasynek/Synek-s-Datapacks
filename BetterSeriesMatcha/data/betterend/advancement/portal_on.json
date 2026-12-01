@@ -1,0 +1,32 @@
+{
+  "parent": "betterend:portal",
+  "criteria": {
+    "turn_on": {
+      "trigger": "betterend:portal_on"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.betterend.portal_on.description"
+    },
+    "icon": {
+      "id": "betterend:eternal_crystal"
+    },
+    "title": {
+      "translate": "advancements.betterend.portal_on.title"
+    }
+  },
+  "requirements": [
+    [
+      "turn_on"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

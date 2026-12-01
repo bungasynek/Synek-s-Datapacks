@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:end_stone",
+    "T": "betterend:thallasium_ingot",
+    "V": "#wover:furnaces"
+  },
+  "pattern": [
+    "T#T",
+    "V V",
+    "T#T"
+  ],
+  "result": {
+    "id": "betterend:end_stone_smelter"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

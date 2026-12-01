@@ -1,0 +1,46 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:lapis_lazuli",
+    "north": "minecraft:prismarine_crystals",
+    "north_east": "minecraft:blaze_spawn_egg",
+    "north_west": "minecraft:blaze_spawn_egg",
+    "south": "minecraft:lapis_lazuli",
+    "south_east": "minecraft:blaze_spawn_egg",
+    "south_west": "minecraft:blaze_spawn_egg",
+    "west": "minecraft:lapis_lazuli"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "matcha:warding_2": 1,
+        "minecraft:smite": 2
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.man",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_warding"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

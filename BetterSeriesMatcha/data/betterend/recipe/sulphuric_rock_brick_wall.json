@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wall",
+  "key": {
+    "*": "betterend:sulphuric_rock_brick"
+  },
+  "pattern": [
+    "***",
+    "***"
+  ],
+  "result": {
+    "count": 6,
+    "id": "betterend:sulphuric_rock_brick_wall"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

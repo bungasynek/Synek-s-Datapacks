@@ -107,7 +107,7 @@
           "weight": 15
         },
         {
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "modifier": [
             {
               "type": "minecraft:set_count",
@@ -119,11 +119,11 @@
               "add": false
             }
           ],
-          "name": "minecraft:apple",
-          "weight": 20
+          "weight": 20,
+          "value": "matcha:food/minecraft/apple"
         },
         {
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "modifier": [
             {
               "type": "minecraft:set_count",
@@ -135,8 +135,8 @@
               "add": false
             }
           ],
-          "name": "minecraft:bread",
-          "weight": 20
+          "weight": 20,
+          "value": "matcha:food/minecraft/bread"
         },
         {
           "type": "minecraft:item",
@@ -200,22 +200,6 @@
       "bonus_rolls": 0,
       "entries": [
         {
-          "type": "minecraft:item",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 8
-              },
-              "add": false
-            }
-          ],
-          "name": "minecraft:rotten_flesh",
-          "weight": 2
-        },
-		    {
           "type": "minecraft:item",
           "modifier": [
             {

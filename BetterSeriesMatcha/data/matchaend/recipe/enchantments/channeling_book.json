@@ -1,0 +1,45 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:prismarine_crystals",
+    "north": "minecraft:prismarine_crystals",
+    "north_east": "minecraft:glowstone_dust",
+    "north_west": "minecraft:glowstone_dust",
+    "south": "minecraft:gold_ingot",
+    "south_east": "minecraft:glowstone_dust",
+    "south_west": "minecraft:glowstone_dust",
+    "west": "minecraft:prismarine_crystals"
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:smite": 5,
+        "minecraft:channeling": 1
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.god_king",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_god_king"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

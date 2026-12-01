@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": [
+      "betterend:violecite",
+      "betterend:violecite_brick",
+      "betterend:violecite_tiles"
+    ],
+    "P": "minecraft:purpur_block"
+  },
+  "pattern": [
+    "#P",
+    "P#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "betterend:missing_tile"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

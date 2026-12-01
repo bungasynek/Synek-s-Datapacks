@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "betterend:tenanea_planks",
+    "L": "betterend:tenanea_leaves",
+    "M": "betterend:silk_moth_matrix"
+  },
+  "pattern": [
+    "#L#",
+    "LML",
+    "#L#"
+  ],
+  "result": {
+    "id": "betterend:silk_moth_hive"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

@@ -96,11 +96,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:magma_cream",
-          "weight": 15
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:ghast_tear",
           "weight": 10
         },

@@ -1,0 +1,18 @@
+{
+  "type": "bclib:smithing",
+  "allowedTools": "betterend:anvil_tool/iron",
+  "anvilLevel": 2,
+  "damage": 3,
+  "input": "betterend:ender_shard",
+  "result": {
+    "item": "betterend:ender_dust"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

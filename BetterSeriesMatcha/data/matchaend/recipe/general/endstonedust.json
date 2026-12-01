@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_agave_medicine",
+  "ingredients": [
+    "minecraft:end_stone"
+  ],
+  "result": {
+    "id": "betterend:endstone_dust",
+    "count": 2
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

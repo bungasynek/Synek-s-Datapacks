@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "betterend:aeternium_ingot",
+  "base": "betterend:terminite_anvil",
+  "result": {
+    "id": "betterend:aeternium_anvil"
+  },
+  "template": "betterend:aeternium_upgrade_smithing_template",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

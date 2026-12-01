@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "end_metal_anvil",
+  "key": {
+    "#": [
+      "betterend:thallasium_block",
+      "betterend:thallasium_tile"
+    ],
+    "I": "betterend:thallasium_ingot"
+  },
+  "pattern": [
+    "###",
+    " I ",
+    "III"
+  ],
+  "result": {
+    "id": "betterend:thallasium_anvil"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

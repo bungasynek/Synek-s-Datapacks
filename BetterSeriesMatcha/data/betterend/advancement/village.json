@@ -1,0 +1,56 @@
+{
+  "parent": "betterend:all_the_biomes",
+  "criteria": {
+    "end_village": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "betterend:end_village"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": [
+      {
+        "text": " ",
+        "color": "#ac7b5c"
+      },
+      {
+        "translate": "advancements.betterend.village.description",
+        "color": "gray"
+      }
+    ],
+    "frame": "goal",
+    "icon": {
+      "id": "betterend:tenanea_door"
+    },
+    "title": {
+      "translate": "advancements.betterend.village.title"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "matcha:advancement/obol_1"
+    ]
+  },
+  "requirements": [
+    [
+      "end_village"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

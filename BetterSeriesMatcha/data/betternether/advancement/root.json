@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "welcome": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {}
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/nether",
+    "description": {
+      "translate": "advancements.betternether.root.description"
+    },
+    "icon": {
+      "id": "betternether:cincinnasite_lantern"
+    },
+    "title": {
+      "translate": "advancements.betternether.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "welcome"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betternether"
+      ]
+    }
+  ]
+}

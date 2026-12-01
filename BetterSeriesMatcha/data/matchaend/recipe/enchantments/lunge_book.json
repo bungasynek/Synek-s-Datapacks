@@ -1,0 +1,44 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:shield",
+    "north": "minecraft:red_dye",
+    "south": "minecraft:iron_helmet",
+    "west": [
+      "minecraft:iron_sword",
+      "minecraft:iron_spear"
+    ]
+  },
+  "group": "enchantment",
+  "input": "minecraft:paper",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:lunge": 2,
+        "minecraft:breach": 2
+      },
+      "minecraft:item_name": {
+        "translate": "item.kleispack.blessing"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.kleispack.blessing.ares",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model": "matcha:blessing_ares"
+    },
+    "count": 1,
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 300,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}

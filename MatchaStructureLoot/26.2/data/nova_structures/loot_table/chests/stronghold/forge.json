@@ -10,7 +10,7 @@
           "weight": 3
         },
 		{
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "modifier": [
             {
               "type": "set_damage",
@@ -21,10 +21,10 @@
               }
             }
           ],
-          "name": "minecraft:iron_pickaxe"
+          "value": "matcha:equipment/iron/pickaxe"
         },
         {
-          "type": "minecraft:item",
+          "type": "minecraft:loot_table",
           "modifier": [
             {
               "type": "set_damage",
@@ -35,7 +35,7 @@
               }
             }
           ],
-          "name": "minecraft:iron_axe"
+          "value": "matcha:equipment/iron/axe"
         }
       ]
     },

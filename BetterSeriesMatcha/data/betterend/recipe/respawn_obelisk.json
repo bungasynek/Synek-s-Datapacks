@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "betterend:amber_block",
+    "C": "betterend:aurora_crystal",
+    "S": "betterend:eternal_crystal"
+  },
+  "pattern": [
+    "CSC",
+    "CSC",
+    "AAA"
+  ],
+  "result": {
+    "id": "betterend:respawn_obelisk"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "betterend"
+      ]
+    }
+  ]
+}
