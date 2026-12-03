@@ -311,24 +311,6 @@
           ]
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 7,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:fire_aspect",
-                "minecraft:flame",
-                "minecraft:fire_protection",
-                "minecraft:soul_speed",
-                "minecraft:unbreaking",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:potion",
           "type": "minecraft:item",
           "weight": 10,

@@ -385,15 +385,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "minecraft:mending"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "weight": 4,
           "modifier": {
             "type": "minecraft:enchant_randomly",

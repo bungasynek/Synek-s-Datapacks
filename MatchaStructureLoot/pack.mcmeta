@@ -12,7 +12,7 @@
         "text": "\n"
       },
       {
-        "text": "Version 4.4",
+        "text": "Version 5",
         "color": "#908b8b"
       }
     ]
@@ -30,5 +30,13 @@
         "max_format": 107
       }
     ]
-  }
+  },
+  "filter": {
+  "block": [
+    {
+      "namespace": "village_taverns",
+      "path": "villager_trade/*|trade_set/*"
+    }
+  ]
+}
 }

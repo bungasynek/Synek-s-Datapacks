@@ -161,16 +161,6 @@
         {
           "type": "empty",
           "weight": 30
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "levels": 5,
-            "options": "#nova_structures:spiteful",
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ],
       "rolls": 1

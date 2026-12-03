@@ -108,20 +108,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 6,
-          "modifier": {
-            "levels": {
-              "max": 15,
-              "min": 5,
-              "type": "uniform"
-            },
-            "options": "#nova_structures:illagers_bane",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "weight": 3,
           "modifier": {
             "levels": {

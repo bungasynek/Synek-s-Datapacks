@@ -1,0 +1,27 @@
+{
+  "structures": [
+    {
+      "structure": "epic:witch_hut",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 14357620,
+    "locate_offset": [
+      3,
+      0,
+      3
+    ],
+    "spacing": 32,
+    "separation": 8
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_epic_structureswitchhuts"
+      ]
+    }
+  ]
+}

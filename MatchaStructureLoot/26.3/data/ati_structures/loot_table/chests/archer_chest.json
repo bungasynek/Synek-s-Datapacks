@@ -239,17 +239,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:bow",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ]
+          "name": "minecraft:bow"
         }
       ]
     },
@@ -258,38 +248,11 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 100
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+           
           "value": "matcha:equipment/gold/chestplate"
         },
         {
-          "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+          "type": "minecraft:loot_table", 
           "value": "matcha:equipment/chainmail/chestplate"
         }
       ]
@@ -299,38 +262,11 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 100
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+           
           "value": "matcha:equipment/gold/leggings"
         },
         {
-          "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+          "type": "minecraft:loot_table", 
           "value": "matcha:equipment/chainmail/leggings"
         }
       ]
@@ -340,38 +276,11 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 100
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+           
           "value": "matcha:equipment/gold/boots"
         },
         {
-          "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "condition": {
-                "chance": 0.5,
-                "type": "minecraft:random_chance"
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
+          "type": "minecraft:loot_table", 
           "value": "matcha:equipment/chainmail/boots"
         }
       ]

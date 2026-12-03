@@ -178,14 +178,6 @@
             "id": "weaving",
             "type": "set_potion"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:antidote",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 2

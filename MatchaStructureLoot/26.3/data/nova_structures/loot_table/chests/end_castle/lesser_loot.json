@@ -274,15 +274,6 @@
             "options": "#nova_structures:structure/end",
             "type": "enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": {

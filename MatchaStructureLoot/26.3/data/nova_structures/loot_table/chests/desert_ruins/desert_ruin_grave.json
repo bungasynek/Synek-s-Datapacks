@@ -129,15 +129,6 @@
           "name": "minecraft:dune_armor_trim_smithing_template"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 50,
-          "modifier": {
-            "options": "#nova_structures:outreach",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
           "type": "minecraft:empty",
           "weight": 50
         }

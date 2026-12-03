@@ -1,0 +1,47 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	  "pattern": [
+    "#o#",
+    "WEW",
+    "/G/"
+  ],
+  "key": {
+    "#": "minecraft:nether_wart",
+    "o": "minecraft:diamond",
+    "W": "minecraft:wither_skeleton_skull",
+    "E": "minecraft:enchanted_book",
+    "/": "minecraft:arrow",
+    "G": "minecraft:gold_block"
+  },
+
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:wither_coated": 2,
+				"nova_structures:power": 3
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Moros",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_wither_coated"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

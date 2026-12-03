@@ -74,14 +74,6 @@
             "options": "#nova_structures:structure/illager",
             "type": "minecraft:enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:illagers_bane",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

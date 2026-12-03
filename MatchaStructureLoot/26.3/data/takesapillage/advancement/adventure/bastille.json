@@ -1,0 +1,58 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_bricks"
+    },
+    "title": {
+      "translate": "advancements.takesapillage.bastille.title"
+    },
+    "description": [
+      {
+        "text": "",
+        "color": "#ac7b5c"
+      },
+      {
+        "translate": "advancements.takesapillage.bastille.description",
+        "color": "gray"
+      }
+    ],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_bastille": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "takesapillage:bastille"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "matcha:advancement/obol_1"
+    ]
+  },
+  "requirements": [
+    [
+      "in_bastille"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "takesapillage"
+      ]
+    }
+  ]
+}

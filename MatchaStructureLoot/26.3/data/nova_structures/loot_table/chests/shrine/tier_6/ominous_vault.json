@@ -168,19 +168,6 @@
               },
               "options": "#nova_structures:structure/shrine_ominous",
               "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 15,
-                "min": 5
-              },
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.75
-              },
-              "type": "minecraft:enchant_with_levels"
             }
           ]
         }
@@ -285,19 +272,6 @@
                 "min": 10
               },
               "options": "#nova_structures:structure/shrine_ominous",
-              "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 10,
-                "min": 5
-              },
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.75
-              },
               "type": "minecraft:enchant_with_levels"
             }
           ]

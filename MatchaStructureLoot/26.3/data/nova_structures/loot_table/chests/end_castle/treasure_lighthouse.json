@@ -154,15 +154,6 @@
         {
           "type": "item",
           "name": "minecraft:spire_armor_trim_smithing_template"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     }

@@ -1,0 +1,45 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SHS",
+		"CBC",
+		"SJS"
+	],
+	"key": {
+		"S": "minecraft:wind_charge",
+		"B": "minecraft:enchanted_book",
+		"H": "minecraft:gold_block",
+		"C": "minecraft:chorus_fruit",
+		"J": "minecraft:red_mushroom"
+	},
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:gravity": 1,
+				"nova_structures:antidote": 1
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Aether",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_gravity"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

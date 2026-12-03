@@ -22,44 +22,6 @@
         {
           "type": "minecraft:loot_table",
           "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:protection": 4,
-                "minecraft:mending": 1
-              }
-            }
-          ],
-          "value": "matcha:equipment/diamond/chestplate"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:respiration": 3,
-                "minecraft:aqua_affinity": 1,
-                "minecraft:mending": 1
-              }
-            }
-          ],
-          "value": "matcha:equipment/diamond/helmet"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:depth_strider": 3,
-                "minecraft:unbreaking": 3
-              }
-            }
-          ],
           "value": "matcha:equipment/diamond/boots"
         }
       ]
@@ -85,19 +47,6 @@
           "type": "minecraft:loot_table",
           "weight": 3,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:mending": 1
-              }
-            }
-          ]
         }
       ]
     },

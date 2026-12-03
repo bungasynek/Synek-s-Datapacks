@@ -22,25 +22,7 @@
           "name": "minecraft:book",
           "weight": 1,
           "modifier": {
-            "options": "#nova_structures:ghasted",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
             "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
             "type": "minecraft:enchant_randomly"
           }
         }

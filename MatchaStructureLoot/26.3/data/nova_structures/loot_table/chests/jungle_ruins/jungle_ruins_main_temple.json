@@ -234,15 +234,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 15,
-          "modifier": {
-            "options": "#nova_structures:photosynthesis",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 25,
           "modifier": {

@@ -160,15 +160,6 @@
           }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:white_harness",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 3,
           "modifier": {

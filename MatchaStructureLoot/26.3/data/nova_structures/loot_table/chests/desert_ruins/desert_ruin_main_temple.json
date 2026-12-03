@@ -173,42 +173,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 20,
-          "modifier": {
-            "options": "#nova_structures:outreach",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "options": "minecraft:efficiency",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "weight": 10,
           "modifier": {
             "options": "minecraft:fire_protection",
-            "type": "minecraft:enchant_randomly"
-          }
-        }
-      ]
-    },
-    {
-      "bonus_rolls": 0,
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:outreach",
             "type": "minecraft:enchant_randomly"
           }
         }

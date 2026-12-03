@@ -56,15 +56,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:outreach",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:tnt",
           "weight": 5
         },
@@ -102,15 +93,6 @@
           "type": "minecraft:item",
           "name": "minecraft:honeycomb",
           "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "minecraft:efficiency",
-            "type": "minecraft:enchant_randomly"
-          }
         },
         {
           "type": "minecraft:item",

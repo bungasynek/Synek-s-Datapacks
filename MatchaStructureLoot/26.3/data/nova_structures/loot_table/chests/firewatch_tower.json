@@ -578,15 +578,6 @@
         {
           "type": "item",
           "name": "minecraft:wayfinder_armor_trim_smithing_template"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:traveler",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     }

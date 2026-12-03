@@ -447,15 +447,6 @@
           "name": "minecraft:book",
           "weight": 3,
           "modifier": {
-            "options": "#nova_structures:traveler",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
             "options": "#minecraft:on_random_loot",
             "type": "minecraft:enchant_randomly"
           }

@@ -261,15 +261,6 @@
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
           "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:traveler",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 1

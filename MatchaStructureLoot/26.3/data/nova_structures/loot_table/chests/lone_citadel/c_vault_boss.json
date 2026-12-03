@@ -267,13 +267,9 @@
           "value": "matcha:equipment/diamond/spear"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:aerials_bane",
-            "type": "minecraft:enchant_randomly"
-          }
+          "type": "item",
+          "name": "minecraft:paper",
+          "weight": 4
         }
       ],
       "rolls": 1

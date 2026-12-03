@@ -29,5 +29,13 @@
       ]
     }
   ],
-  "random_sequence": "nova_structures:entities/chicken_jockey_zombie"
+  "random_sequence": "nova_structures:entities/chicken_jockey_zombie",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
 }

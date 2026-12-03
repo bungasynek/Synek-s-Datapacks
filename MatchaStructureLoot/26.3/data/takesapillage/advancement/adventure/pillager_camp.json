@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:dark_oak_log"
+    },
+    "title": {
+      "translate": "advancements.takesapillage.pillager_camp.title"
+    },
+    "description": {
+      "translate": "advancements.takesapillage.pillager_camp.description"
+    }
+  },
+  "criteria": {
+    "in_pillager_camp": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "takesapillage:pillager_camp"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "requirements": [
+    [
+      "in_pillager_camp"
+    ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "takesapillage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"SBS",
+		"SHS"
+	],
+	"key": {
+		"S": "minecraft:wind_charge",
+		"B": "minecraft:enchanted_book",
+		"H": "minecraft:gold_block"
+	},
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:illagers_bane": 3
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Ares",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_illager"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

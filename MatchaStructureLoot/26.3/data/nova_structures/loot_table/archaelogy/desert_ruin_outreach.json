@@ -6,11 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:outreach",
-            "type": "minecraft:enchant_randomly"
-          }
+          "name": "minecraft:paper"
         }
       ],
       "rolls": 1

@@ -27,33 +27,6 @@
             "options": "#nova_structures:structure/nether_keep",
             "type": "minecraft:enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

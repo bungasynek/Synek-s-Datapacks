@@ -233,23 +233,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:conductivity_curse",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:mending",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "modifier": {
             "levels": {
               "type": "minecraft:uniform",

@@ -17,15 +17,6 @@
               },
               "options": "#nova_structures:structure/shrine",
               "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
-              "type": "minecraft:enchant_with_levels"
             }
           ],
           "value": "matcha:equipment/iron/axe"
@@ -42,15 +33,6 @@
               },
               "options": "#nova_structures:structure/shrine",
               "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
-              "type": "minecraft:enchant_with_levels"
             }
           ],
           "value": "matcha:equipment/iron/sword"
@@ -66,15 +48,6 @@
                 "min": 10
               },
               "options": "#nova_structures:structure/shrine",
-              "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
               "type": "minecraft:enchant_with_levels"
             }
           ],
@@ -242,15 +215,6 @@
               },
               "options": "#nova_structures:structure/shrine",
               "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
-              "type": "minecraft:enchant_with_levels"
             }
           ],
           "value": "matcha:equipment/copper/axe"
@@ -267,15 +231,6 @@
               },
               "options": "#nova_structures:structure/shrine",
               "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
-              "type": "minecraft:enchant_with_levels"
             }
           ],
           "value": "matcha:equipment/copper/sword"
@@ -291,15 +246,6 @@
                 "min": 10
               },
               "options": "#nova_structures:structure/shrine",
-              "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
               "type": "minecraft:enchant_with_levels"
             }
           ],
@@ -330,15 +276,6 @@
                 "min": 10
               },
               "options": "#nova_structures:structure/shrine",
-              "type": "minecraft:enchant_with_levels"
-            },
-            {
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "condition": {
-                "type": "random_chance",
-                "chance": 0.5
-              },
               "type": "minecraft:enchant_with_levels"
             }
           ]

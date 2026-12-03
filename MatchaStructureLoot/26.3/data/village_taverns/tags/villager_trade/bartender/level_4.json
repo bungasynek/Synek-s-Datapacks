@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "village_taverns:bartender/4/apple_empanada",
+      "required": false
+    },
+    {
+      "id": "village_taverns:bartender/4/bunuelo",
+      "required": false
+    },
+    {
+      "id": "village_taverns:bartender/4/c_chip_cookie",
+      "required": false
+    },
+    {
+      "id": "village_taverns:bartender/4/cooked_cod",
+      "required": false
+    },
+    {
+      "id": "village_taverns:bartender/4/flour_bag",
+      "required": false
+    },
+    {
+      "id": "village_taverns:bartender/4/fried_egg",
+      "required": false
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "village_taverns"
+      ]
+    }
+  ]
+}

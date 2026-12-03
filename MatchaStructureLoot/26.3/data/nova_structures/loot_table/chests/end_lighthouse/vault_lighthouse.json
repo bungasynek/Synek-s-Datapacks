@@ -24,14 +24,6 @@
           "value": "matcha:food/matcha/grilled_melon"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
             "type": "minecraft:loot_table",
             "value": "matcha:treasure/divine_fragment",
             "weight": 5

@@ -260,16 +260,6 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "levels": 5,
-            "options": "#nova_structures:outreach",
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ],
       "rolls": 1

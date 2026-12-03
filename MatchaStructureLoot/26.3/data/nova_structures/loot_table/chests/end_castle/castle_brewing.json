@@ -351,15 +351,6 @@
             },
             "type": "set_count"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 4

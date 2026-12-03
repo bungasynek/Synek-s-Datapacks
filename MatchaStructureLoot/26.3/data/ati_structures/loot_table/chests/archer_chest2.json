@@ -322,30 +322,10 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
           "value": "matcha:equipment/iron/sword"
         },
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
           "value": "matcha:equipment/iron/axe"
         },
         {
@@ -397,30 +377,10 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
           "value": "matcha:equipment/iron/chestplate"
         },
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 20
-              },
-              "type": "minecraft:enchant_with_levels"
-            }
-          ],
           "value": "matcha:equipment/iron/helmet"
         },
         {

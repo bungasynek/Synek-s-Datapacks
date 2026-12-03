@@ -1,0 +1,46 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+    "###",
+    "GEG",
+    "LIL"
+  ],
+  "key": {
+    "#": "minecraft:wind_charge",
+    "G": "minecraft:gold_block",
+    "E": "minecraft:enchanted_book",
+    "L": "minecraft:lapis_lazuli",
+    "I": "minecraft:iron_boots"
+  },
+
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:aerials_bane": 3,	
+				"nova_structures:traveler": 2
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Caerus",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_traveler"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

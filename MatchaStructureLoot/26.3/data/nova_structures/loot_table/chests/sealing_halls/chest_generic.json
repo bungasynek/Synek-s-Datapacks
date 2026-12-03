@@ -269,10 +269,6 @@
                 "type": "minecraft:uniform"
               },
               "type": "minecraft:set_damage"
-            },
-            {
-              "options": "#nova_structures:wither_coated",
-              "type": "minecraft:enchant_randomly"
             }
           ],
           "value": "matcha:equipment/copper/spear"

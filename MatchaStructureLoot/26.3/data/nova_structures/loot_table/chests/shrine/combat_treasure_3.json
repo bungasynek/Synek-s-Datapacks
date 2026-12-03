@@ -178,15 +178,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:traveler",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "modifier": {
             "options": "#nova_structures:structure/overworld",
             "type": "minecraft:enchant_randomly"

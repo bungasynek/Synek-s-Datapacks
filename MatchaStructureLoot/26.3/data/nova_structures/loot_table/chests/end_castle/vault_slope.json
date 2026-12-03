@@ -186,15 +186,6 @@
             "type": "enchant_with_levels"
           },
           "value": "matcha:equipment/iron/axe"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 1

@@ -1,1 +1,12 @@
-{"type": "minecraft:sequence", "functions":[]}
+{
+  "type": "minecraft:sequence",
+  "functions": [],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

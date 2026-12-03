@@ -1,0 +1,48 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	  "pattern": [
+    "#D#",
+    ")EB",
+    ".G."
+  ],
+  "key": {
+    "#": "minecraft:ghast_tear",
+    "D": "minecraft:dried_ghast",
+    ")": "minecraft:crossbow",
+    "E": "minecraft:enchanted_book",
+    "B": "minecraft:bow",
+    ".": "minecraft:glowstone_dust",
+    "G": "minecraft:golden_boots"
+  },
+
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:ghasted": 2,
+				"nova_structures:swift_soar": 2
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Notus",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_ghast"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

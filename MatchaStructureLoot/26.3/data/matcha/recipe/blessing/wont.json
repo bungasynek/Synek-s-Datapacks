@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#o#",
+    " E ",
+    "#o#"
+  ],
+  "key": {
+    "#": "minecraft:stick",
+    "o": "minecraft:emerald",
+    "E": "minecraft:enchanted_book"
+  },
+
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:outreach": 2
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Wont",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_outreach"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

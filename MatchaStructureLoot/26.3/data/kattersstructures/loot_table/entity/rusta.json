@@ -19,22 +19,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:crossbow",
-          "weight": 1,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_with_levels",
-              "levels": 30,
-              "options": "#minecraft:exclusive_set/crossbow"
-            },
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": "minecraft:mending"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 10,
           "modifier": [

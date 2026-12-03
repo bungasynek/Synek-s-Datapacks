@@ -1,0 +1,59 @@
+{
+  "display": {
+    "show_toast": true,
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:prismarine_shard",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.dnt.adventure.kill_guardian_boss.title",
+      "fallback": "Abysmally Ancient"
+    },
+    "description": [
+      {
+        "text": "❤ ",
+        "color": "aqua"
+      },
+      {
+        "translate": "advancement.dnt.adventure.kill_guardian_boss",
+        "fallback": "Defeat the Ancient Guardian Miniboss",
+        "color": "gray"
+      }
+    ]
+  },
+  "parent": "nova_structures:adventure/find_trident_trial_monument",
+  "criteria": {
+    "kill__guardian_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:elder_guardian",
+            "minecraft:entity_tags": {
+              "any_of": [
+                "dnt_elder_guardian_boss"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "matcha:advancement/crystal_heart_1"
+    ]
+  },
+  "sends_telemetry_event": false,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

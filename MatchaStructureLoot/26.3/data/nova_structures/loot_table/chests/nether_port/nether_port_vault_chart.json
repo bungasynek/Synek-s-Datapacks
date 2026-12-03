@@ -122,29 +122,6 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:white_harness",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
           "type": "minecraft:loot_table",
           "value": "nova_structures:charts/nether_keep"
         }

@@ -367,27 +367,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 4,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:feather_falling",
-                "minecraft:blast_protection",
-                "minecraft:fire_protection",
-                "minecraft:projectile_protection",
-                "minecraft:protection",
-                "minecraft:thorns",
-                "minecraft:mending",
-                "minecraft:unbreaking",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:black_candle",
           "type": "minecraft:item",
           "weight": 6,

@@ -210,23 +210,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 4,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:channeling",
-                "minecraft:impaling",
-                "minecraft:riptide",
-                "minecraft:unbreaking",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:cyan_candle",
           "type": "minecraft:item",
           "weight": 6,

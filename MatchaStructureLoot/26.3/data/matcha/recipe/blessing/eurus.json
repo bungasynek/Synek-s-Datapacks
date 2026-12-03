@@ -1,0 +1,47 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	  "pattern": [
+    "#u#",
+    "IEC",
+    "#)#"
+  ],
+  "key": {
+    "#": "minecraft:glowstone_dust",
+    "u": "minecraft:ominous_bottle",
+    "I": "minecraft:iron_axe",
+    "E": "minecraft:enchanted_book",
+    "C": "minecraft:copper_axe",
+    ")": "minecraft:crossbow"
+  },
+
+	"result": {
+		"components": {
+			"minecraft:stored_enchantments": {
+				"nova_structures:spiteful": 2,
+				"nova_structures:multishot": 1
+			},
+			"minecraft:item_name": {
+				"translate": "item.kleispack.blessing"
+			},
+			"minecraft:lore": [
+				{
+					"text": "Prayer of Eurus",
+					"color": "dark_gray",
+					"italic": false
+				}
+			],
+			"minecraft:item_model": "matcha:blessing_aeolus"
+		},
+		"count": 1,
+		"id": "minecraft:enchanted_book"
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
+}

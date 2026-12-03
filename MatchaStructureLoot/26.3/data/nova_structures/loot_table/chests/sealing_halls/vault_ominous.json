@@ -423,24 +423,6 @@
             "options": "#nova_structures:structure/sealing_halls",
             "type": "minecraft:enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:ghasted",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },
@@ -494,22 +476,9 @@
           "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:aerials_bane",
-            "type": "minecraft:enchant_randomly"
-          }
+          "type": "item",
+          "name": "minecraft:paper",
+          "weight": 4
         }
       ]
     },
@@ -533,33 +502,6 @@
           "type": "minecraft:item",
           "name": "minecraft:dried_ghast",
           "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:black_harness",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

@@ -239,31 +239,9 @@
       },
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:ghasted",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:aerials_bane",
-            "type": "minecraft:enchant_randomly"
-          }
+          "type": "item",
+          "name": "minecraft:paper",
+          "weight": 4
         }
       ]
     },
@@ -280,24 +258,6 @@
           "weight": 3,
           "modifier": {
             "options": "#nova_structures:structure/harness_enchants",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
             "type": "minecraft:enchant_randomly"
           }
         }

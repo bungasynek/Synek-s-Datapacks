@@ -244,15 +244,6 @@
             "options": "#nova_structures:structure/sealing_halls",
             "type": "minecraft:enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },
@@ -312,24 +303,6 @@
           "type": "minecraft:item",
           "name": "minecraft:dried_ghast",
           "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:red_harness",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

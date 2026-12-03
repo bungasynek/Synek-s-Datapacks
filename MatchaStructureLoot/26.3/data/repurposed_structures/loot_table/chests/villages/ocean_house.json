@@ -196,38 +196,6 @@
           "weight": 10
         },
         {
-          "type": "minecraft:loot_table",
-          "weight": 5,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:unbreaking",
-                "minecraft:protection",
-                "minecraft:depth_strider",
-                "minecraft:frost_walker"
-              ]
-            }
-          ],
-          "value": "matcha:equipment/leather/boots"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 5,
-          "modifier": [
-            {
-              "type": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:unbreaking",
-                "minecraft:protection",
-                "minecraft:aqua_affinity",
-                "minecraft:respiration"
-              ]
-            }
-          ],
-          "value": "matcha:equipment/leather/helmet"
-        },
-        {
           "name": "minecraft:buried_treasure_map",
           "type": "minecraft:item",
           "weight": 1,

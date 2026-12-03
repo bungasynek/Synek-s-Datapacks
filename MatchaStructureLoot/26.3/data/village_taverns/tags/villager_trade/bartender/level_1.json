@@ -1,0 +1,17 @@
+{
+  "values": [
+    "village_taverns:bartender/1/emerald_cooked_chicken",
+    "village_taverns:bartender/1/emerald_cooked_beef",
+    "village_taverns:bartender/1/emerald_bread",
+    "village_taverns:bartender/1/emerald_cooked_rabbit"
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "village_taverns",
+		"farmersdelight"
+      ]
+    }
+  ]
+}

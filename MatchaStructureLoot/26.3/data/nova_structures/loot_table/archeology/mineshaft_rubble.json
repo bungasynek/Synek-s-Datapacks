@@ -21,9 +21,9 @@
           "weight": 1
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "weight": 5
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 5
         },
         {
           "type": "minecraft:item",
@@ -47,7 +47,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.3,
                 "max": 0.6
               }
@@ -55,7 +55,7 @@
             {
               "type": "minecraft:enchant_with_levels",
               "levels": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 15,
                 "max": 25
               },
@@ -71,7 +71,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.3,
                 "max": 0.6
               }
@@ -79,7 +79,7 @@
             {
               "type": "minecraft:enchant_with_levels",
               "levels": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 15,
                 "max": 25
               },
@@ -99,10 +99,10 @@
           "weight": 3
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:item",
           "name": "minecraft:minecart",
@@ -220,7 +220,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.4,
                 "max": 0.9
               }
@@ -235,7 +235,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.4,
                 "max": 0.9
               }
@@ -250,7 +250,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.5,
                 "max": 0.9
               }
@@ -265,7 +265,7 @@
             {
               "type": "minecraft:set_damage",
               "damage": {
-				"type": "minecraft:uniform",
+                "type": "minecraft:uniform",
                 "min": 0.5,
                 "max": 0.9
               }
@@ -276,5 +276,13 @@
       ]
     }
   ],
-  "modifier": "nova_structures:loot_modifier"
+  "modifier": "nova_structures:loot_modifier",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mr_dungeons_andtaverns"
+      ]
+    }
+  ]
 }

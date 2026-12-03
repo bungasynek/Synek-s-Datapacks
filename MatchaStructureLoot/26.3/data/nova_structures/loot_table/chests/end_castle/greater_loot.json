@@ -457,26 +457,9 @@
       "bonus_rolls": 0,
       "entries": [
         {
-          "type": "empty",
+          "type": "item",
+          "name": "minecraft:paper",
           "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "modifier": {
-            "options": "#nova_structures:gravity",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:aerials_bane",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     }

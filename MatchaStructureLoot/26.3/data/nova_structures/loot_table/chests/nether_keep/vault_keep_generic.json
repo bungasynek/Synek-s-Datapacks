@@ -41,33 +41,6 @@
             "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 15,
-          "modifier": {
-            "options": "#nova_structures:swift_soar",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 15,
-          "modifier": {
-            "options": "#nova_structures:hydro_veil",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 15,
-          "modifier": {
-            "options": "#nova_structures:wither_coated",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 10,
           "value": "matcha:food/minecraft/enchanted_golden_apple"

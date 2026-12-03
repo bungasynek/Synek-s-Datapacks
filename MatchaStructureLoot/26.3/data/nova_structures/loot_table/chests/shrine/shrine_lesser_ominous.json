@@ -85,15 +85,6 @@
           }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": 5,
-            "options": "#nova_structures:spiteful",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         }
