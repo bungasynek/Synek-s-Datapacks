@@ -128,24 +128,6 @@
         {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": 10,
-            "options": "#nova_structures:structure/shrine",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

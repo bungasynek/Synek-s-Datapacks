@@ -172,29 +172,6 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 12,
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20,
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:empty",
           "weight": 10
         }
@@ -280,18 +257,6 @@
         {
           "type": "minecraft:empty",
           "weight": 30
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 40,
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
         },
         {
           "type": "minecraft:item",

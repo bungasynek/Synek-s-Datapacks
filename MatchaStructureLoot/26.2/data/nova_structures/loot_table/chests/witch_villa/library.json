@@ -67,37 +67,6 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:depth_strider",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:respiration",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:conductivity_curse",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:clock"
         },
         {

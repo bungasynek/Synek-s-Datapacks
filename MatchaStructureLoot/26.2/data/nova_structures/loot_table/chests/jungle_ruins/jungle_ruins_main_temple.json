@@ -262,17 +262,6 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:photosynthesis"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 15
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:diamond",
           "functions": [
             {

@@ -18,10 +18,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 3
+                "max": 3,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -32,10 +41,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -46,10 +64,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 3
+                "max": 3,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -65,10 +92,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -79,10 +115,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -93,10 +138,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 3
+                "max": 3,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -107,10 +161,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -122,14 +185,6 @@
           "name": "minecraft:emerald",
           "weight": 1
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
       ]
     }
   ]

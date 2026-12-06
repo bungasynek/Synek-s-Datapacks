@@ -24,22 +24,6 @@
           "weight": 30
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "options": "#minecraft:on_random_loot",
-              "levels": {
-                "min": 10.0,
-                "max": 35.0,
-                "type": "minecraft:uniform"
-              }
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 2,
           "functions": [

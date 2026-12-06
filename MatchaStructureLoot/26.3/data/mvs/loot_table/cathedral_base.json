@@ -3,7 +3,8 @@
     {
       "rolls": {
         "min": 4,
-        "max": 8
+        "max": 8,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -36,14 +37,6 @@
           "weight": 6,
           "name": "minecraft:paper"
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
       ]
     }
   ]

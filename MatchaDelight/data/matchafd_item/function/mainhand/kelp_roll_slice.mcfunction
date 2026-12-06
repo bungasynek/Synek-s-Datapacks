@@ -1,1 +1,0 @@
-item modify entity @s weapon.mainhand matchafd_item:modify/kelp_roll_slice

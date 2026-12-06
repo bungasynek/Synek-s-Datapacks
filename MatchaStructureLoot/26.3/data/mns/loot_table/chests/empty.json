@@ -140,13 +140,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/empty",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/empty"
 }

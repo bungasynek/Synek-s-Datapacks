@@ -1,1 +1,0 @@
-item modify entity @s weapon.offhand matchafd_item:modify/apple_pie_slice

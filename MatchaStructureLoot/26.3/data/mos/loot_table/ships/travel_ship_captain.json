@@ -20,14 +20,74 @@
           "value": "matcha:equipment/iron/boots"
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:protection": 4,
+                "minecraft:mending": 1
+              }
+            }
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:protection": 4,
+              "minecraft:mending": 1
+            }
+          },
+          "value": "matcha:equipment/diamond/chestplate"
+        },
         {
           "type": "minecraft:loot_table",
           "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:respiration": 3,
+                "minecraft:aqua_affinity": 1,
+                "minecraft:mending": 1
+              }
+            }
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:respiration": 3,
+              "minecraft:aqua_affinity": 1,
+              "minecraft:mending": 1
+            }
+          },
+          "value": "matcha:equipment/diamond/helmet"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:depth_strider": 3,
+                "minecraft:unbreaking": 3
+              }
+            }
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:depth_strider": 3,
+              "minecraft:unbreaking": 3
+            }
+          },
           "value": "matcha:equipment/diamond/boots"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
         }
       ]
     },
@@ -46,7 +106,33 @@
                 "minecraft:impaling": 5
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:loyalty": 3,
+              "minecraft:impaling": 5
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:mending": 1
+              }
+            }
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:mending": 1
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -58,7 +144,8 @@
     {
       "rolls": {
         "min": 1,
-        "max": 2
+        "max": 2,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -70,10 +157,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 5
+                "max": 5,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -84,10 +180,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 3
+                "max": 3,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -98,10 +203,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 3,
-                "max": 8
+                "max": 8,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 8,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -109,13 +223,70 @@
           "value": "matcha:food/minecraft/golden_apple"
         }
       ]
-    }
-  ],
-  "fabric:load_conditions": [
+    },
     {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mos:on_atlantis_tribune_maps",
+              "decoration": "monument",
+              "zoom": 3,
+              "search_radius": 5,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.traveller_s_chart_to_the_tribune",
+                "fallback": "Traveller's Chart to the Tribune"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:ocean_monument_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mos:on_atlantis_tribune_maps",
+              "decoration": "monument",
+              "zoom": 3,
+              "search_radius": 5,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.traveller_s_chart_to_the_tribune",
+                "fallback": "Traveller's Chart to the Tribune"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 1
+        }
       ]
     }
   ]

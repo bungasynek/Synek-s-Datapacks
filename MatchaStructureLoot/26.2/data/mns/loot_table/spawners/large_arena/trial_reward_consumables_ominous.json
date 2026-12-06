@@ -68,13 +68,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:spawners/large_arena/trial_reward_consumables_ominous",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:spawners/large_arena/trial_reward_consumables_ominous"
 }

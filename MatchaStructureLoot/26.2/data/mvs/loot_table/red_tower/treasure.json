@@ -23,12 +23,16 @@
               },
               "add": false
             }
-          ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/matchaloot",
-          "weight": 1
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 9
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -44,7 +48,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 4
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -60,6 +73,15 @@
               "add": false
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          },
           "value": "matcha:food/minecraft/golden_apple"
         },
         {
@@ -76,12 +98,26 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
           "weight": 1,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
         },
         {
           "type": "minecraft:loot_table",
@@ -109,10 +145,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 35
-              },
-              "treasure": true
+              }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 35
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -125,10 +169,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 35
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 35
+            }
+          },
           "value": "matcha:equipment/diamond/sword"
         },
         {
@@ -142,10 +194,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 35
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 35
+            }
+          },
           "value": "matcha:equipment/diamond/chestplate"
         },
         {
@@ -159,20 +219,20 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 35
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 35
+            }
+          },
           "value": "matcha:equipment/diamond/helmet"
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
       ]
     }
   ]

@@ -497,32 +497,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 5,
-                "max": 25
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/sealing_halls"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:rib_armor_trim_smithing_template"
         }
       ]

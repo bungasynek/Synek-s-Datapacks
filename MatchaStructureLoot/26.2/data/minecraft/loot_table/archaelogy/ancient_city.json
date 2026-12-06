@@ -6,13 +6,13 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-      "weight": 2,
-      "value": "matcha:food/minecraft/enchanted_golden_apple"
+          "weight": 2,
+          "value": "matcha:food/minecraft/enchanted_golden_apple"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:ward_armor_trim_smithing_template",
-		  "weight": 2
+          "weight": 2
         },
         {
           "type": "minecraft:item",
@@ -22,17 +22,6 @@
           "type": "minecraft:item",
           "name": "minecraft:skeleton_skull",
           "weight": 15
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:swift_sneak",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 8
         },
         {
           "type": "minecraft:item",
@@ -158,7 +147,7 @@
       "name": "nova_structures:loot_modifier"
     }
   ],
-"fabric:load_conditions": [
+  "fabric:load_conditions": [
     {
       "condition": "fabric:all_mods_loaded",
       "values": [

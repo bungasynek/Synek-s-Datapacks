@@ -35,17 +35,6 @@
           "weight": 35
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 10,
           "value": "matcha:equipment/iron/pickaxe"

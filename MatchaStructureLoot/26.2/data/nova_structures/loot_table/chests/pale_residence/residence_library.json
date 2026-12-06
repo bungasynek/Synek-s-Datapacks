@@ -118,51 +118,7 @@
         "min": 2
       },
       "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 15,
-                "min": 5,
-                "type": "uniform"
-              },
-              "options": "#nova_structures:illagers_bane"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 6
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 20,
-                "min": 10,
-                "type": "uniform"
-              },
-              "options": "#nova_structures:structure/pale_residence"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "minecraft:silk_touch"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": 1,

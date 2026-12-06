@@ -50,17 +50,6 @@
           "weight": 20
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:treasure"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
           "weight": 10,

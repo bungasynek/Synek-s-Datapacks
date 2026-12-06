@@ -261,7 +261,7 @@
         },
         {
           "type": "minecraft:loot_table",
-		  "weight": 3,
+          "weight": 3,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -320,7 +320,7 @@
         },
         {
           "type": "minecraft:loot_table",
-		  "weight": 2,
+          "weight": 2,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -568,16 +568,6 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:swift_sneak",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
-          "type": "minecraft:item",
           "weight": 5,
           "functions": [
             {
@@ -640,7 +630,7 @@
           ],
           "name": "minecraft:echo_shard"
         },
-		{
+        {
           "type": "minecraft:item",
           "functions": [
             {
@@ -655,17 +645,6 @@
           ],
           "name": "minecraft:disc_fragment_5",
           "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 25,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/overworld"
-            }
-          ],
-          "name": "minecraft:book"
         }
       ]
     },
@@ -748,17 +727,6 @@
         {
           "type": "item",
           "name": "minecraft:silence_armor_trim_smithing_template"
-        },
-		{
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "minecraft:mending"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 8
         }
       ]
     }
@@ -769,7 +737,7 @@
       "name": "nova_structures:loot_modifier"
     }
   ],
-"fabric:load_conditions": [
+  "fabric:load_conditions": [
     {
       "condition": "fabric:all_mods_loaded",
       "values": [

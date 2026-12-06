@@ -36,6 +36,11 @@
           "type": "minecraft:item",
           "name": "minecraft:flint_and_steel",
           "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 20,
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
@@ -58,26 +63,13 @@
         {
           "type": "minecraft:loot_table",
           "weight": 20,
-          "value": "matcha:food/matcha/baked_apple"
+          "value": "matcha:food/matcha/cheese"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:torch",
           "weight": 20
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 20,
-          "value": "matcha:treasure/crystal_heart"
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

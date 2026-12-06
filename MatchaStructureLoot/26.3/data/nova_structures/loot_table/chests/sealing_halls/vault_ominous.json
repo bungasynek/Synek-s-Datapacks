@@ -22,10 +22,10 @@
           }
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
@@ -40,9 +40,9 @@
           }
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -409,20 +409,6 @@
           "type": "minecraft:loot_table",
           "weight": 3,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 10,
-              "max": 25
-            },
-            "options": "#nova_structures:structure/sealing_halls",
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ]
     },

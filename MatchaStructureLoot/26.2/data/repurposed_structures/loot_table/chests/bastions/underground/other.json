@@ -49,19 +49,6 @@
           "weight": 12
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:smite"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:skull_banner_pattern",
           "type": "minecraft:item",
           "weight": 9

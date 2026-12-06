@@ -233,17 +233,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/underwater"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:tide_armor_trim_smithing_template",
           "weight": 1
         },
@@ -271,17 +260,6 @@
           "type": "minecraft:empty",
           "name": "matcha:food/matcha/baked_apple",
           "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/underwater"
-            }
-          ]
         }
       ]
     },

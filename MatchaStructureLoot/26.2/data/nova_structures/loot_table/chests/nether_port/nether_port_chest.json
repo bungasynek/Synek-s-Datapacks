@@ -20,21 +20,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 10,
-                "max": 20
-              },
-              "options": "#nova_structures:structure/nether_port"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:crying_obsidian",
           "weight": 2,
           "functions": [
@@ -705,32 +690,6 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 20,
-                "max": 30
-              },
-              "options": "#nova_structures:structure/nether_port"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:swift_soar"
-            }
-          ]
-        },
         {
           "type": "minecraft:item",
           "name": "minecraft:white_harness",

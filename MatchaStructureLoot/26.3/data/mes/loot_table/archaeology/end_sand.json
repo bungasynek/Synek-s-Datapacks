@@ -20,10 +20,6 @@
           "value": "matcha:food/minecraft/chorus_fruit"
         },
         {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
-        },
-        {
           "type": "minecraft:item",
           "name": "minecraft:purpur_block",
           "weight": 25
@@ -64,18 +60,9 @@
           "weight": 8
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:ender_chest",
-          "weight": 6
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mes"
       ]
     }
   ]

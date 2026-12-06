@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 3,
-        "max": 6
+        "max": 6,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -57,7 +58,8 @@
     {
       "rolls": {
         "min": 4,
-        "max": 8
+        "max": 8,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -90,14 +92,6 @@
           "name": "minecraft:saddle",
           "weight": 5
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

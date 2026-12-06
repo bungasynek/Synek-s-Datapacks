@@ -295,19 +295,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:blast_protection"
-              ]
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 15,
           "functions": [

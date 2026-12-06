@@ -54,20 +54,6 @@
           ]
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-            ]     
-        },
-        {
           "type": "minecraft:item",
           "name": "minecraft:netherite_scrap",
           "weight": 2
@@ -98,6 +84,20 @@
                 "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
               }
             }
           ]
@@ -214,16 +214,6 @@
             }
           ],
           "value": "matcha:equipment/iron/sword"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
         }
       ]
     },
@@ -262,13 +252,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/dragon_arena/mid",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/dragon_arena/mid"
 }

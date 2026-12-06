@@ -156,16 +156,6 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:frost_walker",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:wind_charge",
           "functions": [
             {
@@ -297,17 +287,6 @@
           ],
           "weight": 3,
           "value": "matcha:equipment/diamond/spear"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:aerials_bane",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
         }
       ],
       "rolls": 1.0

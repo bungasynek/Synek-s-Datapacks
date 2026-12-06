@@ -164,24 +164,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/iron/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "levels": 20,
-            "options": "#nova_structures:structure/shrine",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

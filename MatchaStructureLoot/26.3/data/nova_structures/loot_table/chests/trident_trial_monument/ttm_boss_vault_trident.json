@@ -27,10 +27,10 @@
           }
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:item",
           "name": "minecraft:gold_block",
@@ -219,15 +219,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "options": "#nova_structures:structure/underwater",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:tide_armor_trim_smithing_template",
           "weight": 1
         },
@@ -254,15 +245,6 @@
         {
           "type": "minecraft:empty",
           "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:structure/underwater",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

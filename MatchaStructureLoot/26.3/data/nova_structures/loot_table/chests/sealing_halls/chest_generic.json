@@ -35,9 +35,9 @@
           }
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -467,29 +467,6 @@
         {
           "type": "minecraft:empty",
           "weight": 50
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 5,
-              "max": 25
-            },
-            "options": "#minecraft:on_random_loot",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:structure/sealing_halls",
-            "type": "minecraft:enchant_randomly"
-          }
         },
         {
           "type": "minecraft:item",

@@ -336,32 +336,6 @@
             }
           ],
           "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 15,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine"
-            },
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 5,
-              "options": "#nova_structures:spiteful",
-              "conditions": [
-                {
-                  "condition": "random_chance",
-                  "chance": 0.5
-                }
-              ]
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
         }
       ],
       "conditions": [

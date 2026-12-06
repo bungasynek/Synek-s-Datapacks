@@ -20,17 +20,6 @@
           "weight": 35
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 25,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 15,
           "functions": [

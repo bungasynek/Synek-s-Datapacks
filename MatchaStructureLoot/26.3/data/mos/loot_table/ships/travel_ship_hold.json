@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 2,
-        "max": 4
+        "max": 4,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -15,10 +16,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 6
+                "max": 6,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 6,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:food/minecraft/bread"
         },
         {
@@ -29,10 +39,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 5
+                "max": 5,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:food/matcha/cooked_fish"
         },
         {
@@ -43,10 +62,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 4,
-                "max": 10
+                "max": 10,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 4,
+              "max": 10,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:food/minecraft/dried_kelp"
         },
         {
@@ -57,11 +85,20 @@
             {
               "function": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 4,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -72,10 +109,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 3,
-                "max": 9
+                "max": 9,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 9,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -86,10 +132,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 6
+                "max": 6,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 6,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:empty",
@@ -109,10 +164,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -128,23 +192,24 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 3,
-                "max": 8
+                "max": 8,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 8,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:empty",
           "weight": 24
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
       ]
     }
   ]

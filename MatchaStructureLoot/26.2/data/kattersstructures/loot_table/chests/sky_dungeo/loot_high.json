@@ -74,21 +74,6 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 30,
-                "max": 90
-              },
-              "options": "#minecraft:treasure"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 20,
           "value": "matcha:food/minecraft/golden_apple"

@@ -90,14 +90,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:fire_protection",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:lapis_lazuli",
           "weight": 3
         },

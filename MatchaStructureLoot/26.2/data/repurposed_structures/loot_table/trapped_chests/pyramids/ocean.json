@@ -105,17 +105,6 @@
           "weight": 20
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 35,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:item",
           "weight": 9,
           "name": "minecraft:iron_horse_armor"

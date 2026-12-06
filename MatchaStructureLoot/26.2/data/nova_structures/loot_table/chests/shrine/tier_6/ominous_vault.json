@@ -151,50 +151,6 @@
           ],
           "name": "minecraft:bow",
           "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 20,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 30,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine_ominous"
-            },
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 15,
-                "min": 5
-              },
-              "options": "#nova_structures:spiteful",
-              "conditions": [
-                {
-                  "condition": "random_chance",
-                  "chance": 0.75
-                }
-              ]
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 5
         }
       ],
       "conditions": [
@@ -299,34 +255,6 @@
             }
           ],
           "name": "minecraft:wind_charge"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 30,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine_ominous"
-            },
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 10,
-                "min": 5
-              },
-              "options": "#nova_structures:spiteful",
-              "conditions": [
-                {
-                  "condition": "random_chance",
-                  "chance": 0.75
-                }
-              ]
-            }
-          ],
-          "name": "minecraft:book"
         }
       ]
     },

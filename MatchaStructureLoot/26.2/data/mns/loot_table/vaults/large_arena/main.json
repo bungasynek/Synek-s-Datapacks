@@ -101,16 +101,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:music_disc_mall",
           "weight": 1
         },
@@ -122,13 +112,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:vaults/large_arena/main",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:vaults/large_arena/main"
 }

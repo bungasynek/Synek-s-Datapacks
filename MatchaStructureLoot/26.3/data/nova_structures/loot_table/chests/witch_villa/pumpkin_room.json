@@ -51,14 +51,6 @@
             "options": "minecraft:binding_curse",
             "type": "minecraft:enchant_randomly"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:binding_curse",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 2

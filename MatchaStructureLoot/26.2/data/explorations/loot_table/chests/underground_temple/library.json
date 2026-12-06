@@ -58,44 +58,11 @@
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:protection",
-                "minecraft:aqua_affinity",
-                "minecraft:binding_curse",
-                "minecraft:vanishing_curse",
-                "minecraft:bane_of_arthropods"
-              ]
-            }
-          ]
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "options": "#minecraft:treasure",
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 20,
-                "max": 39
-              }
-            }
-          ]
-        }
-      ]
+      "entries": []
     }
   ],
   "fabric:load_conditions": [

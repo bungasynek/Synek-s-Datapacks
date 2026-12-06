@@ -5,7 +5,8 @@
       "bonus_rolls": 0,
       "rolls": {
         "min": 3,
-        "max": 6
+        "max": 6,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -16,6 +17,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/sword"
         },
         {
@@ -26,6 +30,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/axe"
         },
         {
@@ -36,6 +43,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/helmet"
         },
         {
@@ -46,6 +56,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/chestplate"
         },
         {
@@ -56,6 +69,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/leggings"
         },
         {
@@ -66,6 +82,9 @@
               "function": "minecraft:enchant_randomly"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          },
           "value": "matcha:equipment/iron/boots"
         },
         {
@@ -76,7 +95,10 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          }
         },
         {
           "type": "minecraft:item",
@@ -86,7 +108,10 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          }
         },
         {
           "type": "minecraft:item",
@@ -97,10 +122,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 8,
-                "max": 24
+                "max": 24,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 8,
+              "max": 24,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -110,10 +144,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 3,
-                "max": 8
+                "max": 8,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 8,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:food/minecraft/bread"
         },
         {
@@ -124,10 +167,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 6
+                "max": 6,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 6,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:food/minecraft/cooked_beef"
         },
         {
@@ -139,10 +191,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 6
+                "max": 6,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 6,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -152,11 +213,20 @@
             {
               "function": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 4,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -167,10 +237,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 4,
-                "max": 16
+                "max": 16,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 4,
+              "max": 16,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -181,20 +260,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 8
+                "max": 8,
+                "type": "minecraft:uniform"
               }
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 8,
+              "type": "minecraft:uniform"
             }
-          ]
+          }
         },
         {
           "type": "minecraft:item",
@@ -204,16 +282,76 @@
             {
               "function": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 4,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 5
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mss:on_volcano_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 1,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mss.volcano_map",
+                "fallback": "Volcano Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:buried_treasure_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mss:on_volcano_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 1,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mss.volcano_map",
+                "fallback": "Volcano Map"
+              },
+              "target": "item_name"
+            }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -225,7 +363,8 @@
     {
       "rolls": {
         "min": 1,
-        "max": 2
+        "max": 2,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -237,10 +376,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 4,
-                "max": 12
+                "max": 12,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 4,
+              "max": 12,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -251,10 +399,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 4,
-                "max": 10
+                "max": 10,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 4,
+              "max": 10,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -265,10 +422,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 3
+                "max": 3,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -279,19 +445,20 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 8
+                "max": 8,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 8,
+              "type": "minecraft:uniform"
+            }
+          }
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mss"
       ]
     }
   ]

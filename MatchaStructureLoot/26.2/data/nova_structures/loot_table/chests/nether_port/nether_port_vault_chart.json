@@ -66,21 +66,6 @@
           "weight": 4
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 10,
-                "max": 30
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "nova_structures:special_items/wither_arrow",
           "weight": 5,
@@ -128,17 +113,6 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:swift_soar"
-            }
-          ]
-        },
         {
           "type": "minecraft:item",
           "name": "minecraft:white_harness",

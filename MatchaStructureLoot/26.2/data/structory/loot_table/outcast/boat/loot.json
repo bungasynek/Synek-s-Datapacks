@@ -32,18 +32,6 @@
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/matchaloot",
           "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot",
-              "only_compatible": true
-            }
-          ]
         }
       ]
     },

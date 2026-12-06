@@ -13,10 +13,20 @@
               "options": "#minecraft:on_random_loot",
               "levels": {
                 "min": 18,
-                "max": 25
+                "max": 25,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "min": 18,
+              "max": 25,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:equipment/iron/chestplate"
         },
         {
@@ -28,10 +38,20 @@
               "options": "#minecraft:on_random_loot",
               "levels": {
                 "min": 18,
-                "max": 25
+                "max": 25,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "min": 18,
+              "max": 25,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:equipment/iron/sword"
         },
         {
@@ -43,10 +63,20 @@
               "options": "#minecraft:on_random_loot",
               "levels": {
                 "min": 18,
-                "max": 25
+                "max": 25,
+                "type": "minecraft:uniform"
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "min": 18,
+              "max": 25,
+              "type": "minecraft:uniform"
+            }
+          },
           "value": "matcha:equipment/diamond/boots"
         },
         {
@@ -59,10 +89,20 @@
               "options": "#minecraft:on_random_loot",
               "levels": {
                 "min": 15,
-                "max": 22
+                "max": 22,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "min": 15,
+              "max": 22,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:empty",
@@ -73,7 +113,8 @@
     {
       "rolls": {
         "min": 1,
-        "max": 2
+        "max": 2,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -85,10 +126,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 5
+                "max": 5,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -99,10 +149,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 2,
-                "max": 5
+                "max": 5,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -131,14 +190,110 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 8,
+          "weight": 4,
           "functions": [
             {
               "function": "minecraft:exploration_map",
-              "destination": "minecraft:buried_treasure",
+              "destination": "minecraft:on_treasure_maps",
               "decoration": "red_x",
               "zoom": 1,
               "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.buried_treasure",
+                "fallback": "Buried Treasure Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:buried_treasure_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#minecraft:on_treasure_maps",
+              "decoration": "red_x",
+              "zoom": 1,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.buried_treasure",
+                "fallback": "Buried Treasure Map"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mos:on_seabed_treasure_maps",
+              "decoration": "red_x",
+              "zoom": 1,
+              "search_radius": 6,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.sea_floor_treasure_map",
+                "fallback": "Sea Floor Treasure Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:buried_treasure_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mos:on_seabed_treasure_maps",
+              "decoration": "red_x",
+              "zoom": 1,
+              "search_radius": 6,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.sea_floor_treasure_map",
+                "fallback": "Sea Floor Treasure Map"
+              },
+              "target": "item_name"
             }
           ]
         },
@@ -151,10 +306,19 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -165,14 +329,6 @@
           "type": "minecraft:empty",
           "weight": 18
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
       ]
     }
   ]

@@ -68,21 +68,6 @@
               }
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1
-            },
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:in_enchanting_table"
-            }
-          ]
         }
       ]
     }

@@ -343,54 +343,6 @@
             }
           ],
           "value": "matcha:equipment/iron/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 5,
-                "max": {
-                  "min": 12,
-                  "max": 23
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 10,
-                "max": {
-                  "min": 15,
-                  "max": 26
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3
-            }
-          ]
         }
       ],
       "conditions": [
@@ -526,54 +478,6 @@
             }
           ],
           "value": "matcha:equipment/iron/sword"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 5,
-                "max": {
-                  "min": 12,
-                  "max": 23
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 10,
-                "max": {
-                  "min": 15,
-                  "max": 26
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3
-            }
-          ]
         }
       ],
       "conditions": [

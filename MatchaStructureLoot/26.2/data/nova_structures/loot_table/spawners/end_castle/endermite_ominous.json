@@ -76,16 +76,6 @@
           ],
           "weight": 5,
           "value": "matcha:food/minecraft/apple"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:gravity",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
         }
       ],
       "rolls": {

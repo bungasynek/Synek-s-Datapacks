@@ -214,17 +214,6 @@
             }
           ],
           "value": "matcha:equipment/iron/axe"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:gravity",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 4
         }
       ],
       "rolls": 1.0

@@ -35,16 +35,7 @@
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "#minecraft:on_random_loot"
-          }
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": {

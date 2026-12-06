@@ -186,18 +186,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "options": "#minecraft:on_random_loot",
-              "levels": 30
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 2,
           "value": "matcha:food/minecraft/enchanted_golden_apple"

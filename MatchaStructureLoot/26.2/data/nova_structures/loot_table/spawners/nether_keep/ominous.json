@@ -115,17 +115,6 @@
             }
           ],
           "weight": 15
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:wither_coated",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
         }
       ],
       "rolls": {

@@ -3,7 +3,18 @@
   "pools": [
     {
       "rolls": 1,
-      "entries": []
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 20
+        }
+      ]
     },
     {
       "rolls": {
@@ -23,12 +34,14 @@
                 "max": 6
               }
             }
-          ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/matchaloot",
-          "weight": 1
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 6
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -42,7 +55,14 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -56,7 +76,14 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 4
+            }
+          }
         },
         {
           "type": "minecraft:item",
@@ -70,12 +97,14 @@
                 "max": 3
               }
             }
-          ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart",
-          "weight": 20
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3
+            }
+          }
         }
       ]
     },
@@ -94,22 +123,14 @@
                 "max": 3
               }
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "options": "#minecraft:on_random_loot",
-              "levels": {
-                "min": 20,
-                "max": 30
-              }
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3
             }
-          ]
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -120,6 +141,10 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/iron/sword"
         },
         {
@@ -146,6 +171,13 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 4
+            }
+          },
           "value": "matcha:food/matcha/cooked_fish"
         },
         {
@@ -160,20 +192,19 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 4
+            }
+          },
           "value": "matcha:food/matcha/cooked_large_fish"
         },
         {
           "type": "minecraft:empty",
           "weight": 10
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
       ]
     }
   ]

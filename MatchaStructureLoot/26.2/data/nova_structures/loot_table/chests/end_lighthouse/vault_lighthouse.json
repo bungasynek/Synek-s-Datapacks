@@ -26,16 +26,6 @@
           "value": "matcha:food/matcha/bruschetta"
         },
         {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:gravity",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
           "weight": 5

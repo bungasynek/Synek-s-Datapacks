@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 1,
-        "max": 8
+        "max": 8,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -37,7 +38,8 @@
     {
       "rolls": {
         "min": 0,
-        "max": 2
+        "max": 2,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -48,19 +50,20 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 0,
-                "max": 2
+                "max": 2,
+                "type": "minecraft:uniform"
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 0,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
       ]
     }
   ]

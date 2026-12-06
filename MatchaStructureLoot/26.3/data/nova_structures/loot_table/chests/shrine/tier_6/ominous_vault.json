@@ -144,20 +144,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 20,
-              "min": 10
-            },
-            "options": "#nova_structures:structure/shrine",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "weight": 5,
           "modifier": [
             {

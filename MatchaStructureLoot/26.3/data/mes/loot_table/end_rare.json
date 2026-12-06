@@ -22,16 +22,16 @@
               },
               "add": false
             }
-          ]
-        },
-        {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/divine_fragment"
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 3,
+              "max": 8
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -47,11 +47,16 @@
               "add": false
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 16
+            },
+            "add": false
+          },
           "value": "matcha:food/minecraft/chorus_fruit"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
         },
         {
           "type": "minecraft:item",
@@ -67,7 +72,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 5
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -83,23 +97,16 @@
               },
               "add": false
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:ender_chest",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -115,7 +122,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -131,7 +147,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 6
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -147,18 +172,16 @@
               "add": false
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 8
+            },
+            "add": false
+          },
           "value": "matcha:food/minecraft/golden_carrot"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
         },
         {
           "type": "minecraft:loot_table",
@@ -174,6 +197,15 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/sword"
         },
         {
@@ -190,6 +222,15 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/pickaxe"
         },
         {
@@ -206,14 +247,19 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/chestplate"
         },
         {
           "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
-        },
-        {
-          "type": "minecraft:loot_table",
           "weight": 2,
           "functions": [
             {
@@ -226,14 +272,19 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 45
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/sword"
         },
         {
           "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
-        },
-        {
-          "type": "minecraft:loot_table",
           "weight": 2,
           "functions": [
             {
@@ -246,6 +297,15 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 45
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/pickaxe"
         },
         {
@@ -262,7 +322,29 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 45
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "value": "matcha:equipment/diamond/chestplate"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
@@ -283,7 +365,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -333,7 +424,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -345,15 +445,128 @@
           "weight": 68
         }
       ]
-    }
-  ],
-  "random_sequence": "mes:chests/end_rare",
-  "fabric:load_conditions": [
+    },
     {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mes"
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mes:on_mega_ship_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 3,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mes.mega_ship_map",
+                "fallback": "Mega Ship Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:buried_treasure_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mes:on_mega_ship_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 3,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mes.mega_ship_map",
+                "fallback": "Mega Ship Map"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mes:on_enderskog_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mes.enderskog_map",
+                "fallback": "Enderskog Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:buried_treasure_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mes:on_enderskog_maps",
+              "decoration": "red_x",
+              "zoom": 3,
+              "search_radius": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mes.enderskog_map",
+                "fallback": "Enderskog Map"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 6
+        }
       ]
     }
-  ]
+  ],
+  "random_sequence": "mes:chests/end_rare"
 }

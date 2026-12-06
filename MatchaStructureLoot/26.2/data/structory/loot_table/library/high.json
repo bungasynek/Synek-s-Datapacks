@@ -335,54 +335,12 @@
               "chance": 0.3
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 3,
-                "max": {
-                  "min": 7,
-                  "max": {
-                    "min": 14,
-                    "max": 26
-                  }
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.25
-            }
-          ]
         }
       ]
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 22,
-                "max": 36
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": 1,

@@ -7,6 +7,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:ominous_trial_key"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
@@ -52,21 +56,9 @@
               "id": "minecraft:strong_regeneration"
             }
           ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
         }
       ]
     }
   ],
-  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous"
 }

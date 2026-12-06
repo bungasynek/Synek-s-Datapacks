@@ -96,6 +96,11 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 15,
+          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -251,7 +256,7 @@
         {
           "type": "minecraft:loot_table",
           "weight": 15,
-          "value": "matcha:food/matcha/baked_apple"
+          "value": "matcha:food/matcha/cheese"
         },
         {
           "type": "minecraft:item",
@@ -287,11 +292,6 @@
               }
             }
           ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 15,
-          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -317,14 +317,6 @@
           "type": "minecraft:empty",
           "weight": 12
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

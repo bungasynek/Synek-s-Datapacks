@@ -50,10 +50,10 @@
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:loot_table",
           "weight": 6,
@@ -367,42 +367,6 @@
             }
           },
           "value": "matcha:equipment/diamond/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 5,
-              "max": {
-                "type": "minecraft:uniform",
-                "min": 12,
-                "max": 23
-              }
-            },
-            "options": "#minecraft:on_random_loot"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 10,
-              "max": {
-                "type": "minecraft:uniform",
-                "min": 15,
-                "max": 26
-              }
-            },
-            "options": "#minecraft:on_random_loot"
-          }
         }
       ],
       "condition": {
@@ -540,42 +504,6 @@
             }
           ],
           "value": "matcha:equipment/iron/sword"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 5,
-              "max": {
-                "type": "minecraft:uniform",
-                "min": 12,
-                "max": 23
-              }
-            },
-            "options": "#minecraft:on_random_loot"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 10,
-              "max": {
-                "type": "minecraft:uniform",
-                "min": 15,
-                "max": 26
-              }
-            },
-            "options": "#minecraft:on_random_loot"
-          }
         }
       ],
       "condition": {

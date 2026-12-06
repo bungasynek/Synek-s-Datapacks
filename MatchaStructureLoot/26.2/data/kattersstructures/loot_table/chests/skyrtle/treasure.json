@@ -124,16 +124,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:treasure"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:nautilus_shell",
           "functions": [
             {

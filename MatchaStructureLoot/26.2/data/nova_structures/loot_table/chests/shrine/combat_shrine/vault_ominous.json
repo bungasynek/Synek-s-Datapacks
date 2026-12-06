@@ -299,17 +299,6 @@
             }
           ],
           "value": "matcha:equipment/diamond/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/shrine_ominous"
-            }
-          ]
         }
       ]
     },
@@ -452,17 +441,6 @@
                 "min": 1,
                 "max": 5
               }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/shrine_ominous"
             }
           ]
         },

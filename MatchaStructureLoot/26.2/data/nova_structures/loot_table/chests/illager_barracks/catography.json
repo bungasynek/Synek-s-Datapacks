@@ -34,19 +34,6 @@
               "options": "#minecraft:goat_horns"
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "conditions": [],
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20,
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
         }
       ]
     },

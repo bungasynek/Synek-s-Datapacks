@@ -99,16 +99,6 @@
         {
           "type": "item",
           "weight": 2,
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": 30,
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "item",
-          "weight": 2,
           "name": "minecraft:iron_horse_armor",
           "modifier": {
             "count": 1,

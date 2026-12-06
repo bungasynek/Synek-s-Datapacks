@@ -214,16 +214,6 @@
             }
           ],
           "value": "matcha:equipment/iron/sword"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
         }
       ]
     },
@@ -262,13 +252,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/dragon_arena/mid",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/dragon_arena/mid"
 }

@@ -32,9 +32,9 @@
           }
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -235,23 +235,6 @@
               "min": 1
             },
             "type": "minecraft:set_count"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:swift_sneak",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_randomly"
           }
         },
         {

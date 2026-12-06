@@ -33,18 +33,6 @@
           "type": "minecraft:item",
           "name": "minecraft:comparator",
           "weight": 20
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:structure/illager_outpost",
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20
-            }
-          ],
-          "name": "minecraft:book",
-          "quality": 40
         }
       ]
     },

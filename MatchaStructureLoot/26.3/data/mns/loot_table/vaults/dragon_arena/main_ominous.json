@@ -25,11 +25,6 @@
           "value": "matcha:equipment/adamant/chestplate"
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
           "type": "minecraft:item",
           "name": "minecraft:heavy_core",
           "weight": 1
@@ -101,29 +96,16 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
+          "name": "minecraft:music_disc_pigstep",
+          "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:music_disc_pigstep",
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
           "weight": 1
         }
       ]
     }
   ],
-  "random_sequence": "mns:vaults/dragon_arena/main_ominous",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:vaults/dragon_arena/main_ominous"
 }

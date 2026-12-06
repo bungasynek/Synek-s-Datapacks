@@ -29,15 +29,6 @@
           ]
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart"
-        },
-        {
           "type": "minecraft:item",
           "name": "minecraft:ancient_debris",
           "weight": 5,
@@ -66,6 +57,29 @@
           "type": "minecraft:item",
           "name": "minecraft:heavy_core",
           "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     },
@@ -85,20 +99,6 @@
             }
           ],
           "value": "matcha:equipment/diamond/sword"
-        },
-        {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-            ]     
         },
         {
           "type": "minecraft:loot_table",
@@ -255,16 +255,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:wind_charge",
           "weight": 5,
           "functions": [
@@ -370,13 +360,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/dragon_arena/epic",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/dragon_arena/epic"
 }

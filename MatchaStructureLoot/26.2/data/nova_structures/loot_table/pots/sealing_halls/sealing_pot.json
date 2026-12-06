@@ -331,17 +331,6 @@
           "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:ghasted"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/crystal_heart",
           "weight": 1

@@ -18,7 +18,15 @@
                 "max": 8
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 8
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -33,6 +41,14 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 3
+            }
+          },
           "value": "matcha:food/minecraft/bread"
         },
         {
@@ -48,6 +64,14 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            }
+          },
           "value": "matcha:food/minecraft/cooked_chicken"
         },
         {
@@ -59,7 +83,11 @@
               "function": "minecraft:set_potion",
               "id": "minecraft:healing"
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_potion",
+            "id": "minecraft:healing"
+          }
         },
         {
           "type": "minecraft:item",
@@ -70,16 +98,12 @@
               "function": "minecraft:set_potion",
               "id": "minecraft:swiftness"
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_potion",
+            "id": "minecraft:swiftness"
+          }
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mss"
       ]
     }
   ]

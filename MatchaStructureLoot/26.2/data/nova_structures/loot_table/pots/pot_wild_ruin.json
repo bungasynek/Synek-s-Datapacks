@@ -280,17 +280,6 @@
           "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:traveler",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
           "functions": [

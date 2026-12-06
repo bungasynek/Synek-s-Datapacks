@@ -76,28 +76,7 @@
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "kattersstructures:web_walker"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "enchantencore:weaving_aspect"
-            }
-          ]
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": 1,

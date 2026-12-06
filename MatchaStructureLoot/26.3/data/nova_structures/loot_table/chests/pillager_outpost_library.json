@@ -21,10 +21,10 @@
           "weight": 40
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:item",
           "name": "minecraft:sentry_armor_trim_smithing_template"
@@ -33,16 +33,6 @@
           "type": "minecraft:item",
           "name": "minecraft:comparator",
           "weight": 20
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "quality": 40,
-          "modifier": {
-            "options": "#nova_structures:structure/illager_outpost",
-            "levels": 20,
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ]
     },

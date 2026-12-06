@@ -259,27 +259,6 @@
               "chance": 0.3
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 3,
-                "max": {
-                  "min": 7,
-                  "max": {
-                    "min": 14,
-                    "max": 26
-                  }
-                }
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
         }
       ]
     }

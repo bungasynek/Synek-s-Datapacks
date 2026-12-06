@@ -176,20 +176,6 @@
         },
         {
           "type": "minecraft:item",
-          "weight": 3,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 20,
-              "max": 30
-            },
-            "options": "#minecraft:on_random_loot"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "weight": 2,
           "name": "minecraft:saddle"
         },

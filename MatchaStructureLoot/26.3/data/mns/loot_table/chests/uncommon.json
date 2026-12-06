@@ -22,10 +22,6 @@
           "value": "matcha:equipment/diamond/pickaxe"
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment"
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 6,
           "functions": [
@@ -138,15 +134,8 @@
           "value": "matcha:food/minecraft/golden_apple"
         },
         {
-          "type": "minecraft:item",
-          "weight": 10,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -505,13 +494,5 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/bastion_other",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "minecraft:chests/bastion_other"
 }

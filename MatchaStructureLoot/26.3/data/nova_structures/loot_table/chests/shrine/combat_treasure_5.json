@@ -94,15 +94,6 @@
           "value": "matcha:equipment/diamond/boots"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": 30,
-            "options": "#nova_structures:structure/shrine",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         }
@@ -191,25 +182,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/iron/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "levels": 20,
-            "options": "#nova_structures:structure/shrine",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

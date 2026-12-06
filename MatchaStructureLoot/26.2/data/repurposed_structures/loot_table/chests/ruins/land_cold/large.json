@@ -175,17 +175,6 @@
           ]
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 1,
           "value": "matcha:equipment/leather/helmet"

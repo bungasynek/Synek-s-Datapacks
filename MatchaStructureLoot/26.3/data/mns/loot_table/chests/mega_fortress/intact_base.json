@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 2,
-        "max": 4
+        "max": 4,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -36,13 +37,19 @@
           "type": "minecraft:item",
           "name": "minecraft:flint_and_steel",
           "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 20,
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
     {
       "rolls": {
         "min": 3,
-        "max": 5
+        "max": 5,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -58,21 +65,13 @@
         {
           "type": "minecraft:loot_table",
           "weight": 20,
-          "value": "matcha:treasure/crystal_heart"
+          "value": "matcha:food/matcha/cheese"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:torch",
           "weight": 20
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

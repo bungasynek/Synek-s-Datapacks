@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 4,
-        "max": 7
+        "max": 7,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -28,11 +29,6 @@
           "weight": 15
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "weight": 50
-        },
-        {
           "type": "minecraft:item",
           "name": "minecraft:golden_horse_armor",
           "weight": 5
@@ -46,13 +42,19 @@
           "type": "minecraft:item",
           "name": "minecraft:saddle",
           "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 50
         }
       ]
     },
     {
       "rolls": {
         "min": 5,
-        "max": 9
+        "max": 9,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -85,14 +87,6 @@
           "weight": 5,
           "value": "matcha:equipment/chainmail/helmet"
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

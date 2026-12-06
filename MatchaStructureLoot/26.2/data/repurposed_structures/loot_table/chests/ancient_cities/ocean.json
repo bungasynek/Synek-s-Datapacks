@@ -195,23 +195,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:channeling",
-                "minecraft:impaling",
-                "minecraft:riptide",
-                "minecraft:unbreaking",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:cyan_candle",
           "type": "minecraft:item",
           "weight": 6,
@@ -260,21 +243,6 @@
           "value": "matcha:equipment/iron/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:aqua_affinity",
-                "minecraft:depth_strider",
-                "minecraft:respiration"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:lapis_lazuli",
           "type": "minecraft:item",
           "weight": 8,
@@ -307,17 +275,6 @@
             {
               "function": "minecraft:set_potion",
               "id": "minecraft:strong_regeneration"
-            }
-          ]
-        },
-        {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
             }
           ]
         },

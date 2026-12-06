@@ -207,17 +207,6 @@
         {
           "type": "item",
           "name": "minecraft:sentry_armor_trim_smithing_template"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:structure/illager_outpost",
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20
-            }
-          ],
-          "name": "minecraft:book"
         }
       ]
     }

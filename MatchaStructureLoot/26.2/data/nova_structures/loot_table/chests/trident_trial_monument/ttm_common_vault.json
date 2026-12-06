@@ -696,17 +696,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/underwater"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:trident",
           "weight": 10
         },

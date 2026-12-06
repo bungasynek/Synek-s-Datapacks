@@ -189,58 +189,13 @@
           "type": "minecraft:loot_table",
           "weight": 20,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:outreach"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 20
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:efficiency",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:fire_protection",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 10
         }
       ]
     },
     {
       "bonus_rolls": 0.0,
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:outreach"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
-        }
-      ]
+      "entries": []
     },
     {
       "bonus_rolls": 0.0,

@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 1,
-        "max": 2
+        "max": 2,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -28,11 +29,6 @@
           ]
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
           "type": "minecraft:item",
           "name": "minecraft:ancient_debris",
           "weight": 8,
@@ -53,10 +49,15 @@
           "weight": 5
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "weight": 3,
-            "functions": [
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 3,
+          "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
@@ -65,14 +66,15 @@
                 "max": 4
               }
             }
-            ]     
+          ]
         }
       ]
     },
     {
       "rolls": {
         "min": 2,
-        "max": 3
+        "max": 3,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -160,7 +162,8 @@
     {
       "rolls": {
         "min": 2,
-        "max": 3
+        "max": 3,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -272,14 +275,6 @@
           "type": "minecraft:empty",
           "weight": 8
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

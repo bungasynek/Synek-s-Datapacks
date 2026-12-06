@@ -32,9 +32,9 @@
           }
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:loot_table",
@@ -185,15 +185,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:skeleton_skull"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "options": "#nova_structures:photosynthesis",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ],
       "rolls": 1

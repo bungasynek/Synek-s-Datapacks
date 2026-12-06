@@ -5,81 +5,16 @@
       "rolls": 3,
       "bonus_rolls": 0,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gold_block",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gold_ingot",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 12
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:raw_gold",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 3,
-                "max": 9
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gilded_blackstone",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gold_nugget",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 8,
-                "max": 24
-              }
-            }
-          ]
-        }
+        { "type": "minecraft:item", "name": "minecraft:gold_block", "weight": 12,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 3 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 14,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 4, "max": 12 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:raw_gold", "weight": 10,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 9 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:gilded_blackstone", "weight": 8,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:gold_nugget", "weight": 6,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 8, "max": 24 } } ] }
       ]
     },
     {
@@ -100,21 +35,8 @@
           ],
           "value": "matcha:food/minecraft/golden_apple"
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:glistering_melon_slice",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
-        },
+        { "type": "minecraft:item", "name": "minecraft:glistering_melon_slice", "weight": 6,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } } ] },
         {
           "type": "minecraft:loot_table",
           "weight": 6,
@@ -130,36 +52,10 @@
           ],
           "value": "matcha:food/minecraft/golden_carrot"
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gold_block",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:diamond",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 4
-              }
-            }
-          ]
-        }
+        { "type": "minecraft:item", "name": "minecraft:gold_block", "weight": 5,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 5,
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } } ] }
       ]
     },
     {
@@ -235,16 +131,7 @@
           ],
           "value": "matcha:equipment/gold/boots"
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:crossbow",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
-        }
+        { "type": "minecraft:item", "name": "minecraft:crossbow", "weight": 2, "functions": [ { "function": "minecraft:enchant_randomly" } ] }
       ]
     },
     {
@@ -255,28 +142,9 @@
           "weight": 4,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:music_disc_pigstep",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:bell",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:empty",
-          "weight": 8
-        }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
+        { "type": "minecraft:item", "name": "minecraft:music_disc_pigstep", "weight": 1 },
+        { "type": "minecraft:item", "name": "minecraft:bell", "weight": 2 },
+        { "type": "minecraft:empty", "weight": 8 }
       ]
     }
   ]

@@ -37,7 +37,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 3,
+              "max": 5
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -53,7 +62,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 5
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -69,6 +87,15 @@
               "add": false
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 3,
+              "max": 5
+            },
+            "add": false
+          },
           "value": "matcha:food/minecraft/carrot"
         }
       ]
@@ -94,7 +121,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 3
+            },
+            "add": false
+          }
         }
       ]
     },
@@ -120,7 +156,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 6
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -136,7 +181,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 7
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -152,7 +206,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -168,17 +231,16 @@
               },
               "add": false
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         }
       ]
     },
@@ -200,7 +262,11 @@
           "function": "minecraft:set_instrument",
           "options": "#minecraft:regular_goat_horns"
         }
-      ]
+      ],
+      "modifier": {
+        "type": "minecraft:set_instrument",
+        "options": "#minecraft:regular_goat_horns"
+      }
     },
     {
       "rolls": 1,
@@ -219,18 +285,80 @@
               "count": 2,
               "add": false
             }
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 2,
+            "add": false
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mvs:on_red_tower_maps",
+              "decoration": "target_x",
+              "zoom": 3,
+              "search_radius": 3,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mvs.pillager_map",
+                "fallback": "Pillager Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:woodland_mansion_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mvs:on_red_tower_maps",
+              "decoration": "target_x",
+              "zoom": 3,
+              "search_radius": 3,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mvs.pillager_map",
+                "fallback": "Pillager Map"
+              },
+              "target": "item_name"
+            }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 5
         }
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/pillager_outpost",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
-      ]
-    }
-  ]
+  "random_sequence": "mvs:pillager"
 }

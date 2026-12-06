@@ -112,6 +112,11 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 8,
+          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -153,7 +158,8 @@
           "value": "matcha:food/minecraft/cooked_porkchop"
         },
         {
-          "type": "minecraft:loot_table",
+          "type": "minecraft:item",
+          "name": "minecraft:baked_potato",
           "weight": 10,
           "functions": [
             {
@@ -164,23 +170,17 @@
                 "max": 3
               }
             }
-          ],
-          "value": "matcha:food/minecraft/baked_potato"
+          ]
         },
         {
           "type": "minecraft:loot_table",
           "weight": 8,
-          "value": "matcha:food/matcha/baked_apple"
+          "value": "matcha:food/matcha/cheese"
         },
         {
           "type": "minecraft:loot_table",
           "weight": 5,
           "value": "matcha:food/minecraft/golden_carrot"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "weight": 8,
-          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -278,13 +278,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/small_arena/mid",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/small_arena/mid"
 }

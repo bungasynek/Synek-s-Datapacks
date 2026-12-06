@@ -25,10 +25,10 @@
           "value": "matcha:equipment/iron/sword"
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
@@ -73,16 +73,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/iron/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "levels": 20,
-            "options": "#nova_structures:structure/shrine_ominous",
-            "type": "minecraft:enchant_with_levels"
-          }
         },
         {
           "type": "minecraft:loot_table",
@@ -217,36 +207,7 @@
       ]
     },
     {
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 20,
-              "min": 10
-            },
-            "options": "#nova_structures:structure/shrine_ominous",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 20,
-              "min": 10
-            },
-            "options": "#nova_structures:structure/shrine_ominous",
-            "type": "minecraft:enchant_with_levels"
-          }
-        }
-      ],
+      "entries": [],
       "rolls": 1
     }
   ],

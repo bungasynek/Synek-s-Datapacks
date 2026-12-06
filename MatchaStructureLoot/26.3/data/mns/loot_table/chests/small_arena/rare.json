@@ -24,26 +24,6 @@
           ]
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "weight": 3,
-            "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-            ]     
-        },
-        {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
           "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 10,
@@ -117,6 +97,26 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
         }
       ]
     },
@@ -248,16 +248,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:music_disc_mall",
           "weight": 1
         },
@@ -293,13 +283,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/small_arena/rare",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:chests/small_arena/rare"
 }

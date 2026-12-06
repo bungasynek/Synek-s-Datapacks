@@ -59,22 +59,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:depth_strider",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:respiration",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:clock"
         },
         {

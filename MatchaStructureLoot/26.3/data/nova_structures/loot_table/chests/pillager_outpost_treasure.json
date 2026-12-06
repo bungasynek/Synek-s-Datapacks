@@ -56,9 +56,9 @@
           ]
         },
         {
-            "type": "minecraft:loot_table",
-             "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -128,16 +128,6 @@
             },
             "add": false,
             "type": "minecraft:set_count"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 20,
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": 20,
-            "options": "#nova_structures:structure/illager",
-            "type": "minecraft:enchant_with_levels"
           }
         },
         {
@@ -288,23 +278,6 @@
             "type": "minecraft:set_count",
             "count": 2,
             "add": false
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "modifier": {
-            "options": "minecraft:quick_charge",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:structure/illager_outpost",
-            "type": "minecraft:enchant_randomly"
           }
         }
       ]

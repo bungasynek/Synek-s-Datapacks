@@ -84,15 +84,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/copper/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

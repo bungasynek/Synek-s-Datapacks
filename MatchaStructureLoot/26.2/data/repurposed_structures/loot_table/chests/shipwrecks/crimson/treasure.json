@@ -41,22 +41,6 @@
           "value": "matcha:equipment/copper/sword"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 15,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 30.0,
-                "max": 40.0,
-                "type": "minecraft:uniform"
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "name": "minecraft:netherite_ingot",
           "type": "minecraft:item",
           "weight": 13,

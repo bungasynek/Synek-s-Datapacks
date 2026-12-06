@@ -188,41 +188,12 @@
           "name": "minecraft:spyglass",
           "weight": 4,
           "functions": []
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "uniform",
-                "min": 0,
-                "max": 2
-              }
-            },
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
         }
       ]
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly"
-            }
-          ]
-        }
-      ]
+      "entries": []
     }
   ],
   "fabric:load_conditions": [

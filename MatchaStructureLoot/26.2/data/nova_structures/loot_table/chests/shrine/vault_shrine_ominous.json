@@ -107,33 +107,6 @@
           "value": "matcha:equipment/diamond/boots"
         },
         {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 30,
-              "options": "#nova_structures:structure/shrine_ominous"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 15,
-                "min": 5
-              },
-              "options": "#nova_structures:spiteful"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         }
@@ -282,23 +255,7 @@
       ]
     },
     {
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:traveler",
-              "function": "minecraft:enchant_randomly"
-            },
-            {
-              "options": "#nova_structures:spiteful",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
-        }
-      ],
+      "entries": [],
       "rolls": 1
     }
   ],

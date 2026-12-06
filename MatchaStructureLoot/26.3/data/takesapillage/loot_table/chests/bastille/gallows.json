@@ -142,13 +142,6 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:enchant_randomly"
-          },
-          "name": "minecraft:book"
-        },
-        {
-          "type": "minecraft:item",
           "weight": 1,
           "name": "takesapillage:music_disc_bastille_blues"
         }

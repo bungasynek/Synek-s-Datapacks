@@ -126,17 +126,6 @@
           "name": "minecraft:diamond_horse_armor"
         },
         {
-          "type": "minecraft:item",
-          "weight": 20,
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 20,
           "value": "matcha:food/minecraft/golden_apple"

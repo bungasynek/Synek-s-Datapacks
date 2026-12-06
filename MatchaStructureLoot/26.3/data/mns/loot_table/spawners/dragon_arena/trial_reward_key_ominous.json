@@ -7,6 +7,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:ominous_trial_key"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
@@ -17,10 +21,6 @@
           "type": "minecraft:item",
           "name": "minecraft:ominous_bottle",
           "weight": 2
-        },
-        {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart"
         },
         {
           "type": "minecraft:loot_table",
@@ -60,13 +60,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous"
 }

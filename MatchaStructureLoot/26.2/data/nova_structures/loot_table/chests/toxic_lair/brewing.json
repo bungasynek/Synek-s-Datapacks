@@ -208,16 +208,6 @@
             }
           ],
           "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:antidote",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
         }
       ],
       "rolls": 2.0

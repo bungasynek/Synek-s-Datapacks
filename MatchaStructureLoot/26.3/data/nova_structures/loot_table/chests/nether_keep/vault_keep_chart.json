@@ -13,22 +13,7 @@
     {
       "rolls": 1,
       "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 40,
-              "min": 20
-            },
-            "options": "#nova_structures:structure/nether_keep",
-            "type": "minecraft:enchant_with_levels"
-          }
-        }
-      ]
+      "entries": []
     },
     {
       "bonus_rolls": 0.0,

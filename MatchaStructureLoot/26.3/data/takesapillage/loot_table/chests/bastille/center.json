@@ -153,13 +153,6 @@
             "add": false
           },
           "name": "minecraft:iron_ingot"
-        },
-        {
-          "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:enchant_randomly"
-          },
-          "name": "minecraft:book"
         }
       ]
     }

@@ -39,17 +39,6 @@
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 3
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "#nova_structures:traveler",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
         }
       ],
       "rolls": 1.0

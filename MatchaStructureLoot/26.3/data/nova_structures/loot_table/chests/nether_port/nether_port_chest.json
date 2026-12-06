@@ -18,24 +18,10 @@
           }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 10,
-              "max": 20
-            },
-            "options": "#nova_structures:structure/nether_port",
-            "type": "minecraft:enchant_with_levels"
-          }
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/opal",
+          "weight": 1
         },
-        {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/opal",
-					"weight": 1
-				},
         {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
@@ -652,20 +638,6 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 20,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 20,
-              "max": 30
-            },
-            "options": "#nova_structures:structure/nether_port",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
         {
           "type": "minecraft:item",
           "name": "minecraft:skull_banner_pattern",

@@ -1,1 +1,0 @@
-item modify entity @s weapon.mainhand matchafd_item:modify/cabbage_leaf

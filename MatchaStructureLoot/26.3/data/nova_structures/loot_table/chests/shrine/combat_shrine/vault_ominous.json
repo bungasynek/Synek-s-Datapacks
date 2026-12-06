@@ -279,15 +279,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/diamond/boots"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "#nova_structures:structure/shrine_ominous",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },
@@ -420,15 +411,6 @@
               "type": "minecraft:uniform"
             },
             "type": "minecraft:set_count"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "modifier": {
-            "options": "#nova_structures:structure/shrine_ominous",
-            "type": "minecraft:enchant_randomly"
           }
         },
         {

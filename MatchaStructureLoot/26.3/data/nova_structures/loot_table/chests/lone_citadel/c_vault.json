@@ -182,27 +182,6 @@
             "options": "#nova_structures:structure/lone_citadel",
             "type": "minecraft:enchant_with_levels"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:frost_walker",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "#nova_structures:structure/lone_citadel",
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 30,
-              "min": 10
-            },
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ],
       "rolls": 4
@@ -210,15 +189,6 @@
     {
       "bonus_rolls": 0,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "options": "minecraft:silk_touch",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
         {
           "type": "item",
           "name": "minecraft:paper",

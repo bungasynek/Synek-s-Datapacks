@@ -205,16 +205,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "levels": 25,
-            "options": "#minecraft:on_random_loot",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:ominous_bottle",
           "weight": 2,
           "modifier": {

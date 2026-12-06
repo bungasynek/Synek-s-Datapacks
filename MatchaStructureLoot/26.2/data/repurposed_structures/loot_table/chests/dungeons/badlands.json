@@ -50,17 +50,6 @@
           "weight": 20
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        },
-        {
           "type": "minecraft:item",
           "weight": 2,
           "name": "minecraft:music_disc_otherside"

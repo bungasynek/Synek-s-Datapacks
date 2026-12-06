@@ -11,18 +11,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20,
-              "options": "#nova_structures:structure/illager"
-            }
-          ],
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:sculk_shrieker"
         }
       ]
@@ -148,7 +136,7 @@
       "name": "nova_structures:loot_modifier"
     }
   ],
-"fabric:load_conditions": [
+  "fabric:load_conditions": [
     {
       "condition": "fabric:all_mods_loaded",
       "values": [

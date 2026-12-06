@@ -213,35 +213,6 @@
             },
             "type": "minecraft:set_count"
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:depth_strider",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:respiration",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 5
-            },
-            "options": "#nova_structures:structure/overworld",
-            "type": "minecraft:enchant_with_levels"
-          }
         }
       ],
       "rolls": 1

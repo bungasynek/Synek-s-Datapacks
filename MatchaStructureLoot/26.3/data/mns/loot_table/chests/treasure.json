@@ -30,25 +30,6 @@
           ]
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
-        {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/divine_fragment",
-            "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-            ]     
-        },
-        {
           "type": "minecraft:item",
           "weight": 8,
           "name": "minecraft:netherite_scrap",
@@ -111,10 +92,6 @@
             }
           ],
           "value": "matcha:equipment/diamond/chestplate"
-        },
-        {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart"
         },
         {
           "type": "minecraft:loot_table",
@@ -229,6 +206,29 @@
             }
           ],
           "value": "matcha:food/minecraft/enchanted_golden_apple"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
         }
       ]
     },
@@ -387,13 +387,5 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/bastion_treasure",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "minecraft:chests/bastion_treasure"
 }

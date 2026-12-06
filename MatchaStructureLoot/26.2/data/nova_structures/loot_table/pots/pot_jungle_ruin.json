@@ -204,17 +204,6 @@
           "name": "minecraft:skeleton_skull"
         },
         {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:photosynthesis"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 2
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/crystal_heart",
           "weight": 1

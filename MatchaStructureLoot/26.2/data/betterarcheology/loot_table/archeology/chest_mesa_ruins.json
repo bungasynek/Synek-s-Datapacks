@@ -86,23 +86,7 @@
     },
     {
       "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "type": "minecraft:uniform",
-                "min": 15,
-                "max": 30
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ]
-        }
-      ]
+      "entries": []
     },
     {
       "rolls": 2,

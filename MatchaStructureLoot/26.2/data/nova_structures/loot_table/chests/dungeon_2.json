@@ -91,18 +91,6 @@
                     ],
                     "name": "minecraft:ink_sac",
                     "weight": 2
-                  },
-                  {
-                    "type": "minecraft:item",
-                    "functions": [
-                      {
-                        "function": "minecraft:enchant_with_levels",
-                        "levels": 5,
-                        "options": "#nova_structures:structure/overworld"
-                      }
-                    ],
-                    "name": "minecraft:book",
-                    "weight": 1
                   }
                 ]
               }

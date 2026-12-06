@@ -352,27 +352,6 @@
           "value": "matcha:equipment/diamond/leggings"
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:feather_falling",
-                "minecraft:blast_protection",
-                "minecraft:fire_protection",
-                "minecraft:projectile_protection",
-                "minecraft:protection",
-                "minecraft:thorns",
-                "minecraft:mending",
-                "minecraft:unbreaking",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
-        },
-        {
           "name": "minecraft:black_candle",
           "type": "minecraft:item",
           "weight": 6,
@@ -451,23 +430,6 @@
             }
           ],
           "value": "matcha:equipment/iron/leggings"
-        },
-        {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:silk_touch",
-                "minecraft:fortune",
-                "minecraft:frost_walker",
-                "minecraft:looting",
-                "minecraft:vanishing_curse"
-              ]
-            }
-          ]
         },
         {
           "name": "minecraft:pearlescent_froglight",
@@ -550,26 +512,6 @@
             {
               "function": "minecraft:set_potion",
               "id": "minecraft:strong_regeneration"
-            }
-          ]
-        },
-        {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 16,
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 2.0,
-                "min": 1.0
-              },
-              "function": "minecraft:set_count"
-            },
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
             }
           ]
         }

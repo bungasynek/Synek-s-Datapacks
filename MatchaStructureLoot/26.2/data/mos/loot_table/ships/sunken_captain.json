@@ -31,6 +31,13 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:protection": 4,
+              "minecraft:mending": 1
+            }
+          },
           "value": "matcha:equipment/diamond/chestplate"
         },
         {
@@ -46,6 +53,14 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:respiration": 3,
+              "minecraft:aqua_affinity": 1,
+              "minecraft:mending": 1
+            }
+          },
           "value": "matcha:equipment/diamond/helmet"
         },
         {
@@ -60,6 +75,13 @@
               }
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:depth_strider": 3,
+              "minecraft:unbreaking": 3
+            }
+          },
           "value": "matcha:equipment/diamond/boots"
         }
       ]
@@ -79,7 +101,14 @@
                 "minecraft:impaling": 5
               }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:loyalty": 3,
+              "minecraft:impaling": 5
+            }
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -93,61 +122,41 @@
           "functions": [
             {
               "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:mending": 1
-              }
+              "enchantments": { "minecraft:mending": 1 }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "minecraft:mending": 1
+            }
+          }
         }
       ]
     },
     {
-      "rolls": {
-        "min": 1,
-        "max": 2
-      },
+      "rolls": { "min": 1, "max": 2 },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 15,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } }],
+          "modifier": {"type": "minecraft:set_count", "count": {"min": 2, "max": 5}}
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:gold_block",
           "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 3 } }],
+          "modifier": {"type": "minecraft:set_count", "count": {"min": 1, "max": 3}}
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 3,
-                "max": 8
-              }
-            }
-          ]
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }],
+          "modifier": {"type": "minecraft:set_count", "count": {"min": 3, "max": 8}}
         },
         {
           "type": "minecraft:loot_table",
@@ -155,13 +164,70 @@
           "value": "matcha:food/minecraft/golden_apple"
         }
       ]
-    }
-  ],
-  "fabric:load_conditions": [
+    },
     {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mos"
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mos:on_atlantis_ruins_maps",
+              "decoration": "monument",
+              "zoom": 3,
+              "search_radius": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.chart_of_the_lost_city",
+                "fallback": "Chart of the Lost City"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:ocean_monument_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mos:on_atlantis_ruins_maps",
+              "decoration": "monument",
+              "zoom": 3,
+              "search_radius": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mos.chart_of_the_lost_city",
+                "fallback": "Chart of the Lost City"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 2
+        }
       ]
     }
   ]

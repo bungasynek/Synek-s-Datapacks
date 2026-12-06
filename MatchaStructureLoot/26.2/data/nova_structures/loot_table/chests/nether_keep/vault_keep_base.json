@@ -79,17 +79,6 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/nether_keep"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 5,
           "functions": [

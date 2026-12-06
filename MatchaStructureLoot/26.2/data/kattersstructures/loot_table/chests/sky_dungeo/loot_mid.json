@@ -74,17 +74,6 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:treasure"
-            }
-          ]
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 20,
           "value": "matcha:food/minecraft/golden_apple"

@@ -23,13 +23,17 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 5
+            },
+            "add": false
+          }
         },
-        {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
         {
           "type": "minecraft:item",
           "weight": 6,
@@ -44,7 +48,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 5
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -60,7 +73,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 4
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -76,12 +98,16 @@
               },
               "add": false
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "minecraft:sea_lantern"
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:loot_table",
@@ -92,6 +118,11 @@
           "type": "minecraft:item",
           "weight": 1,
           "name": "minecraft:trident"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
         },
         {
           "type": "minecraft:loot_table",
@@ -114,10 +145,18 @@
                 "type": "minecraft:uniform",
                 "min": 25,
                 "max": 40
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 40
+            }
+          },
           "value": "matcha:equipment/diamond/sword"
         },
         {
@@ -131,10 +170,18 @@
                 "type": "minecraft:uniform",
                 "min": 25,
                 "max": 40
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 40
+            }
+          },
           "value": "matcha:equipment/diamond/chestplate"
         },
         {
@@ -148,10 +195,18 @@
                 "type": "minecraft:uniform",
                 "min": 25,
                 "max": 40
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 25,
+              "max": 40
+            }
+          },
           "value": "matcha:equipment/diamond/helmet"
         },
         {
@@ -166,19 +221,84 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 35
-              },
-              "treasure": true
+              }
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 35
+            }
+          }
         }
       ]
-    }
-  ],
-  "fabric:load_conditions": [
+    },
     {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "mvs:on_jungle_tower_maps",
+              "decoration": "jungle_temple",
+              "zoom": 3,
+              "search_radius": 8,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mvs.jungle_tower_map",
+                "fallback": "Jungle Tower Map"
+              },
+              "target": "item_name"
+            }
+          ],
+          "modifier": [
+            {
+              "type": "minecraft:set_item",
+              "item": "minecraft:jungle_pyramid_map"
+            },
+            {
+              "type": "minecraft:exploration_map",
+              "destination": "#mvs:on_jungle_tower_maps",
+              "decoration": "jungle_temple",
+              "zoom": 3,
+              "search_radius": 8,
+              "skip_existing_chunks": false
+            },
+            {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "predicates": {
+                  "minecraft:map_id": {}
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:discard"
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.mvs.jungle_tower_map",
+                "fallback": "Jungle Tower Map"
+              },
+              "target": "item_name"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 2
+        }
       ]
     }
   ]

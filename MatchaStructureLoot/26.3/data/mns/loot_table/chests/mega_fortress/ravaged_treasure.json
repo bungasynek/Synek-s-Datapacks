@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 4,
-        "max": 8
+        "max": 8,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -27,11 +28,6 @@
           ],
           "value": "matcha:equipment/diamond/sword"
         },
-        {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
         {
           "type": "minecraft:item",
           "name": "minecraft:ancient_debris",
@@ -63,9 +59,14 @@
           "value": "matcha:food/minecraft/golden_apple"
         },
         {
-            "type": "minecraft:loot_table",
-            "value": "matcha:treasure/crystal_heart",
-            "functions": [
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
@@ -74,14 +75,15 @@
                 "max": 2
               }
             }
-            ]     
+          ]
         }
       ]
     },
     {
       "rolls": {
         "min": 5,
-        "max": 10
+        "max": 10,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -128,14 +130,6 @@
           "type": "minecraft:empty",
           "weight": 40
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

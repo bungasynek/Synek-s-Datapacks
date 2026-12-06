@@ -20,10 +20,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/sword"
         },
         {
@@ -37,10 +45,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/boots"
         },
         {
@@ -54,10 +70,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/chestplate"
         },
         {
@@ -71,10 +95,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/leggings"
         },
         {
@@ -88,10 +120,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/helmet"
         },
         {
@@ -105,10 +145,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/pickaxe"
         },
         {
@@ -122,11 +170,27 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/diamond/shovel"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
@@ -152,7 +216,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -168,7 +241,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 6
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -184,7 +266,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 5
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -200,7 +291,16 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          }
         },
         {
           "type": "minecraft:item",
@@ -230,10 +330,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/sword"
         },
         {
@@ -247,10 +355,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/boots"
         },
         {
@@ -264,10 +380,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/chestplate"
         },
         {
@@ -281,10 +405,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/leggings"
         },
         {
@@ -298,10 +430,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/helmet"
         },
         {
@@ -315,10 +455,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/pickaxe"
         },
         {
@@ -332,10 +480,18 @@
                 "type": "minecraft:uniform",
                 "min": 20,
                 "max": 39
-              },
-              "treasure": true
+              }
             }
           ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 39
+            }
+          },
           "value": "matcha:equipment/iron/shovel"
         },
         {
@@ -352,20 +508,21 @@
               "add": false
             }
           ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            },
+            "add": false
+          },
           "value": "matcha:food/minecraft/golden_apple"
         },
         {
           "type": "minecraft:loot_table",
           "weight": 1,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/crystal_heart"
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/divine_fragment"
         },
         {
           "type": "minecraft:item",
@@ -381,18 +538,19 @@
               },
               "add": false
             }
-          ]
+          ],
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 2
+            },
+            "add": false
+          }
         }
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/end_city_treasure",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mvs"
-      ]
-    }
-  ]
+  "random_sequence": "mvs:rare"
 }

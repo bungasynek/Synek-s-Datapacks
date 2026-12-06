@@ -245,32 +245,6 @@
             }
           ],
           "value": "matcha:food/minecraft/cooked_porkchop"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "min": 10,
-                "max": 25
-              },
-              "options": "#nova_structures:structure/sealing_halls"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:wither_coated"
-            }
-          ]
         }
       ]
     },
@@ -339,17 +313,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:red_harness",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:hydro_veil"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
           "weight": 3,
           "functions": [
             {

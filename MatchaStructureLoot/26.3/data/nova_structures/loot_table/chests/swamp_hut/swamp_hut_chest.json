@@ -334,42 +334,6 @@
         {
           "type": "minecraft:empty",
           "weight": 20
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "#minecraft:on_random_loot"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "minecraft:depth_strider"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "minecraft:respiration"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 2,
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "minecraft:vanishing_curse"
-          }
         }
       ]
     }

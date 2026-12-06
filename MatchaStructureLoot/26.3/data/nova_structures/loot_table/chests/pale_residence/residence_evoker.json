@@ -69,29 +69,6 @@
       "bonus_rolls": 0.0,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 3,
-          "modifier": {
-            "levels": {
-              "max": 20,
-              "min": 10,
-              "type": "uniform"
-            },
-            "options": "#nova_structures:structure/pale_residence",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 1,
-          "modifier": {
-            "options": "minecraft:silk_touch",
-            "type": "minecraft:enchant_randomly"
-          }
-        },
-        {
           "type": "item",
           "name": "minecraft:ominous_bottle",
           "weight": 2,

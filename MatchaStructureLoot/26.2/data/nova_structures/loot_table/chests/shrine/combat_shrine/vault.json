@@ -451,17 +451,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#nova_structures:structure/shrine"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:bolt_armor_trim_smithing_template",
           "weight": 2
         },

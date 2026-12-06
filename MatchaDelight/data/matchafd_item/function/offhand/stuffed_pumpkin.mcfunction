@@ -1,1 +1,0 @@
-item modify entity @s weapon.offhand matchafd_item:modify/stuffed_pumpkin

@@ -100,17 +100,6 @@
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         },
         {
-          "functions": [
-            {
-              "levels": 25.0,
-              "options": "#minecraft:on_random_loot",
-              "function": "minecraft:enchant_with_levels"
-            }
-          ],
-          "name": "minecraft:book",
-          "type": "minecraft:item"
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/crystal_heart"
         },

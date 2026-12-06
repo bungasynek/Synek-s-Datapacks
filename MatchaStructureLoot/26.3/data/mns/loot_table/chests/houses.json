@@ -393,13 +393,5 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/bastion_hoglin_stable",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "minecraft:chests/bastion_hoglin_stable"
 }

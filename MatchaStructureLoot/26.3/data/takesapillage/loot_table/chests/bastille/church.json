@@ -268,13 +268,6 @@
             },
             "add": false
           }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

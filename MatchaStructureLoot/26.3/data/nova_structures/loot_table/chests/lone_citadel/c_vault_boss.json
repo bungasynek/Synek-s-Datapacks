@@ -48,9 +48,9 @@
           ]
         },
         {
-            "type": "minecraft:loot_table",
-             "value": "matcha:treasure/crystal_heart",
-            "weight": 1
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/crystal_heart",
+          "weight": 1
         },
         {
           "type": "minecraft:loot_table",
@@ -138,14 +138,6 @@
           "modifier": {
             "options": "#minecraft:regular_goat_horns",
             "type": "minecraft:set_instrument"
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "modifier": {
-            "options": "minecraft:frost_walker",
-            "type": "minecraft:enchant_randomly"
           }
         },
         {

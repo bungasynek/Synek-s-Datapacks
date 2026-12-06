@@ -7,6 +7,21 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:trial_key"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     },
@@ -72,21 +87,6 @@
               }
             }
           ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/divine_fragment",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
         }
       ],
       "conditions": [
@@ -97,13 +97,5 @@
       ]
     }
   ],
-  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key"
 }

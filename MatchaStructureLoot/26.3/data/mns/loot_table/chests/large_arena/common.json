@@ -4,7 +4,8 @@
     {
       "rolls": {
         "min": 3,
-        "max": 5
+        "max": 5,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -96,13 +97,19 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 15,
+          "value": "matcha:treasure/divine_fragment"
         }
       ]
     },
     {
       "rolls": {
         "min": 2,
-        "max": 4
+        "max": 4,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -195,7 +202,8 @@
     {
       "rolls": {
         "min": 2,
-        "max": 4
+        "max": 4,
+        "type": "minecraft:uniform"
       },
       "entries": [
         {
@@ -251,7 +259,7 @@
         {
           "type": "minecraft:loot_table",
           "weight": 15,
-          "value": "matcha:treasure/divine_fragment"
+          "value": "matcha:food/matcha/cheese"
         },
         {
           "type": "minecraft:item",
@@ -312,14 +320,6 @@
           "type": "minecraft:empty",
           "weight": 12
         }
-      ]
-    }
-  ],
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
       ]
     }
   ]

@@ -22,10 +22,10 @@
           }
         },
         {
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/matchaloot",
-					"weight": 1
-				},
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
         {
           "type": "minecraft:item",
           "name": "minecraft:copper_nugget",
@@ -450,16 +450,6 @@
         {
           "type": "minecraft:empty",
           "weight": 60
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "levels": 20,
-            "options": "#nova_structures:structure/nether_port",
-            "type": "minecraft:enchant_with_levels"
-          }
         },
         {
           "type": "minecraft:item",

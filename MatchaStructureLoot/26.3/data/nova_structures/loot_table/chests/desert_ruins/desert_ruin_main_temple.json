@@ -169,15 +169,6 @@
           "type": "minecraft:loot_table",
           "weight": 20,
           "value": "matcha:food/minecraft/enchanted_golden_apple"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 10,
-          "modifier": {
-            "options": "minecraft:fire_protection",
-            "type": "minecraft:enchant_randomly"
-          }
         }
       ]
     },

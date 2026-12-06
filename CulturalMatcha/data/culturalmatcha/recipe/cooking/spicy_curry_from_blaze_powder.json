@@ -13,7 +13,7 @@
  ],
  "type": "farmersdelight:cooking",
  "ingredients": [
-  "minecraft:blaze_powder",
+  "minecraft:glowstone_dust",
   "farmersdelight:tomato_sauce",
   "#c:crops/rice",
   "culturaldelights:beans",

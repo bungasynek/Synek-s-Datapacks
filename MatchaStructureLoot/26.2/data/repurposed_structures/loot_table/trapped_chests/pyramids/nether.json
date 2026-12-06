@@ -172,17 +172,6 @@
           "weight": 5
         },
         {
-          "name": "minecraft:book",
-          "type": "minecraft:item",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 30
-            }
-          ]
-        },
-        {
           "name": "minecraft:blackstone",
           "type": "minecraft:item",
           "weight": 5,

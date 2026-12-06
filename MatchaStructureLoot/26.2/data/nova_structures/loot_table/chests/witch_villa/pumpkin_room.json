@@ -57,16 +57,6 @@
             }
           ],
           "name": "minecraft:carved_pumpkin"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "options": "minecraft:binding_curse",
-              "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "name": "minecraft:book"
         }
       ],
       "rolls": 2.0

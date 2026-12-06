@@ -77,20 +77,6 @@
           "weight": 4
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 4,
-          "modifier": {
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 10,
-              "max": 30
-            },
-            "options": "#nova_structures:structure/nether_port",
-            "type": "minecraft:enchant_with_levels"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "nova_structures:special_items/wither_arrow",
           "weight": 5,
@@ -149,15 +135,6 @@
             "type": "minecraft:enchant_with_levels"
           },
           "value": "matcha:equipment/iron/sword"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:book",
-          "weight": 5,
-          "modifier": {
-            "options": "#nova_structures:structure/nether_port",
-            "type": "minecraft:enchant_randomly"
-          }
         },
         {
           "type": "minecraft:loot_table",

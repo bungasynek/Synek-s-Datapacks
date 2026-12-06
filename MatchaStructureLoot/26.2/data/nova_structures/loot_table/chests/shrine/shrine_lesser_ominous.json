@@ -65,29 +65,6 @@
           "value": "matcha:equipment/iron/boots"
         },
         {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 20,
-              "options": "#nova_structures:structure/shrine_ominous"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": 5,
-              "options": "#nova_structures:spiteful"
-            }
-          ],
-          "name": "minecraft:book"
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:food/minecraft/enchanted_golden_apple"
         },
@@ -256,38 +233,7 @@
       ]
     },
     {
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 20,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine_ominous"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "max": 20,
-                "min": 10
-              },
-              "options": "#nova_structures:structure/shrine_ominous"
-            }
-          ],
-          "name": "minecraft:book",
-          "weight": 1
-        }
-      ],
+      "entries": [],
       "rolls": 1
     }
   ],

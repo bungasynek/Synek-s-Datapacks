@@ -5,32 +5,8 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_randomly",
-            "options": "#minecraft:on_random_loot",
-            "only_compatible": true
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 5,
-          "name": "minecraft:book",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "min": 6,
-              "max": 26
-            },
-            "options": "#minecraft:on_random_loot"
-          }
         }
       ],
       "condition": {

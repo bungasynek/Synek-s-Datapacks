@@ -7,6 +7,21 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:ominous_trial_key"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "matcha:treasure/divine_fragment",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     },
@@ -52,32 +67,9 @@
               "id": "minecraft:regeneration"
             }
           ]
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/divine_fragment",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
         }
       ]
     }
   ],
-  "random_sequence": "mns:spawners/large_arena/trial_reward_key_ominous",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "mns:spawners/large_arena/trial_reward_key_ominous"
 }

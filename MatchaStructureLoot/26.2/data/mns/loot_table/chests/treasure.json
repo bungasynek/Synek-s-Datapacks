@@ -30,11 +30,6 @@
           ]
         },
         {
-          "type": "minecraft:loot_table",
-          "value": "matcha:treasure/matchaloot",
-          "weight": 1
-        },
-        {
           "type": "minecraft:item",
           "weight": 8,
           "name": "minecraft:netherite_scrap",
@@ -214,6 +209,11 @@
         },
         {
           "type": "minecraft:loot_table",
+          "value": "matcha:treasure/matchaloot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
           "functions": [
             {
@@ -387,13 +387,5 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/bastion_treasure",
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "mns"
-      ]
-    }
-  ]
+  "random_sequence": "minecraft:chests/bastion_treasure"
 }
