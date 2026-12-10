@@ -56,5 +56,13 @@
       "ruins_atlantis",
       "atlantis_tribune"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
+      ]
+    }
   ]
 }

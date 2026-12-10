@@ -151,16 +151,7 @@
         {
           "name": "minecraft:ancient_debris",
           "type": "minecraft:item",
-          "weight": 4,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 2
-              }
-            }
-          ]
+          "weight": 4
         },
         {
           "name": "minecraft:gold_block",

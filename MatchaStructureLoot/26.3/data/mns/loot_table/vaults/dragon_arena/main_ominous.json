@@ -107,5 +107,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:vaults/dragon_arena/main_ominous"
+  "random_sequence": "mns:vaults/dragon_arena/main_ominous",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

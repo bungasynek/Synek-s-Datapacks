@@ -120,25 +120,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 15,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 5,
-                "type": "minecraft:uniform"
-              }
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "min": 2,
-              "max": 5,
-              "type": "minecraft:uniform"
-            }
-          }
+          "weight": 15
         },
         {
           "type": "minecraft:item",
@@ -329,6 +311,14 @@
           "type": "minecraft:empty",
           "weight": 18
         }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
       ]
     }
   ]

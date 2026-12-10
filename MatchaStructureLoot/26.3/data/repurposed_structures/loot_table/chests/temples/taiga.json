@@ -249,30 +249,12 @@
         {
           "name": "minecraft:comparator",
           "type": "minecraft:item",
-          "weight": 10,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 2
-              }
-            }
-          ]
+          "weight": 10
         },
         {
           "name": "minecraft:target",
           "type": "minecraft:item",
-          "weight": 4,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 2
-              }
-            }
-          ]
+          "weight": 4
         }
       ]
     }

@@ -78,5 +78,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:spawners/large_arena/trial_reward_key"
+  "random_sequence": "mns:spawners/large_arena/trial_reward_key",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

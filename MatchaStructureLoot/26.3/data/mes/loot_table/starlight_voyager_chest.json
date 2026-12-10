@@ -77,5 +77,13 @@
       ]
     }
   ],
-  "random_sequence": "mes:chests/starlight_voyager_chest"
+  "random_sequence": "mes:chests/starlight_voyager_chest",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
+  ]
 }

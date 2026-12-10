@@ -73,5 +73,13 @@
       "white_house",
       "diorite_house"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mss"
+      ]
+    }
   ]
 }

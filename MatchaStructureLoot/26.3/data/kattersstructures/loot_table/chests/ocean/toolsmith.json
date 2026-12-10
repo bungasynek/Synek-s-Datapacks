@@ -82,16 +82,6 @@
         {
           "type": "minecraft:loot_table",
           "weight": 2,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 4
-              }
-            }
-          ],
           "value": "matcha:food/minecraft/cod"
         },
         {

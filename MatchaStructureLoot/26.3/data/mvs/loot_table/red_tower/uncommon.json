@@ -62,27 +62,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "minecraft:emerald",
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 5
-            },
-            "add": false
-          }
+          "name": "minecraft:emerald"
         },
         {
           "type": "minecraft:item",
@@ -149,6 +129,14 @@
           "weight": 2,
           "name": "minecraft:saddle"
         }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mvs"
       ]
     }
   ]

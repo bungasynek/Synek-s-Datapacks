@@ -19,15 +19,7 @@
         {
           "type": "minecraft:item",
           "name": "emerald",
-          "weight": 5,
-          "modifier": {
-            "count": {
-              "max": 2,
-              "min": 1,
-              "type": "minecraft:uniform"
-            },
-            "type": "set_count"
-          }
+          "weight": 5
         },
         {
           "type": "minecraft:loot_table",

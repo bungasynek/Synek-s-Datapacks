@@ -314,5 +314,13 @@
       ]
     }
   ],
-  "random_sequence": "mes:chests/end_uncommon"
+  "random_sequence": "mes:chests/end_uncommon",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
+  ]
 }

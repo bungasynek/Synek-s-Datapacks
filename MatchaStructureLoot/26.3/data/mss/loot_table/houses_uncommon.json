@@ -62,27 +62,7 @@
         {
           "type": "minecraft:item",
           "weight": 4,
-          "name": "minecraft:iron_ingot",
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "name": "minecraft:iron_ingot"
         },
         {
           "type": "minecraft:item",
@@ -137,26 +117,6 @@
         {
           "type": "minecraft:loot_table",
           "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          },
           "value": "matcha:food/minecraft/cooked_chicken"
         },
         {
@@ -394,6 +354,14 @@
           "type": "minecraft:empty",
           "weight": 23
         }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mss"
       ]
     }
   ]

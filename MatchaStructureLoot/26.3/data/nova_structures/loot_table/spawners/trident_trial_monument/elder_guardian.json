@@ -21,16 +21,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 2,
-          "modifier": {
-            "add": false,
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 4,
-              "min": 2
-            },
-            "type": "minecraft:set_count"
-          }
+          "weight": 2
         },
         {
           "type": "minecraft:loot_table",
@@ -49,10 +40,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_block"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block"
         },
         {
           "type": "minecraft:item",

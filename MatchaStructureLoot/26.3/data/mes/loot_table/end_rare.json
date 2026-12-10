@@ -36,17 +36,6 @@
         {
           "type": "minecraft:loot_table",
           "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 6,
-                "max": 16
-              },
-              "add": false
-            }
-          ],
           "modifier": {
             "type": "minecraft:set_count",
             "count": {
@@ -86,52 +75,12 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "weight": 8
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:end_crystal",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "weight": 8
         },
         {
           "type": "minecraft:item",
@@ -413,27 +362,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:dragon_breath",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "weight": 10
         },
         {
           "type": "minecraft:loot_table",
@@ -568,5 +497,13 @@
       ]
     }
   ],
-  "random_sequence": "mes:chests/end_rare"
+  "random_sequence": "mes:chests/end_rare",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
+  ]
 }

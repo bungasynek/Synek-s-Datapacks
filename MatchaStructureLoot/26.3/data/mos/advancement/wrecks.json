@@ -141,5 +141,13 @@
       "ship_small",
       "long_ship"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
+      ]
+    }
   ]
 }

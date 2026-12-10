@@ -127,14 +127,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:deepslate_emerald_ore"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_ore"
         }
       ],
       "modifier": [

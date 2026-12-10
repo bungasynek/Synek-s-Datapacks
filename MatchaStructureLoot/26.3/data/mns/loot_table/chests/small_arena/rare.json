@@ -283,5 +283,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/small_arena/rare"
+  "random_sequence": "mns:chests/small_arena/rare",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

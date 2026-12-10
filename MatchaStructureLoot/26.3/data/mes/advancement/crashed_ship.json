@@ -90,5 +90,13 @@
       "mega_ship_crashed_deepslate",
       "royalty_mega_ship_crashed"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
   ]
 }

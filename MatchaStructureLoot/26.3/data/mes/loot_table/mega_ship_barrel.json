@@ -11,27 +11,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:cobweb",
-          "weight": 50,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "weight": 50
         },
         {
           "type": "minecraft:item",
@@ -111,27 +91,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:obsidian",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              },
-              "add": false
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            },
-            "add": false
-          }
+          "weight": 20
         },
         {
           "type": "minecraft:item",
@@ -231,5 +191,13 @@
       ]
     }
   ],
-  "random_sequence": "mes:mega_ship_barrel"
+  "random_sequence": "mes:mega_ship_barrel",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
+  ]
 }

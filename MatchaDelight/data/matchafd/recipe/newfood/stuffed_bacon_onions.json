@@ -1,0 +1,66 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"farmersdelight:onion",
+		"farmersdelight:onion",
+		"farmersdelight:onion",
+		"minecraft:cookie",
+		"minecraft:carrot",
+		"farmersdelight:cabbage_leaf"
+	],
+	"result": {
+		"count": 1,
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matchafd:stuffed_bacon_onions",
+			"minecraft:item_name": {
+				"text": "Bacon Stuffed Onions"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				},
+				{
+					"translate": "effect.kleispack.resistance",
+					"with": [
+						"5:00"
+					],
+					"color": "blue",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+						    {
+						        "id": "minecraft:regeneration",
+						        "amplifier": 2,
+						        "duration": 120,
+						        "show_particles": false,
+						        "show_icon": false
+						    },
+						    {
+						        "id": "minecraft:resistance",
+						        "amplifier": 0,
+						        "duration": 6000,
+						        "show_particles": false,
+						        "show_icon": true
+						    }
+						]
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

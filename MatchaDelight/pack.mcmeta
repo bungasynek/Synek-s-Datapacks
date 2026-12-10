@@ -1,0 +1,36 @@
+{
+  "pack": {
+    "description": [
+            {
+            "text": "Farmer's Delight integration into Matcha Flavoured",
+            "color": "#56be4e"
+            },
+            {
+        "text": "\n"
+            },
+            {
+        "text": "Version 1.8",
+        "color": "#908b8b"
+            }
+        ],
+    "min_format": 107,
+    "max_format": 121
+  },
+    "overlays": {
+    "entries": [
+      {
+        "directory": "26.2",
+        "min_format": 107,
+        "max_format": 107
+      }
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+      "namespace": "^farmersdelight$",
+      "path": "^(recipe/.*|advancement/recipes/food/.*|advancement/recipes/cooking/.*|advancement/recipes/misc/tomato_seeds.json)$"
+    }
+    ]
+  }
+}

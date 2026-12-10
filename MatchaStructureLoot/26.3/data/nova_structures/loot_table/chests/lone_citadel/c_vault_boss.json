@@ -19,20 +19,6 @@
           }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 2,
-          "modifier": {
-            "add": false,
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 3,
-              "min": 2
-            },
-            "type": "minecraft:set_count"
-          }
-        },
-        {
           "type": "minecraft:loot_table",
           "value": "matcha:treasure/divine_fragment",
           "functions": [

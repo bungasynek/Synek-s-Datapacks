@@ -63,5 +63,13 @@
       ]
     }
   ],
-  "random_sequence": "mes:chests/astral_hideaway_chest"
+  "random_sequence": "mes:chests/astral_hideaway_chest",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
+  ]
 }

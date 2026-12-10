@@ -88,12 +88,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 12,
-          "modifier": {
-            "add": false,
-            "count": 3,
-            "type": "minecraft:set_count"
-          }
+          "weight": 12
         },
         {
           "type": "minecraft:item",

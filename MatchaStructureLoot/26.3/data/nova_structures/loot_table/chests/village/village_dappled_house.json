@@ -6,17 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:iron_nugget"
         },
         {
@@ -105,17 +95,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:brown_mushroom",
           "weight": 5
         },
@@ -141,17 +121,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:poplar_sapling",
           "weight": 5
         },
@@ -161,17 +131,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:poplar_log",
           "weight": 10
         }

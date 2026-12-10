@@ -8,17 +8,7 @@
          {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-		      "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+		      
           "weight": 1
         }
       ]
@@ -190,10 +180,6 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:gunpowder"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:magma_cream"
         },
         {
           "type": "minecraft:item",

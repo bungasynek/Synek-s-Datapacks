@@ -61,8 +61,8 @@
           "modifier": {
             "count": {
               "type": "minecraft:uniform",
-              "min": 3,
-              "max": 5
+              "min": 1,
+              "max": 2
             },
             "add": false,
             "type": "minecraft:set_count"
@@ -76,15 +76,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
-          "modifier": {
-            "count": {
-              "max": 3,
-              "min": 1,
-              "type": "uniform"
-            },
-            "type": "set_count"
-          }
+          "name": "minecraft:emerald"
         },
         {
           "type": "minecraft:item",

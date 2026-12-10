@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"minecraft:shulker_spawn_egg",
+		"farmersdelight:onion",
+		"minecraft:cookie",
+		"minecraft:beetroot_soup"
+	],
+	"result": {
+		"count": 2,
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matchafd:raw_onion_roll",
+			"minecraft:item_name": {
+				"text": "Raw Onion Roll"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		},
+		"count": 1
+	}
+}

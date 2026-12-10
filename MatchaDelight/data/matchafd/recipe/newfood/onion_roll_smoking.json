@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "fabric:type": "fabric:components",
+    "base": "minecraft:poisonous_potato",
+    "components": {
+			"minecraft:item_model": "matchafd:raw_onion_roll",
+			"minecraft:item_name": {
+				"text": "Raw Onion Roll"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+  },
+  "result": {
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matchafd:onion_roll",
+			"minecraft:item_name": {
+				"text": "Baked Onion Roll"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				},
+				{
+					"translate": "effect.kleispack.resistance",
+					"with": [
+						"3:00"
+					],
+					"color": "blue",
+					"italic": false
+				},
+				{
+					"translate": "desc.kleispack.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": true,
+				"on_consume_effects": [
+				    {
+				        "type": "minecraft:apply_effects",
+				        "effects": [
+				            {
+				                "id": "minecraft:regeneration",
+				                "amplifier": 2,
+				                "duration": 96,
+				                "show_particles": false,
+				                "show_icon": false
+				            },
+				            {
+				                "id": "minecraft:resistance",
+				                "amplifier": 0,
+				                "duration": 3600,
+				                "show_particles": false,
+				                "show_icon": true
+				            }
+				        ]
+				    },
+				    {
+				        "type": "minecraft:remove_effects",
+				        "effects": "#matcha:harmful"
+				    }
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

@@ -196,11 +196,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:gold_block",
           "weight": 4,
           "functions": [
@@ -360,5 +355,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/dragon_arena/epic"
+  "random_sequence": "mns:chests/dragon_arena/epic",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

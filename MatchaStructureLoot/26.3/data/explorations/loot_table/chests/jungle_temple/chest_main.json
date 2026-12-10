@@ -30,17 +30,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "minecraft:paper",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 4
-              }
-            }
-          ]
+          "name": "minecraft:paper"
         },
         {
           "type": "minecraft:item",

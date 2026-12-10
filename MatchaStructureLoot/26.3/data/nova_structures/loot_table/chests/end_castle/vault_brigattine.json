@@ -246,10 +246,6 @@
           "name": "minecraft:diamond_block"
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block"
-        },
-        {
           "type": "item",
           "name": "minecraft:paper",
           "weight": 4

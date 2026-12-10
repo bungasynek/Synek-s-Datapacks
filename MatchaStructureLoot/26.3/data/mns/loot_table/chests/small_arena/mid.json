@@ -278,5 +278,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/small_arena/mid"
+  "random_sequence": "mns:chests/small_arena/mid",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

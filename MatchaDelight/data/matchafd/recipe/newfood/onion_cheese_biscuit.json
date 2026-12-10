@@ -1,0 +1,65 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"farmersdelight:onion",
+		"minecraft:shulker_spawn_egg",
+		"minecraft:beetroot_soup",
+		"minecraft:cookie",
+		"minecraft:sugar"
+	],
+	"result": {
+		"count": 8,
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matchafd:onion_cheese_biscuits",
+			"minecraft:item_name": {
+				"text": "Onion-Cheese Biscuits"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				},
+				{
+					"translate": "effect.kleispack.resistance",
+					"with": [
+						"0:30"
+					],
+					"color": "blue",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+						    {
+						        "id": "minecraft:regeneration",
+						        "amplifier": 2,
+						        "duration": 72,
+						        "show_particles": false,
+						        "show_icon": false
+						    },
+						    {
+						        "id": "minecraft:resistance",
+						        "amplifier": 0,
+						        "duration": 600,
+						        "show_particles": false,
+						        "show_icon": true
+						    }
+						]
+					}
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

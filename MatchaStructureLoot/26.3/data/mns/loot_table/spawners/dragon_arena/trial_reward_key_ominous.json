@@ -60,5 +60,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous"
+  "random_sequence": "mns:spawners/dragon_arena/trial_reward_key_ominous",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

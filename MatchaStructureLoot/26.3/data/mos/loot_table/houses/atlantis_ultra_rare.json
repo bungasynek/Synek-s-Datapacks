@@ -210,31 +210,21 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 3,
-                "max": 8,
-                "type": "minecraft:uniform"
-              }
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "min": 3,
-              "max": 8,
-              "type": "minecraft:uniform"
-            }
-          }
+          "weight": 14
         },
         {
           "type": "minecraft:loot_table",
           "weight": 8,
           "value": "matcha:food/minecraft/golden_apple"
         }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
       ]
     }
   ]

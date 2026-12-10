@@ -39,5 +39,13 @@
     [
       "phantom_citadel"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
   ]
 }

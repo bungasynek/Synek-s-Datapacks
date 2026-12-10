@@ -19,11 +19,6 @@
           }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 2
-        },
-        {
           "type": "minecraft:loot_table",
           "weight": 5,
           "modifier": {

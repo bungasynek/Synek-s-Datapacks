@@ -494,5 +494,13 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:chests/bastion_other"
+  "random_sequence": "minecraft:chests/bastion_other",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }

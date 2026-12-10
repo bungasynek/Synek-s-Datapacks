@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:magma_block",
+    "minecraft:furnace",
+    "minecraft:smoker",
+    "minecraft:blast_furnace",
+    "minecraft:lava_cauldron",
+    "#farmersdelight:tray_heat_sources"
+  ]
+}

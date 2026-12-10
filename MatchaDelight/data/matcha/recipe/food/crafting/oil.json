@@ -1,0 +1,31 @@
+{
+	"type": "farmersdelight:cooking",
+	"container": {
+    "id": "minecraft:glass_bottle"
+  	},
+	"group": "oil",
+	"category": "misc",
+	"ingredients": [
+		[
+			"minecraft:sunflower",
+			"minecraft:cocoa_beans"
+		],
+		[
+			"minecraft:sunflower",
+			"minecraft:cocoa_beans"
+		],
+		[
+			"minecraft:sunflower",
+			"minecraft:cocoa_beans"
+		]
+	],
+	"result": {
+		"id": "minecraft:happy_ghast_spawn_egg",
+		"components": {
+			"!minecraft:entity_data": {},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

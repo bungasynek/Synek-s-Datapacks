@@ -6,11 +6,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
           "name": "diamond",
           "weight": 1,
           "modifier": [
@@ -314,11 +309,6 @@
 	{
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 1
-        },
         {
           "type": "minecraft:item",
           "name": "diamond",

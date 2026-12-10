@@ -21,15 +21,7 @@
                 "max": 3
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -90,15 +82,7 @@
                 "max": 3
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -343,5 +327,13 @@
       ]
     }
   ],
-  "random_sequence": "mvs:large_floating_island/bedroom"
+  "random_sequence": "mvs:large_floating_island/bedroom",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mvs"
+      ]
+    }
+  ]
 }

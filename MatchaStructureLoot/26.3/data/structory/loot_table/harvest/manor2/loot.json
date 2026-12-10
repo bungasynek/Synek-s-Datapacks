@@ -93,15 +93,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "minecraft:cobweb",
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          "name": "minecraft:cobweb"
         }
       ]
     },
@@ -115,14 +107,6 @@
           "condition": {
             "type": "minecraft:random_chance",
             "chance": 0.5
-          },
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 6
-            }
           }
         },
         {
@@ -197,15 +181,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "minecraft:spider_eye",
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          "name": "minecraft:spider_eye"
         }
       ],
       "condition": {

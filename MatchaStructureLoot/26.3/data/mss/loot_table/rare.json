@@ -587,5 +587,13 @@
       ]
     }
   ],
-  "random_sequence": "mss:rare"
+  "random_sequence": "mss:rare",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mss"
+      ]
+    }
+  ]
 }

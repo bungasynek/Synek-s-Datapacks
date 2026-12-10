@@ -63,17 +63,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "minecraft:cobweb",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 4
-              }
-            }
-          ]
+          "name": "minecraft:cobweb"
         },
         {
           "type": "minecraft:item",
@@ -185,17 +175,6 @@
                 "type": "minecraft:random_chance",
                 "chance": 0.2
               }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
-          "name": "minecraft:emerald_block",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": 1
             }
           ]
         }

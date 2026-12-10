@@ -56,5 +56,13 @@
       "sea_dragon_skeleton",
       "dragon_skeleton"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
+      ]
+    }
   ]
 }

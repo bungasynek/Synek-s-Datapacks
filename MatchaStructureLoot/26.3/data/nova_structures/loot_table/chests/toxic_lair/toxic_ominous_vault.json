@@ -23,11 +23,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "emerald_block",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
           "name": "gold_block",
           "weight": 3
         },

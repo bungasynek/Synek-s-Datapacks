@@ -1,0 +1,136 @@
+{
+	"type": "farmersdelight:cooking",
+	"container": {
+    "id": "minecraft:bowl"
+  	},
+	"category": "misc",
+	"ingredients": [
+  		"minecraft:carrot",
+  {
+    "fabric:type": "fabric:components",
+    "base": "minecraft:poisonous_potato",
+    "components": {
+			"minecraft:item_model": "matchafd:pickled_onions",
+			"minecraft:item_name": {
+				"text": "Pickled Onions"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 96,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+  },
+  {
+    "fabric:type": "fabric:components",
+    "base": "minecraft:poisonous_potato",
+    "components": {
+			"minecraft:item_model": "matchafd:pickled_cabbage",
+			"minecraft:item_name": {
+				"text": "Pickled Cabbage"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 96,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+  }
+	],
+	"result": {
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matchafd:kimchi",
+			"minecraft:item_name": {
+				"text": "Kimchi"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\ue030\ue030\ue030\ue030",
+					"color": "red",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 1.6,
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 96,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		},
+		"count": 1
+	}
+}

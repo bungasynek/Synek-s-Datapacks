@@ -63,16 +63,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
-          "modifier": {
-            "add": false,
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 6,
-              "min": 2
-            },
-            "type": "minecraft:set_count"
-          }
+          "name": "minecraft:emerald"
         }
       ]
     },

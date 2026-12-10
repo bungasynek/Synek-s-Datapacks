@@ -202,11 +202,6 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond_block",
           "weight": 6
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 4
         }
       ]
     },

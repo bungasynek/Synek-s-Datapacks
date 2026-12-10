@@ -25,17 +25,7 @@
         },
         {
           "type": "minecraft:loot_table",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "weight": 3,
           "value": "matcha:food/minecraft/apple"
         },

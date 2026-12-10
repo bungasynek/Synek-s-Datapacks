@@ -515,5 +515,13 @@
       "bloody_mary",
       "royalty_mega_ship_crashed"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mes"
+      ]
+    }
   ]
 }

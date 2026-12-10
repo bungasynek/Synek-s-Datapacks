@@ -68,17 +68,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "minecraft:cocoa_beans",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 4
-              }
-            }
-          ]
+          "name": "minecraft:cocoa_beans"
         },
         {
           "type": "minecraft:loot_table",

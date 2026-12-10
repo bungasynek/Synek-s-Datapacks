@@ -134,17 +134,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:charcoal",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "uniform",
-                "min": 8,
-                "max": 14
-              }
-            }
-          ]
+          "weight": 5
         },
         {
           "type": "minecraft:item",
@@ -194,17 +184,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "uniform",
-                "min": 8,
-                "max": 14
-              }
-            }
-          ]
+          "weight": 5
         },
         {
           "type": "minecraft:item",

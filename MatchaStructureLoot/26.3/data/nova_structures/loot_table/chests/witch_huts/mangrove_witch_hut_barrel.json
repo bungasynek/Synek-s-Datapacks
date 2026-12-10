@@ -143,15 +143,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 4,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 5
-            }
-          }
+          "weight": 4
         },
         {
           "type": "minecraft:loot_table",
@@ -174,54 +166,22 @@
         {
           "type": "minecraft:loot_table",
           "weight": 1,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          },
           "value": "matcha:food/minecraft/golden_carrot"
         },
         {
           "type": "minecraft:loot_table",
           "weight": 1,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          },
           "value": "matcha:food/minecraft/pufferfish"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:glistering_melon_slice",
-          "weight": 1,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:rabbit_foot",
-          "weight": 1,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
+          "weight": 1
         },
         {
           "type": "minecraft:item",

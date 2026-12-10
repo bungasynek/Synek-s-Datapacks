@@ -6,17 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:iron_nugget"
         },
         {
@@ -79,17 +69,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:red_mushroom",
           "weight": 5
         },
@@ -115,17 +95,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:oak_sapling",
           "weight": 5
         },
@@ -135,17 +105,7 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 5,
-                "min": 1
-              },
-              "type": "minecraft:set_count"
-            }
-          ],
+          
           "name": "minecraft:oak_log",
           "weight": 10
         }

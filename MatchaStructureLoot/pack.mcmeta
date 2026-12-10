@@ -12,7 +12,7 @@
         "text": "\n"
       },
       {
-        "text": "Version 5.1",
+        "text": "Version 5.3",
         "color": "#908b8b"
       }
     ]
@@ -23,20 +23,7 @@
         "directory": "26.3",
         "min_format": 121,
         "max_format": 121
-      },
-      {
-        "directory": "26.2",
-        "min_format": 107,
-        "max_format": 107
       }
     ]
-  },
-  "filter": {
-  "block": [
-    {
-      "namespace": "village_taverns",
-      "path": "villager_trade/*|trade_set/*"
-    }
-  ]
-}
+  }
 }

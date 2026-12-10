@@ -77,15 +77,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
-          "modifier": {
-            "count": {
-              "max": 3,
-              "min": 1,
-              "type": "uniform"
-            },
-            "type": "set_count"
-          }
+          "name": "minecraft:emerald"
         },
         {
           "type": "minecraft:item",

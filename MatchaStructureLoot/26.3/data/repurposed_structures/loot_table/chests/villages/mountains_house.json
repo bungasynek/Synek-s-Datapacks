@@ -226,16 +226,7 @@
         {
           "name": "minecraft:emerald",
           "type": "minecraft:item",
-          "weight": 8,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 3
-              }
-            }
-          ]
+          "weight": 8
         },
         {
           "type": "minecraft:loot_table",

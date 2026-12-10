@@ -158,5 +158,13 @@
       "tree_7",
       "tree_8"
     ]
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mss"
+      ]
+    }
   ]
 }

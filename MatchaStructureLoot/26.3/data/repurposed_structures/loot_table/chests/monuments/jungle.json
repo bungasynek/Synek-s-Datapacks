@@ -20,11 +20,6 @@
           "value": "matcha:food/minecraft/golden_apple"
         },
         {
-          "name": "minecraft:emerald_block",
-          "type": "minecraft:item",
-          "weight": 6
-        },
-        {
             "type": "minecraft:loot_table",
             "value": "matcha:treasure/crystal_heart",
             "weight": 10
@@ -354,16 +349,7 @@
         {
           "name": "minecraft:emerald",
           "type": "minecraft:item",
-          "weight": 10,
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:constant",
-                "value": 2
-              }
-            }
-          ]
+          "weight": 10
         }
       ]
     }

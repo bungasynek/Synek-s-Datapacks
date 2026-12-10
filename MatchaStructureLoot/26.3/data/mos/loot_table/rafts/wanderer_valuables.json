@@ -11,25 +11,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 6,
-                "type": "minecraft:uniform"
-              }
-            }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "min": 2,
-              "max": 6,
-              "type": "minecraft:uniform"
-            }
-          }
+          "weight": 20
         },
         {
           "type": "minecraft:item",
@@ -73,11 +55,6 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:emerald_block",
-          "weight": 3
-        },
         {
           "type": "minecraft:empty",
           "weight": 22
@@ -147,6 +124,14 @@
           "type": "minecraft:empty",
           "weight": 3
         }
+      ]
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mos"
       ]
     }
   ]

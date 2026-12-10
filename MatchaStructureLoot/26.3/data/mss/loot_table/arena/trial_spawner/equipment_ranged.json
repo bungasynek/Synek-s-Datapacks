@@ -63,5 +63,13 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "mss:arena/trial_spawner/equipment_ranged"
+  "random_sequence": "mss:arena/trial_spawner/equipment_ranged",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mss"
+      ]
+    }
+  ]
 }

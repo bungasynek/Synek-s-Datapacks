@@ -252,5 +252,13 @@
       ]
     }
   ],
-  "random_sequence": "mns:chests/dragon_arena/mid"
+  "random_sequence": "mns:chests/dragon_arena/mid",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mns"
+      ]
+    }
+  ]
 }
