@@ -9,3 +9,7 @@ type: Feature
 ---
 
 **Describe your idea**
+Clearly describe your idea, all ideas are welcome
+
+
+**Please use a correct label**
