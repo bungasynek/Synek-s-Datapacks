@@ -2,8 +2,7 @@
 name: Report a problem
 about: Create a report for review
 title: ''
-labels: Addons for Matcha's Delight, Better Series, Matcha Structure Loot, Matchologics,
-  Natural Matcha, Resource Pack
+labels: bug
 assignees: ''
 type: Bug
 
