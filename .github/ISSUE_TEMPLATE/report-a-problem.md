@@ -3,7 +3,7 @@ name: Report a problem
 about: Create a report for review
 title: ''
 labels: bug
-assignees: ''
+assignees: bungasynek
 type: Bug
 
 ---

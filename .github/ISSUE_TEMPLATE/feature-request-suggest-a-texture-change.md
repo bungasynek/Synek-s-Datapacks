@@ -3,7 +3,7 @@ name: Feature request/Suggest a texture change
 about: Suggest an idea for the Matcha compat series
 title: ''
 labels: enhancement
-assignees: ''
+assignees: bungasynek
 type: Feature
 
 ---
