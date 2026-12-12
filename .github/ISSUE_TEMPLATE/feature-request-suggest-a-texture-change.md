@@ -2,7 +2,7 @@
 name: Feature request/Suggest a texture change
 about: Suggest an idea for the Matcha compat series
 title: ''
-labels: enhancement
+labels: ''
 assignees: bungasynek
 type: Feature
 
@@ -12,4 +12,4 @@ type: Feature
 Clearly describe your idea, all ideas are welcome
 
 
-**Please use a correct label**
+**Please use the correct label for what datapack are you using**
