@@ -4,8 +4,8 @@
   "group": "fd_organic_compost",
   "ingredients": [
     "minecraft:dirt",
-    "farmersdelight:straw",
-    "farmersdelight:straw",
+    "minecraft:wheat",
+    "minecraft:wheat",
     "minecraft:bone_meal",
     "minecraft:bone_meal",
     "farmersdelight:tree_bark",

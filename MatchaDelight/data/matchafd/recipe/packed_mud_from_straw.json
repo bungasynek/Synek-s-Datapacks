@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "packed_mud",
+  "category": "building",
+  "ingredients": [
+    "minecraft:mud",
+    "minecraft:mud",
+    "minecraft:mud",
+    "minecraft:mud",
+    "farmersdelight:straw"
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:packed_mud"
+  }
+}

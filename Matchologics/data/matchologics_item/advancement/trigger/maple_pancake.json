@@ -98,5 +98,13 @@
 	],
 	"rewards": {
 		"function": "matchologics_item:update/maple_pancake"
-	}
+	},
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:any_mods_loaded",
+      "values": [
+        "rusticdelight"
+      ]
+    }
+  ]
 }

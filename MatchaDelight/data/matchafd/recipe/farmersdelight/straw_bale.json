@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
-  "group": "fd_canvas",
+  "category": "building",
   "key": {
     "#": "farmersdelight:straw"
   },
@@ -9,6 +9,6 @@
     "##"
   ],
   "result": {
-    "id": "farmersdelight:canvas"
+    "id": "farmersdelight:straw_bale"
   }
 }

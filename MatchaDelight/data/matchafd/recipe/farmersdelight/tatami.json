@@ -4,7 +4,7 @@
   "group": "fd_tatami",
   "key": {
     "c": "farmersdelight:canvas",
-    "s": "farmersdelight:straw"
+    "s": "minecraft:wheat"
   },
   "pattern": [
     "cs",
