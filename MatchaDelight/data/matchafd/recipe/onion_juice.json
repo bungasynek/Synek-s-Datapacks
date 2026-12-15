@@ -1,13 +1,18 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "container": {
+    "id": "minecraft:glass_bottle"
+  	},
   "ingredients": [
     "farmersdelight:onion",
     "farmersdelight:onion",
     "minecraft:beetroot",
     "farmersdelight:onion",
     "farmersdelight:onion",
-    "minecraft:glass_bottle"
+	"minecraft:sugar"
   ],
+  "recipe_book_tab": "drinks",
   "result": {
 		"id": "farmersdelight:tomato_seeds",
 		"components": {
