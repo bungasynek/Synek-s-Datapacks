@@ -4,18 +4,12 @@
   "cookingtime": 200,
   "experience": 0.35,
   "ingredient": {
-    "fabric:type": "fabric:components",
+    "fabric:type": "fabric:custom_data",
     "base": "minecraft:poisonous_potato",
-    "components": {
-			"minecraft:item_model": "matchafd:raw_onion_roll",
-			"minecraft:item_name": {
-				"text": "Raw Onion Roll"
-			},
-			"minecraft:custom_data": {
-				"version": 1
-			}
-		}
-  },
+    "nbt": {
+        "ingredient": "raw_onion_roll"
+    }
+},
   "result": {
 		"id": "minecraft:poisonous_potato",
 		"components": {

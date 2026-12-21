@@ -10,7 +10,7 @@
         "#c:foods/raw_meat",
         "#c:foods/safe_raw_fish",
         ["minecraft:beetroot", "farmersdelight:cabbage", "farmersdelight:onion", "minecraft:potato"],
-        "#c:mushrooms"
+        ["minecraft:beetroot", "farmersdelight:cabbage", "farmersdelight:onion", "minecraft:potato"]
       ]
     }
   ],

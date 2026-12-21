@@ -38,7 +38,10 @@
 				]
 			},
 			"minecraft:custom_data": {
-				"version": 1
+				"version": 1,
+				"matchafd":{
+					"ingredient": "boiled_cabbage"
+				}
 			}
 		}
 	}

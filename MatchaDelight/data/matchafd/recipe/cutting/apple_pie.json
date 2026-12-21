@@ -19,7 +19,7 @@
 					"with": [
 						"1:00"
 					],
-					"color": "#860111",
+					"color": "#e65f33",
 					"italic": false
 				}
 			],
@@ -31,20 +31,20 @@
 					{
 						"type": "minecraft:apply_effects",
 						"effects": [
-							{
-								"id": "minecraft:regeneration",
-								"amplifier": 2,
-								"duration": 48,
-								"show_particles": false,
-								"show_icon": false
-							},
-							{
-								"id": "minecraft:strength",
-								"amplifier": 0,
-								"duration": 1200,
-								"show_particles": false,
-								"show_icon": false
-							}
+						    {
+						        "id": "minecraft:regeneration",
+						        "amplifier": 2,
+						        "duration": 36,
+						        "show_particles": false,
+						        "show_icon": false
+						    },
+						    {
+						        "id": "minecraft:strength",
+						        "amplifier": 0,
+						        "duration": 1200,
+						        "show_particles": false,
+						        "show_icon": true
+						    }
 						]
 					}
 				]

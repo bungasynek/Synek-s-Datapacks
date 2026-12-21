@@ -9,7 +9,7 @@
 		"minecraft:brown_mushroom"
 	],
 	"result": {
-		"id": "minecraft:poisonous_potato",
+		"id": "minecraft:slime_spawn_egg",
 		"components": {
 			"minecraft:item_model": "matchafd:pickled_cabbage",
 			"minecraft:item_name": {
@@ -23,6 +23,7 @@
 				}
 			],
 			"!minecraft:food": {},
+			"!minecraft:entity_data": {},
 			"minecraft:consumable": {
 				"consume_seconds": 1.6,
 				"has_consume_particles": false,
@@ -45,7 +46,8 @@
 				"id": "minecraft:glass_bottle"
 			},
 			"minecraft:custom_data": {
-				"version": 1
+				"version": 1,
+				"ingredient": "pickled_cabbage"
 			}
 		},
 		"count": 1

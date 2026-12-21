@@ -2,10 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "group": "fd_canvas",
   "key": {
-    "#": "minecraft:wheat"
+    "#": "minecraft:wheat",
+    "S": "minecraft:string"
   },
   "pattern": [
-    "##",
+    "S#",
     "##"
   ],
   "result": {

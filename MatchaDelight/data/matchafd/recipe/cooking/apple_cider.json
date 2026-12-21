@@ -37,7 +37,7 @@
 								"show_particles": false,
 								"show_icon": false
 							},
-              {
+              				{
 								"id": "minecraft:absorption",
 								"amplifier": 0,
 								"duration": 2400,
