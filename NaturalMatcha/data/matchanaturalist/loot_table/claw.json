@@ -1,0 +1,43 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "naturalist:zobster_claw",
+					"modifier": [
+						{
+							"type": "minecraft:set_components",
+							"components": {
+			"minecraft:lore": [
+								{
+			          	"translate": "desc.kleispack.attack_damage",
+			          	"with": [
+			          		{
+			          			"text": "5"
+			          		}
+			          	],
+			          	"color": "dark_green",
+			          	"italic": false
+			          },
+			          {
+			          	"translate": "desc.kleispack.cooldown",
+			          	"with": [
+			          		{
+			          			"text": "1.6"
+			          		}
+			          	],
+			          	"color": "dark_green",
+			          	"italic": false
+			          }
+							]
+						}
+				}
+			]
+		}
+	]
+}
+	]
+}

@@ -1,0 +1,28 @@
+{
+  "pack": {
+  "pack_format": 121,
+	"min_format": [121],
+	"max_format": [121],
+    "description": [
+      {
+        "text": "Naturalist integration into Matcha Flavoured",
+        "color": "#56be4e"
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "text": "Version 1.4",
+        "color": "#908b8b"
+      }
+    ]
+  },
+  "filter": {
+  "block": [
+    {
+      "namespace": "naturalist",
+      "path": "(recipe/.*)\\.json"
+    }
+  ]
+}
+}

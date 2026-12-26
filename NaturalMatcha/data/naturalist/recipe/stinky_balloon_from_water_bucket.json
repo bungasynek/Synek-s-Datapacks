@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "naturalist:stinky_gland",
+    "W": "minecraft:water_bucket"
+  },
+  "pattern": [
+    " S ",
+    "SWS",
+    " S "
+  ],
+  "result": {
+    "count": 4,
+    "id": "naturalist:stinky_balloon"
+  }
+}

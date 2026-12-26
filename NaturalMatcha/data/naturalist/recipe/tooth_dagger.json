@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:stick",
+    "T": "naturalist:tooth"
+  },
+  "pattern": [
+    " T",
+    "S "
+  ],
+  "result": {
+    "id": "naturalist:tooth_dagger",
+    "components": {
+							"minecraft:lore": [
+								{
+			          	"translate": "desc.kleispack.attack_damage",
+			          	"with": [
+			          		{
+			          			"text": "4"
+			          		}
+			          	],
+			          	"color": "dark_green",
+			          	"italic": false
+			          },
+			          {
+			          	"translate": "desc.kleispack.cooldown",
+			          	"with": [
+			          		{
+			          			"text": "1.6"
+			          		}
+			          	],
+			          	"color": "dark_green",
+			          	"italic": false
+			          }
+							],
+							"minecraft:enchantment_glint_override": false,
+							"minecraft:tooltip_display": {
+								"hide_tooltip": false,
+								"hidden_components": [
+									"minecraft:attribute_modifiers"
+								]
+							},
+							"minecraft:custom_data": {
+								"version": 1
+							}
+						}
+  }
+}

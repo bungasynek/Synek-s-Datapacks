@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:lightning_rod",
+    "naturalist:fat"
+  ],
+  "result": {
+    "id": "minecraft:waxed_lightning_rod"
+  }
+}

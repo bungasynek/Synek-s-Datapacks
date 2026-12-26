@@ -1,0 +1,13 @@
+{
+  "type": "naturalist:bottle_returning",
+  "key": {
+    "P": "minecraft:potion",
+    "S": "naturalist:stinky_gland"
+  },
+  "pattern": [
+    "PS"
+  ],
+  "result": {
+    "id": "naturalist:stinky_balloon"
+  }
+}

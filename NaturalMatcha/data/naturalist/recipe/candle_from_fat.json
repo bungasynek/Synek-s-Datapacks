@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": "naturalist:fat",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "S",
+    "F"
+  ],
+  "result": {
+    "id": "minecraft:candle"
+  }
+}

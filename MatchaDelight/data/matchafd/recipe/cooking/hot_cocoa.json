@@ -1,5 +1,8 @@
 {
   "type": "farmersdelight:cooking",
+	"container": {
+    "id": "minecraft:glass_bottle"
+  	},
   "experience": 1.0,
   "ingredients": [
     "minecraft:beetroot_soup",

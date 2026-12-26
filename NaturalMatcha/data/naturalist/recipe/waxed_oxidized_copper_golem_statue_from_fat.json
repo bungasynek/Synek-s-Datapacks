@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:oxidized_copper_golem_statue",
+    "naturalist:fat"
+  ],
+  "result": {
+    "id": "minecraft:waxed_oxidized_copper_golem_statue"
+  }
+}
