@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "naturalist:glow_goop"
+        "recipes": "matchanaturalist:glow_goop"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,9 +26,9 @@
   ],
   "rewards": {
     "recipes": [
-      "naturalist:glow_goop",
-      "naturalist:glow_goop_from_smoking",
-      "naturalist:glow_goop_from_campfire_cooking"
+      "matchanaturalist:glow_goop",
+      "matchanaturalist:glow_goop_from_smoking",
+      "matchanaturalist:glow_goop_from_campfire_cooking"
     ]
   }
 }
