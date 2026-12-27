@@ -10,11 +10,7 @@
 		"#minecraft:eggs",
 		"minecraft:happy_ghast_spawn_egg",
 		"minecraft:shulker_spawn_egg",
-		[
-			"minecraft:porkchop",
-			"minecraft:chicken",
-			"minecraft:hoglin_spawn_egg"
-		]
+		"#c:foods/raw_meat"
 	],
 	"result": {
 		"id": "minecraft:wither_skeleton_spawn_egg",

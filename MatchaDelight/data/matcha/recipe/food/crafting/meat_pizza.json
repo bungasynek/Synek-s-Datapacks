@@ -10,18 +10,7 @@
 	"key": {
 		"D": "minecraft:shulker_spawn_egg",
 		"T": "minecraft:beetroot",
-		"M": [
-			"minecraft:cooked_rabbit",
-			"minecraft:cooked_beef",
-			"minecraft:cooked_chicken",
-			"minecraft:cooked_porkchop",
-			"minecraft:cooked_mutton",
-			"farmersdelight:cooked_bacon",
-			"farmersdelight:cooked_chicken_cuts",
-			"farmersdelight:cooked_cod_slice",
-			"farmersdelight:cooked_salmon_slice",
-			"farmersdelight:cooked_mutton_chops"
-		],
+		"M": "#c:foods/cooked_meat",
 		"C": "minecraft:cookie"
 	},
 	"result": {
@@ -77,17 +66,5 @@
 			}
 		},
 		"count": 4
-	},
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:not",
-      "value": {
-        "condition": "fabric:all_mods_loaded",
-        "values": [
-          "farmersdelight",
-          "naturalist"
-        ]
-      }
-    }
-  ]
+	}
 }

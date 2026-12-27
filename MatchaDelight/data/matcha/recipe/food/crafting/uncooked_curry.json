@@ -10,12 +10,7 @@
 		"minecraft:enderman_spawn_egg",
 		"minecraft:happy_ghast_spawn_egg",
 		["minecraft:potato", "minecraft:carrot"],
-		[
-			"minecraft:beef",
-			"minecraft:mutton",
-			"minecraft:rabbit",
-			"minecraft:hoglin_spawn_egg"
-		]
+		"#c:foods/raw_meat"
 	],
 	"result": {
 		"id": "minecraft:strider_spawn_egg",
