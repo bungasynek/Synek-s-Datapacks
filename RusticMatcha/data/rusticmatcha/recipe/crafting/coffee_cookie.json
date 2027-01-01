@@ -8,8 +8,8 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     "#rusticdelight:coffee_ingredients",
-    "minecraft:shulker_spawn_egg",
-    "minecraft:shulker_spawn_egg"
+    "minecraft:enderman_spawn_egg",
+    "minecraft:enderman_spawn_egg"
   ],
   "result": {
     "count": 8,

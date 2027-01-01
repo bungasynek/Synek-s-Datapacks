@@ -1,39 +1,38 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_pancakes"
-    },
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_syrup_foods"
-    }
-  ],
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "rusticdelight:pumpkin_pancakes"
-  ],
-  "result": {
-    "count": 6,
-    "id": "rusticdelight:pumpkin_pancake",
-    "components": {
+	"fabric:load_conditions": [
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_pancakes"
+		},
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_syrup_foods"
+		}
+	],
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"rusticdelight:pumpkin_pancakes"
+	],
+	"result": {
+		"count": 6,
+		"id": "rusticdelight:pumpkin_pancake",
+		"components": {
 			"minecraft:lore": [
 				{
-					"text": "\ue030\ue030\ue030\ue030\ue030",
+					"text": "\ue030\ue030\ue030\ue030",
 					"color": "red",
 					"italic": false
 				},
-        		{
-					"translate": "\ue03d II Resistance",
-					"with": [
-					"2:00" ],
+				{
+					"text": "\ue03d II Resistance (2:00)",
 					"color": "blue",
 					"italic": false
 				},
-        {
+				{
 					"translate": "effect.kleispack.slowness",
 					"with": [
-					"0:30" ],
+						"0:30"
+					],
 					"color": "#ffa07a",
 					"italic": false
 				}
@@ -55,14 +54,14 @@
 								"show_particles": false,
 								"show_icon": false
 							},
-              				{
+							{
 								"id": "minecraft:slowness",
 								"amplifier": 0,
 								"duration": 600,
 								"show_particles": false,
 								"show_icon": true
 							},
-              {
+							{
 								"id": "minecraft:resistance",
 								"amplifier": 1,
 								"duration": 2400,

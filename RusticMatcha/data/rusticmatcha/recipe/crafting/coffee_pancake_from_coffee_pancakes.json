@@ -1,32 +1,33 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_coffee"
-    },
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_pancakes"
-    }
-  ],
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "rusticdelight:coffee_pancakes"
-  ],
-  "result": {
-    "count": 6,
-    "id": "rusticdelight:coffee_pancake",
+	"fabric:load_conditions": [
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_coffee"
+		},
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_pancakes"
+		}
+	],
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"rusticdelight:coffee_pancakes"
+	],
+	"result": {
+		"count": 6,
+		"id": "rusticdelight:coffee_pancake",
 		"components": {
 			"minecraft:lore": [
 				{
-					"text": "\ue030\ue030",
+					"text": "\ue030\ue030\ue030",
 					"color": "red",
 					"italic": false
 				},
-        {
+				{
 					"translate": "effect.kleispack.jump_boost",
 					"with": [
-					"4:00" ],
+						"4:00"
+					],
 					"color": "green",
 					"italic": false
 				}
@@ -42,16 +43,16 @@
 							{
 								"id": "minecraft:regeneration",
 								"amplifier": 2,
-								"duration": 48,
+								"duration": 72,
 								"show_particles": false,
 								"show_icon": false
 							},
-              {
+							{
 								"id": "minecraft:jump_boost",
 								"amplifier": 0,
 								"duration": 4800,
 								"show_particles": false,
-								"show_icon": false
+								"show_icon": true
 							}
 						]
 					}

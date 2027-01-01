@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "farmersdelight:pie_crust",
+    "M": "minecraft:beetroot_soup",
+    "S": "minecraft:sugar",
+    "T": "#rusticdelight:ice_ingredients"
+  },
+  "pattern": [
+    "TTT",
+    "SSS",
+    "MCM"
+  ],
+  "result": {
+    "id": "rusticdelight:frozen_cheesecake",
+        "components": {
+          "minecraft:lore": [
+            {
+              "text": "\ue030\ue030\ue030\ue030\ue030",
+              "color": "red",
+              "italic": false
+            },
+            {
+              "translate": "effect.kleispack.fire_resistance",
+              "with": [
+                "3:30"
+              ],
+              "color": "gold",
+              "italic": false
+            }
+          ],
+          "!minecraft:food": {},
+          "minecraft:consumable": {
+            "consume_seconds": 1.6,
+            "has_consume_particles": true,
+            "on_consume_effects": [
+              {
+                "type": "minecraft:apply_effects",
+                "effects": [
+                    {
+                        "id": "minecraft:regeneration",
+                        "amplifier": 2,
+                        "duration": 120,
+                        "show_particles": false,
+                        "show_icon": false
+                    },
+                    {
+                        "id": "minecraft:fire_resistance",
+                        "amplifier": 0,
+                        "duration": 4200,
+                        "show_particles": false,
+                        "show_icon": true
+                    }
+                ]
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "version": 1
+          }
+        }
+      }
+    }

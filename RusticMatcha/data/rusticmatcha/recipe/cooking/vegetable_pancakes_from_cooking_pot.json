@@ -1,27 +1,30 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_pancakes"
-    }
-  ],
-  "type": "farmersdelight:cooking",
-  "container": {
-    "id": "minecraft:bowl"
-  },
-  "cookingtime": 400,
-  "experience": 2.0,
-  "ingredients": [
-    "rusticdelight:batter",
-    ["minecraft:beetroot_soup", "farmersdelight:milk_bottle"],
-    "#c:foods/vegetable",
-    "#c:foods/vegetable",
-    "#c:foods/leafy_green",
-    "#c:foods/leafy_green"
-  ],
-  "result": {
-    "id": "rusticdelight:vegetable_pancakes",
-    "components": {
+	"fabric:load_conditions": [
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_pancakes"
+		}
+	],
+	"type": "farmersdelight:cooking",
+	"container": {
+		"id": "minecraft:bowl"
+	},
+	"cookingtime": 400,
+	"experience": 2.0,
+	"ingredients": [
+		"rusticdelight:batter",
+		[
+			"minecraft:beetroot_soup",
+			"farmersdelight:milk_bottle"
+		],
+		"#c:foods/vegetable",
+		"#c:foods/vegetable",
+		"#c:foods/leafy_green",
+		"#c:foods/leafy_green"
+	],
+	"result": {
+		"id": "rusticdelight:vegetable_pancakes",
+		"components": {
 			"minecraft:lore": [
 				{
 					"text": "\ue030\ue030\ue030\ue030\ue030\ue030\ue030",

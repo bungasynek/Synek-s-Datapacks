@@ -22,7 +22,7 @@
 					"italic": false
 				},
         {
-					"text": "\ue030\ue030\ue030\ue030 (4:00)", 
+					"text": "\ue030\ue030 (4:00)", 
 					"color": "gray",
 					"italic": false
 				}
@@ -44,7 +44,7 @@
 							},
               {
 								"id": "minecraft:health_boost",
-								"amplifier": 1,
+								"amplifier": 0,
 								"duration": 4800,
 								"show_particles": false,
 								"show_icon": true

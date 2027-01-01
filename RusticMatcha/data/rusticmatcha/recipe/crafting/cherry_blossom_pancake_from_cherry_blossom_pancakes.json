@@ -1,37 +1,38 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_cherry_blossom_foods"
-    },
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_pancakes"
-    }
-  ],
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "rusticdelight:cherry_blossom_pancakes"
-  ],
-  "result": {
-    "count": 6,
-    "id": "rusticdelight:cherry_blossom_pancake",
-    "components": {
+	"fabric:load_conditions": [
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_cherry_blossom_foods"
+		},
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_pancakes"
+		}
+	],
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"rusticdelight:cherry_blossom_pancakes"
+	],
+	"result": {
+		"count": 6,
+		"id": "rusticdelight:cherry_blossom_pancake",
+		"components": {
 			"minecraft:lore": [
 				{
 					"text": "\ue030\ue030\ue030\ue030",
 					"color": "red",
 					"italic": false
 				},
-        {
-					"text": "\ue030\ue030 (4:00)", 
+				{
+					"text": "\ue030\ue030 (4:00)",
 					"color": "gray",
 					"italic": false
 				},
-        {
+				{
 					"translate": "effect.kleispack.speed_2",
 					"with": [
-					"1:30" ],
+						"1:30"
+					],
 					"color": "#37cafb",
 					"italic": false
 				}
@@ -44,27 +45,20 @@
 					{
 						"type": "minecraft:apply_effects",
 						"effects": [
-							{
-								"id": "minecraft:regeneration",
-								"amplifier": 2,
-								"duration": 36,
-								"show_particles": false,
-								"show_icon": false
-							},
-              {
-								"id": "minecraft:health_boost",
-								"amplifier": 0,
-								"duration": 4800,
-								"show_particles": false,
-								"show_icon": true
-							},
-              {
-								"id": "minecraft:speed",
-								"amplifier": 1,
-								"duration": 3000,
-								"show_particles": false,
-								"show_icon": true
-							}
+						    {
+						        "id": "minecraft:regeneration",
+						        "amplifier": 2,
+						        "duration": 96,
+						        "show_particles": false,
+						        "show_icon": false
+						    },
+						    {
+						        "id": "minecraft:speed",
+						        "amplifier": 1,
+						        "duration": 1800,
+						        "show_particles": false,
+						        "show_icon": true
+						    }
 						]
 					}
 				]

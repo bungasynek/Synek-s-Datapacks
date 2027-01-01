@@ -1,48 +1,56 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_pancakes"
-    },
-    {
-      "condition": "rusticdelight:config_boolean",
-      "settingId": "enable_syrup_foods"
-    }
-  ],
-  "type": "farmersdelight:cooking",
-  "container": {
-    "id": "minecraft:bowl"
-  },
-  "cookingtime": 400,
-  "experience": 2.0,
-  "ingredients": [
-    "rusticdelight:batter",
-    "#rusticdelight:syrup",
-    ["farmersdelight:pumpkin_slice", "minecraft:breeze_rod"],
-    ["farmersdelight:pumpkin_slice", "minecraft:breeze_rod"],
-    ["farmersdelight:pumpkin_slice", "minecraft:breeze_rod"],
-    ["farmersdelight:pumpkin_slice", "minecraft:breeze_rod"]
-  ],
-  "result": {
-    "id": "rusticdelight:pumpkin_pancakes",
-    "components": {
+	"fabric:load_conditions": [
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_pancakes"
+		},
+		{
+			"condition": "rusticdelight:config_boolean",
+			"settingId": "enable_syrup_foods"
+		}
+	],
+	"type": "farmersdelight:cooking",
+	"container": {
+		"id": "minecraft:bowl"
+	},
+	"cookingtime": 400,
+	"experience": 2.0,
+	"ingredients": [
+		"rusticdelight:batter",
+		"#rusticdelight:syrup",
+		[
+			"farmersdelight:pumpkin_slice",
+			"minecraft:breeze_rod"
+		],
+		[
+			"farmersdelight:pumpkin_slice",
+			"minecraft:breeze_rod"
+		],
+		[
+			"farmersdelight:pumpkin_slice",
+			"minecraft:breeze_rod"
+		],
+		[
+			"farmersdelight:pumpkin_slice",
+			"minecraft:breeze_rod"
+		]
+	],
+	"result": {
+		"id": "rusticdelight:pumpkin_pancakes",
+		"components": {
 			"minecraft:lore": [
 				{
-					"text": "\ue030\ue030\ue030\ue030\ue030\ue030\ue030\ue030\ue030\ue030",
+					"text": "\ue030\ue030\ue030\ue030\ue030\ue030\ue030\ue030",
 					"color": "red",
 					"italic": false
 				},
-        {
-					"translate": "\ue03d II Resistance",
-					"with": [
-					"10:00" ],
+				{
+					"text": "\ue03d II Resistance (10:00)",
 					"color": "blue",
 					"italic": false
 				},
-        {
-					"translate": "\ue01e II Slowness",
-					"with": [
-					"0:30" ],
+				{
+					"text": "\ue01e II Slowness (0:30)",
 					"color": "#ffa07a",
 					"italic": false
 				}
@@ -64,14 +72,14 @@
 								"show_particles": false,
 								"show_icon": false
 							},
-              {
+							{
 								"id": "minecraft:slowness",
 								"amplifier": 1,
 								"duration": 600,
 								"show_particles": false,
 								"show_icon": true
 							},
-              {
+							{
 								"id": "minecraft:resistance",
 								"amplifier": 1,
 								"duration": 12000,
