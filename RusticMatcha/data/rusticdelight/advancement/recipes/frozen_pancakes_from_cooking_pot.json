@@ -19,7 +19,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "rusticdelight:frozen_pancakes_from_cooking_pot"
+        "recipes": "rusticmatcha:cooking/frozen_pancakes_from_cooking_pot"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -32,7 +32,7 @@
   ],
   "rewards": {
     "recipes": [
-      "rusticdelight:frozen_pancakes_from_cooking_pot"
+      "rusticmatcha:cooking/frozen_pancakes_from_cooking_pot"
     ]
   }
 }
